@@ -868,10 +868,15 @@ main { display: block; }
      cards fill the height that is left, so the band has no empty field */
   .beats__inner { width: 100%; display: flex; flex-direction: column; gap: 26px; }
   .beats__inner .section__head { margin-bottom: 0; }
-  .beats[data-ready='1'] .beats__track { height: calc(100vh - 330px); min-height: 360px; align-items: stretch; }
-  /* equal-height cards with the content centred in each, so a card with one
-     point reads as a card, not as a card with a hole in it */
-  .beats[data-ready='1'] .beat { display: flex; flex-direction: column; justify-content: center; }
+  .beats[data-ready='1'] .beats__track { height: calc(100vh - 360px); min-height: 340px; align-items: stretch; }
+  /* full-height panels: the number and the beat's own title anchor the top of
+     the card, the points anchor the foot. Both edges are used on every card, so
+     a beat with one point still fills its panel and none reads half-empty. */
+  .beats[data-ready='1'] .beat { display: flex; flex-direction: column; padding: 26px 28px; }
+  .beats[data-ready='1'] .beat__title { font-size: clamp(23px, 1.9vw, 29px); line-height: 1.22; }
+  .beats[data-ready='1'] .beat__list {
+    margin-top: auto; padding-top: 18px; border-top: 1px solid var(--line);
+  }
   .beats[data-ready='1'] .beats__track {
     display: flex; flex-wrap: nowrap; gap: 32px;
     will-change: transform;
