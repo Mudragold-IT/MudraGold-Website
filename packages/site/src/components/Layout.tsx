@@ -84,7 +84,7 @@ function Footer({ lang }: { lang: Lang }) {
           </div>
           <div>
             <h3>Pages</h3>
-            <ul className="footer-list">
+            <ul className="footer-list footer-list--2">
               {FOOTER_NAV.map((item) => (
                 <li key={item.href}>
                   <Link to={localizedHref(item.href, lang)}>{item.label}</Link>
