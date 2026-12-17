@@ -232,12 +232,20 @@ main { display: block; }
   background-repeat: no-repeat;
 }
 @media (max-width: 859px) {
+  /* On a phone the photo is not wallpaper behind the copy - it is a real band
+     at the top of the hero, in its own portrait crop, with only a light wash on
+     it. The copy starts underneath, on the solid blue, so the headline is
+     always legible and the photograph is always visible. */
   .hero--photo .hero__bg {
+    inset: 0 0 auto 0;
+    height: clamp(200px, 34vh, 340px);
     background-image:
-      linear-gradient(180deg, rgba(13, 26, 107, 0.97) 0%, rgba(17, 34, 140, 0.94) 52%, rgba(20, 40, 160, 0.74) 100%),
+      linear-gradient(180deg, rgba(13, 26, 107, 0.18) 0%, rgba(13, 26, 107, 0.10) 54%, rgba(13, 26, 107, 0.58) 84%, rgba(13, 26, 107, 0.96) 100%),
       var(--hero-img-m);
-    background-position: 64% 26%;
+    background-size: cover, cover;
+    background-position: center top, center 28%;
   }
+  .hero--photo { padding-top: calc(clamp(200px, 34vh, 340px) + 16px); }
 }
 .hero--photo .lockup__name { color: var(--gold-soft); }
 .hero .container { position: relative; z-index: 1; }
@@ -769,8 +777,10 @@ main { display: block; }
   }
   .is-in .section__head h2::after { transform: scaleX(1); }
 
-  /* the hero photo answers the scroll */
+  /* the hero photo answers the scroll (desktop band only; on a phone it is a
+     fixed band, so it stays put) */
   .hero__bg { transform: translate3d(0, var(--shift, 0px), 0) scale(1.06); will-change: transform; }
+  @media (max-width: 859px) { .hero--photo .hero__bg { transform: none; will-change: auto; } }
 
   /* one living gold accent: a slow sweep of light through the hero blue */
   .hero::after {
