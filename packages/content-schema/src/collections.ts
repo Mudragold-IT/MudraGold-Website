@@ -88,6 +88,14 @@ export const RateRow = z.object({
 export const Rates = z.object({
   updated_at: z.string(),
   updated_by: z.string(),
+  /**
+   * Off by default and switched off for this owner: he will not publish a rate,
+   * because the counter negotiates and quotes a rate that can move. The collection
+   * stays so a feed or a per-branch quote can be turned on later without a migration;
+   * while this is false nothing renders and no rate screen belongs in the admin.
+   */
+  publish: z.boolean().default(false),
+  note: z.string().optional(),
   cities: z.array(RateRow).default([]),
   disclaimer: LocalizedString,
   stale_after_hours: z.number().int().default(26),

@@ -72,6 +72,17 @@ function walk(node, path, file) {
 }
 for (const f of allFiles) walk(readJson(f), '', f.replace(contentRoot, ''))
 
+// The owner does not publish rates. While the collection is switched off, no row
+// may carry a rate, so the site cannot show a number by accident.
+const ratesFile = readJson(join(contentRoot, 'rates', 'current.json'))
+if (ratesFile.publish !== true) {
+  for (const [i, row] of (ratesFile.cities ?? []).entries()) {
+    if (Number(row.rate_per_gram) > 0) {
+      errors.push(`rates/current.json: row ${i} has a rate while publish is false - no rate may be published`)
+    }
+  }
+}
+
 // Every route must be unique, and every internal link must resolve.
 const pages = files('pages').map(readJson)
 const routes = new Set(pages.map((p) => p.route))

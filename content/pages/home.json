@@ -50,22 +50,6 @@
       }
     },
     {
-      "id": "rate_strip-2",
-      "type": "rate_strip",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Today’s rate"
-        },
-        "cities": [],
-        "metals": [],
-        "show_updated_at": true,
-        "disclaimer": {
-          "en": "Rates change through the day. The final amount is confirmed at the branch after the free purity test and weighing."
-        }
-      }
-    },
-    {
       "id": "process_steps-3",
       "type": "process_steps",
       "hidden": false,

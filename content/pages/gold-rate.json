@@ -3,16 +3,16 @@
   "lang": "en",
   "route": "/gold-rate",
   "title": {
-    "en": "Today’s gold and silver rate | Mudra Gold"
+    "en": "Today's gold and silver rate in Gorakhpur and Lucknow | Mudra Gold"
   },
   "meta_description": {
-    "en": "Today’s gold and silver rate per gram, by karat, for Gorakhpur and Lucknow. The final amount is confirmed at the branch after a free purity test."
+    "en": "Ask Mudra Gold for today's gold and silver rate: call 9621319818 or send a WhatsApp message. The rate moves through the day, so the branch quotes it at the counter before you sell."
   },
   "og_title": {
-    "en": "Today’s gold and silver rate | Mudra Gold"
+    "en": "Today's gold and silver rate in Gorakhpur and Lucknow | Mudra Gold"
   },
   "og_description": {
-    "en": "Today’s gold and silver rate per gram, by karat, for Gorakhpur and Lucknow. The final amount is confirmed at the branch after a free purity test."
+    "en": "Ask Mudra Gold for today's gold and silver rate: call 9621319818 or send a WhatsApp message. The rate moves through the day, so the branch quotes it at the counter before you sell."
   },
   "og_image": "/img/og-default.png",
   "noindex": false,
@@ -20,15 +20,15 @@
   "placeholder": false,
   "blocks": [
     {
-      "id": "hero-32",
+      "id": "hero-rate",
       "type": "hero",
       "hidden": false,
       "props": {
         "heading": {
-          "en": "Today’s rate"
+          "en": "Today's rate"
         },
         "subheading": {
-          "en": "Gold and silver, by karat, for Gorakhpur and Lucknow."
+          "en": "Gold and silver rates move through the day, so the branch quotes the rate when you are at the counter. Call or message and you will get the rate for right now."
         },
         "image": null,
         "primary_cta": {
@@ -49,46 +49,62 @@
       }
     },
     {
-      "id": "rate_strip-33",
-      "type": "rate_strip",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Rate board"
-        },
-        "cities": [],
-        "metals": [],
-        "show_updated_at": true,
-        "disclaimer": {
-          "en": "Rates change through the day. The final amount is confirmed at the branch after the free purity test and weighing."
-        }
-      }
-    },
-    {
-      "id": "rich_text-34",
+      "id": "rich-no-figure",
       "type": "rich_text",
       "hidden": false,
       "props": {
         "heading": {
-          "en": "How the final amount is worked out"
+          "en": "Why there is no rate printed on this page"
         },
         "body": {
-          "en": "The board rate is per gram, for the karat of your article.\n\nAt the branch your article is cleaned, purity tested and weighed in front of you, and the rate is checked at that moment. The final amount is shown to you at the counter before anything is paid. If you are not happy with it, you can walk away with your gold."
+          "en": "Gold and silver rates move through the day. The branch quotes the rate that is on the screen at the moment your article is being weighed, so what you are paid is the rate of that moment.\n\nA number printed here could not do that. It would be out of date by the time you reached the branch, and it would not be the rate you are actually paid.\n\nSo the number comes from the counter, not from this page. One call is enough."
         },
         "bullets": [],
         "align": "left"
       }
     },
     {
-      "id": "call_to_action-35",
+      "id": "rich-final-amount",
+      "type": "rich_text",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "What the final amount depends on"
+        },
+        "body": {
+          "en": "Three things decide the amount you are paid:\n\n- Purity: tested free at the branch, in front of you\n- Weight: weighed on a calibrated machine, in front of you\n- The rate: checked at that moment, against the live market rate\n\nThe full working is shown to you at the counter before anything is paid. If the amount does not suit you, you take your gold home."
+        },
+        "bullets": [],
+        "align": "left"
+      }
+    },
+    {
+      "id": "faq-rate",
+      "type": "faq_accordion",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Questions about the rate"
+        },
+        "source": "manual",
+        "faq_ids": [
+          "todays-rate",
+          "final-price",
+          "purity-test"
+        ],
+        "limit": 3
+      }
+    },
+    {
+      "id": "cta-rate",
       "type": "call_to_action",
       "hidden": false,
       "props": {
         "heading": {
-          "en": "Want the rate right now?"
+          "en": "Get today's rate on the phone"
         },
         "body": {
-          "en": "Call the branch and ask. The rate on the screen is the rate you are paid on."
+          "en": "Call 9621319818 or send a WhatsApp message. You will get the rate for right now, and what it means for your article."
         },
         "primary_cta": {
           "label": {

@@ -18,6 +18,9 @@ const METAL_LABEL: Record<string, string> = { gold: 'Gold', silver: 'Silver' }
 export function RateStrip(props: Props, ctx: Ctx) {
   const { lang } = ctx
   const rates = content.rates
+  // This owner does not publish rates (see content/rates/current.json). The block
+  // type stays registered so pages keep validating, but nothing renders.
+  if (!rates.publish) return null
   const rows = rates.cities.filter((row) => {
     if (!(row.rate_per_gram > 0)) return false // spec: only rows with a real rate are shown
     if (props.metals?.length && !props.metals.includes(row.metal)) return false
