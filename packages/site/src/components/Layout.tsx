@@ -6,6 +6,7 @@ import { formatPhone, telHref, whatsappHref } from '../lib/site'
 import { t, type Lang } from '../lib/i18n'
 import { FOOTER_NAV, MAIN_NAV } from '../lib/nav'
 import { CallSheetProvider, useCallSheet } from './CallSheet'
+import { SOCIAL_ICONS } from './socialIcons'
 
 function langFromPath(path: string): Lang {
   return path === '/hi' || path.startsWith('/hi/') ? 'hi' : 'en'
@@ -81,18 +82,36 @@ function Footer({ lang }: { lang: Lang }) {
             <p style={{ margin: '0 0 12px' }}>
               <a href={'mailto:' + settings.email_public}>{settings.email_public}</a>
             </p>
-          <div className="footer-social">
+          <nav className="footer-social" aria-label={t({ en: 'Mudra Gold on social media', hi: 'Mudra Gold सोशल मीडिया पर' }, lang)}>
             {[settings.instagram_url, settings.facebook_url, settings.youtube_url]
               .filter((l): l is NonNullable<typeof l> => Boolean(l && l.href))
-              .map((l) => (
-                <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="footer-social__link">
-                  {t(l.label, lang)}
-                </a>
-              ))}
-            <span className="footer-social__link footer-social__link--pending" aria-disabled="true">
-              LinkedIn
+              .map((l) => {
+                const name = t(l.label, lang)
+                return (
+                  <a
+                    key={l.href}
+                    href={l.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="footer-social__link"
+                    aria-label={`Mudra Gold on ${name}`}
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d={SOCIAL_ICONS[name.toLowerCase()]} />
+                    </svg>
+                  </a>
+                )
+              })}
+            <span
+              className="footer-social__link footer-social__link--pending"
+              role="img"
+              aria-label={t({ en: 'LinkedIn, coming soon', hi: 'LinkedIn, जल्द आ रहा है' }, lang)}
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d={SOCIAL_ICONS.linkedin} />
+              </svg>
             </span>
-          </div>
+          </nav>
           </div>
           <div>
             <h3>Pages</h3>

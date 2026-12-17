@@ -689,27 +689,20 @@ main { display: block; }
 .testimonial__note { margin-top: 4px; font-size: var(--fs-small); color: var(--muted); max-width: 280px; }
 @media (max-width: 480px) { .testimonial__frame { max-width: 100%; } .testimonials { grid-template-columns: 1fr; } }
 
-.footer-social { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 0; }
+.footer-social { display: flex; gap: 4px; flex-wrap: wrap; margin: 16px 0 0 -10px; }
 /* the opening-soon note is a status suffix, not part of the locality label */
 .footer-branch-note { font-size: var(--fs-small); opacity: 0.72; white-space: nowrap; }
 .footer-social__link {
-  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px;
-  border: 1px solid rgba(255, 255, 255, 0.34); border-radius: 999px;
-  color: #ffffff; text-decoration: none; font-weight: 600; font-size: var(--fs-body);
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: 999px;
+  color: #ccd6f2; text-decoration: none;
 }
-.footer-social__link:hover { background: rgba(255, 255, 255, 0.1); }
+.footer-social__link svg { width: 22px; height: 22px; fill: currentColor; display: block; }
+.footer-social__link:hover { background: rgba(255, 255, 255, 0.1); color: #ffffff; }
 
 /* LinkedIn is expected but no address exists yet: shown, not clickable, and
    never given a guessed URL. */
-.footer-social__link--pending {
-  border-color: rgba(255, 255, 255, 0.16);
-  background: rgba(255, 255, 255, 0.05);
-  color: rgba(255, 255, 255, 0.58); cursor: default;
-}
-.footer-social__link--pending::after {
-  content: 'soon'; margin-left: 8px; font-size: var(--fs-small); letter-spacing: 0.12em;
-  text-transform: uppercase; color: rgba(255, 255, 255, 0.5);
-}
+.footer-social__link--pending { color: rgba(255, 255, 255, 0.34); cursor: default; }
 
 /* ---------------- wide screens ----------------
    Above 1280 the page stops behaving like a phone layout with margins. Text
@@ -967,6 +960,5 @@ html[lang='hi'] .hero h1 { max-width: 15ch; }
 /* wide screens: the brand column is wide enough to keep all four social
    chips on one row, so nothing is left stranded on a line of its own */
 @media (min-width: 1280px) {
-  .footer-grid { grid-template-columns: 3.1fr 1.9fr 1.35fr; }
-  .footer-social { gap: 8px; }
+  .footer-grid { grid-template-columns: 2.4fr 1.9fr 1.35fr; }
 }
