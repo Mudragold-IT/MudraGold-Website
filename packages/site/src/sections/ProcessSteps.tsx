@@ -72,7 +72,15 @@ export function ProcessSteps(props: Props, ctx: Ctx) {
       <div className="beats" ref={wrap}>
         <div className="beats__stage">
           <div className="beats__inner">
-            <SectionHead heading={props.heading ? t(props.heading, lang) : undefined} />
+            <SectionHead
+              heading={
+                props.heading
+                  ? t(props.heading, lang)
+                  : lang === 'hi'
+                    ? 'बिक्री कैसे होती है'
+                    : 'How selling works'
+              }
+            />
           <div className="beats__track" ref={track}>
             {list.map((beat, i) => (
               <article className="beat" key={i}>
