@@ -255,35 +255,6 @@ export function Layout({ children }: { children: ReactNode }) {
     )
     sections.forEach((el) => io.observe(el))
 
-    // section stack: each band holds while the next slides over it, and the
-    // outgoing one eases back and dims. Reads scroll position only.
-    const mainEl = document.querySelector<HTMLElement>('main')
-    const stackSections = Array.from(document.querySelectorAll<HTMLElement>('main > .section'))
-    const wantsStack =
-      window.innerWidth >= 1024 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (mainEl && wantsStack && stackSections.length > 2) {
-      mainEl.classList.add('stack')
-      const restack = () => {
-        stackSections.forEach((section, i) => {
-          const next = stackSections[i + 1]
-          if (!next) return
-          const r = next.getBoundingClientRect()
-          const covered = Math.min(Math.max(1 - r.top / window.innerHeight, 0), 1)
-          section.style.transform = `scale(${(1 - covered * 0.04).toFixed(4)})`
-          section.style.opacity = `${(1 - covered * 0.28).toFixed(3)}`
-        })
-      }
-      const onStackScroll = () => {
-        if (frame) return
-        frame = window.requestAnimationFrame(() => {
-          frame = 0
-          restack()
-        })
-      }
-      restack()
-      window.addEventListener('scroll', onStackScroll, { passive: true })
-    }
-
     // the hero photo answers the scroll instead of drifting on its own
     const hero = document.querySelector('.hero')
     let frame = 0
