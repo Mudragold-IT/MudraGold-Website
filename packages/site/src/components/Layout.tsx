@@ -43,6 +43,7 @@ function Header({ lang, path }: { lang: Lang; path: string }) {
             </a>
           </div>
         </div>
+        <div className="site-nav-wrap">
         <nav className="site-nav" aria-label="Main">
           <ul className="site-nav__list">
             {MAIN_NAV.map((item) => {
@@ -57,6 +58,7 @@ function Header({ lang, path }: { lang: Lang; path: string }) {
             })}
           </ul>
         </nav>
+        </div>
       </header>
     </>
   )

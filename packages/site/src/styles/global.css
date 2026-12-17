@@ -166,17 +166,45 @@ p:last-child { margin-bottom: 0; }
 .lang-switch:hover { background: rgba(255, 255, 255, 0.12); }
 .header-call { display: none; }
 
-.site-nav {
+/* On a phone the nav is a deliberate sideways-scrolling strip: the fade on the
+   right edge is the affordance that there is more to scroll to. */
+.site-nav-wrap {
+  position: relative;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.site-nav-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 76px;
+  background: linear-gradient(to right, rgba(11, 42, 74, 0) 0%, rgba(11, 42, 74, 0.9) 42%, var(--navy) 64%);
+  pointer-events: none;
+}
+.site-nav-wrap::before {
+  content: '\203A';
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold-soft);
+  font-size: 1.5rem;
+  line-height: 1;
+  pointer-events: none;
+  z-index: 1;
+}
+.site-nav {
   overflow-x: auto;
   scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
 }
 .site-nav::-webkit-scrollbar { display: none; }
 .site-nav__list {
   display: flex;
   gap: 4px;
   margin: 0 auto;
-  padding: 6px 16px;
+  padding: 6px 24px 6px 16px;
   max-width: var(--container);
   list-style: none;
   width: max-content;
@@ -497,6 +525,7 @@ main { display: block; }
   .grid--4 { grid-template-columns: repeat(4, 1fr); }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .header-call { display: inline-flex; }
+  .site-nav-wrap::after, .site-nav-wrap::before { display: none; }
   .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; }
 }
 

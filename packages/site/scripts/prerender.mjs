@@ -1,6 +1,6 @@
 // Renders every route to real HTML after `vite build` + the SSR build.
 // Output: dist/site - that is the folder Cloudflare Pages publishes.
-import { readFileSync, writeFileSync, mkdirSync, cpSync, existsSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
@@ -63,12 +63,19 @@ function headFor({ title, description, route, lang, ogImage, noindex, isPost }) 
 function writeRoute(route, html, head) {
   const page = template.replace('<!--head-->', head).replace('<!--app-html-->', html)
   const clean = route === '/' ? '' : route.replace(/\/$/, '')
-  const dir = join(outDir, clean)
+  if (clean === '') {
+    writeFileSync(join(outDir, 'index.html'), page)
+    return
+  }
+  // Flat files, so /about is served with a 200 and no trailing-slash redirect:
+  // every internal link and every canonical URL uses the no-slash form.
+  const dir = dirname(join(outDir, clean))
   mkdirSync(dir, { recursive: true })
-  writeFileSync(join(dir, 'index.html'), page)
+  writeFileSync(join(outDir, clean + '.html'), page)
 }
 
 // start from the built client output so /assets and /img come across
+rmSync(outDir, { recursive: true, force: true })
 cpSync(clientDir, outDir, { recursive: true })
 
 const routes = []
