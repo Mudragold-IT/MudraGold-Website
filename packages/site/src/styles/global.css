@@ -77,6 +77,10 @@ body {
 img { max-width: 100%; display: block; }
 
 a { color: var(--emerald); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+/* A bare <button> takes the browser's 13.3px default; nothing on this page is
+   allowed below 14px, so buttons inherit the page size and every rule that
+   wants something else sets it. */
+button { font: inherit; }
 
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
 
