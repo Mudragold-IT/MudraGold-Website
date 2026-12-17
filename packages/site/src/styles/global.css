@@ -240,6 +240,12 @@ main { display: block; }
   /* the phone hero is tight on purpose: the first button has to be on the
      first screen without taking the body copy below 16px */
   .hero__eyebrow { margin-bottom: 10px; }
+/* two phrases, one per line on a phone, dot dropped: no line ends on a separator */
+@media (max-width: 560px) {
+  .hero__eyebrow > span.hero__eyebrow-phrase { display: block; }
+  .hero__eyebrow > span.hero__eyebrow-sep { display: none; }
+}
+
   .hero h1 { margin-bottom: 10px; }
   .hero .btn-row { margin-top: 18px; }
   .hero--photo .hero__bg {

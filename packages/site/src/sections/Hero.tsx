@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import type { LocalizedString, Link as LinkT } from '@mudra/content-schema'
 import { t } from '../lib/i18n'
 import { Cta } from '../components/Cta'
@@ -47,6 +48,23 @@ function Headline({ text }: { text: string }) {
   )
 }
 
+// The eyebrow is two phrases with a dot between them. On a phone each phrase
+// takes its own line and the dot is dropped, so no line ends on a separator.
+function HeroEyebrow({ text }: { text: string }) {
+  const parts = text.split('\u00b7').map((part) => part.trim()).filter(Boolean)
+  if (parts.length < 2) return <p className="hero__eyebrow">{text}</p>
+  return (
+    <p className="hero__eyebrow">
+      {parts.map((part, i) => (
+        <Fragment key={i}>
+          {i > 0 ? <span className="hero__eyebrow-sep" aria-hidden="true">{' \u00b7 '}</span> : null}
+          <span className="hero__eyebrow-phrase">{part}</span>
+        </Fragment>
+      ))}
+    </p>
+  )
+}
+
 function BrandLockup({ lang }: { lang: Lang }) {
   return (
     <div className="lockup">
@@ -84,11 +102,13 @@ export function Hero(props: Props, ctx: Ctx) {
           }
         >
           <div className="hero__copy">
-            <p className="hero__eyebrow">
-              {lang === 'hi'
-                ? 'सोना और चांदी खरीदने वाले · गोरखपुर और लखनऊ'
-                : 'Gold and silver buyers \u00b7 Gorakhpur & Lucknow'}
-            </p>
+            <HeroEyebrow
+              text={
+                lang === 'hi'
+                  ? 'सोना और चांदी खरीदने वाले · गोरखपुर और लखनऊ'
+                  : 'Gold and silver buyers \u00b7 Gorakhpur & Lucknow'
+              }
+            />
             <h1>
               <Headline text={t(props.heading, lang)} />
             </h1>
