@@ -135,6 +135,7 @@ const BLOCK_FIELDS: Record<BlockType, FieldDescriptor[]> = {
     { name: 'heading', type: 'text', label: 'Heading', required: true },
     { name: 'intro', type: 'text', label: 'Intro' },
     { name: 'items', type: 'array', label: 'Videos' },
+    { name: 'cta', type: 'link', label: 'Link under the videos' },
   ],
 }
 

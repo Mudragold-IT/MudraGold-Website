@@ -1,7 +1,8 @@
 import { useRef, useState } from 'react'
-import type { LocalizedString } from '@mudra/content-schema'
+import type { Link as LinkT, LocalizedString } from '@mudra/content-schema'
 import { t, type Lang } from '../lib/i18n'
 import { Section, SectionHead } from '../components/Section'
+import { Cta } from '../components/Cta'
 import type { Ctx } from './types'
 
 type Item = {
@@ -10,7 +11,7 @@ type Item = {
   caption?: LocalizedString | null
   note?: LocalizedString | null
 }
-type Props = { heading: LocalizedString; intro?: LocalizedString | null; items: Item[] }
+type Props = { heading: LocalizedString; intro?: LocalizedString | null; items: Item[]; cta?: LinkT | null }
 
 /**
  * One video. The poster is drawn as its own image over the player until the
@@ -70,6 +71,11 @@ export function TestimonialVideos(props: Props, ctx: Ctx) {
           </figure>
         ))}
       </div>
+      {props.cta ? (
+        <div className="btn-row">
+          <Cta link={props.cta} lang={lang} variant="outline" />
+        </div>
+      ) : null}
     </Section>
   )
 }

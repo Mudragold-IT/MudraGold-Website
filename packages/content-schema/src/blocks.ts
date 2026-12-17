@@ -188,6 +188,7 @@ export const TestimonialVideosBlock = z.object({
       }),
     )
     .min(1),
+  cta: Link.optional(),
 })
 
 export const BLOCK_SCHEMAS = {

@@ -183,7 +183,7 @@ main { display: block; }
    it, so a softer image still reads as a brand rather than a snapshot. */
 .hero--photo {
   background-image:
-    linear-gradient(100deg, rgba(13, 26, 107, 0.96) 0%, rgba(20, 40, 160, 0.88) 46%, rgba(20, 40, 160, 0.42) 100%),
+    linear-gradient(100deg, rgba(9, 18, 82, 0.985) 0%, rgba(12, 24, 104, 0.97) 38%, rgba(17, 33, 142, 0.9) 68%, rgba(20, 40, 160, 0.76) 100%),
     var(--hero-img);
   background-size: cover;
   background-position: center 45%;
@@ -238,6 +238,9 @@ main { display: block; }
 .lockup__phone { color: #ffffff; font-weight: 600; font-size: clamp(1rem, 3.4vw, 1.14rem); letter-spacing: 0.02em; }
 .lockup__site { color: var(--gold-soft); font-weight: 500; font-size: clamp(0.86rem, 2.8vw, 0.96rem); }
 .hero__photo .ph { min-height: 280px; border-radius: var(--radius-lg); }
+@media (min-width: 860px) {
+  .hero__photo .lockup__meta { display: none; }
+}
 
 /* frosted glass card over the photo: the one piece of glass in the design */
 .glass {
@@ -618,8 +621,9 @@ main { display: block; }
 /* LinkedIn is expected but no address exists yet: shown, not clickable, and
    never given a guessed URL. */
 .footer-social__link--pending {
-  border-style: dashed; border-color: rgba(255, 255, 255, 0.26);
-  color: rgba(255, 255, 255, 0.62); cursor: default;
+  border-color: rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.58); cursor: default;
 }
 .footer-social__link--pending::after {
   content: 'soon'; margin-left: 8px; font-size: 0.68rem; letter-spacing: 0.12em;

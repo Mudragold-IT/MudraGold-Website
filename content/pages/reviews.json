@@ -1,154 +1,154 @@
 {
-  "id": "reviews",
-  "lang": "en",
-  "route": "/reviews",
-  "title": {
-    "en": "Customer reviews | Mudra Gold"
-  },
-  "meta_description": {
-    "en": "What customers say about selling gold and silver at Mudra Gold in Gorakhpur and Lucknow."
-  },
-  "og_title": {
-    "en": "Customer reviews | Mudra Gold"
-  },
-  "og_description": {
-    "en": "What customers say about selling gold and silver at Mudra Gold in Gorakhpur and Lucknow."
-  },
-  "og_image": "/img/og-default.png",
-  "noindex": false,
-  "status": "published",
-  "placeholder": true,
-  "blocks": [
-    {
-      "id": "hero-48",
-      "type": "hero",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "What customers say"
-        },
-        "subheading": {
-          "en": "Quotes from people who have sold at our branches."
-        },
-        "image": null,
-        "primary_cta": {
-          "label": {
-            "en": "Call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "WhatsApp us"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "variant": "plain"
-      }
+ "id": "reviews",
+ "lang": "en",
+ "route": "/reviews",
+ "title": {
+  "en": "Customer reviews | Mudra Gold"
+ },
+ "meta_description": {
+  "en": "What customers say about selling gold and silver at Mudra Gold in Gorakhpur and Lucknow."
+ },
+ "og_title": {
+  "en": "Customer reviews | Mudra Gold"
+ },
+ "og_description": {
+  "en": "What customers say about selling gold and silver at Mudra Gold in Gorakhpur and Lucknow."
+ },
+ "og_image": "/img/og-default.png",
+ "noindex": false,
+ "status": "published",
+ "placeholder": true,
+ "blocks": [
+  {
+   "id": "hero-48",
+   "type": "hero",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "What customers say"
     },
-    {
-      "id": "card_grid-49",
-      "type": "card_grid",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Reviews"
-        },
-        "source": "testimonials",
-        "limit": 12,
-        "columns": 3
-      }
+    "subheading": {
+     "en": "Quotes from people who have sold at our branches."
     },
-    {
-      "id": "customer-videos",
-      "type": "testimonial_videos",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Hear it from a customer",
-          "hi": "ग्राहक से सुनिए"
-        },
-        "intro": {
-          "en": "Customers who sold gold at Mudra Gold, in their own words. Press play; the sound starts only when you do."
-        },
-        "items": [
-          {
-            "video": "/video/testimonial-1.mp4",
-            "poster": "/img/testimonial-1-poster.jpg",
-            "caption": {
-              "en": "A customer after selling at Mudra Gold"
-            },
-            "note": {
-              "en": "Recorded at our branch. 27 seconds."
-            }
-          },
-          {
-            "video": "/video/testimonial-2.mp4",
-            "poster": "/img/testimonial-2-poster.jpg",
-            "caption": {
-              "en": "Another customer, after selling at Mudra Gold"
-            },
-            "note": {
-              "en": "Recorded at our branch. 31 seconds."
-            }
-          },
-          {
-            "video": "/video/testimonial-3.mp4",
-            "poster": "/img/testimonial-3-poster.jpg",
-            "caption": {
-              "en": "Another customer, after selling at Mudra Gold"
-            },
-            "note": {
-              "en": "Recorded at our branch. 56 seconds."
-            }
-          }
-        ]
-      }
+    "image": null,
+    "primary_cta": {
+     "label": {
+      "en": "Call 9621319818"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
     },
-    {
-      "id": "rich_text-50",
-      "type": "rich_text",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Google reviews"
-        },
-        "body": {
-          "en": "Each branch has its own Google Business Profile, and customers leave their reviews there. The link to each profile will be added here.\n\nA quote is published on this page only when the customer has agreed to it in writing."
-        },
-        "bullets": [],
-        "align": "left"
-      }
+    "secondary_cta": {
+     "label": {
+      "en": "WhatsApp us"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
     },
-    {
-      "id": "call_to_action-51",
-      "type": "call_to_action",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Sold at Mudra Gold?"
-        },
-        "body": {
-          "en": "Tell the branch if you are happy to have your words shown here."
-        },
-        "primary_cta": {
-          "label": {
-            "en": "WhatsApp us"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "Call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "tone": "brand"
+    "variant": "plain"
+   }
+  },
+  {
+   "id": "card_grid-49",
+   "type": "card_grid",
+   "hidden": true,
+   "props": {
+    "heading": {
+     "en": "Reviews"
+    },
+    "source": "testimonials",
+    "limit": 12,
+    "columns": 3
+   }
+  },
+  {
+   "id": "customer-videos",
+   "type": "testimonial_videos",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Hear it from a customer",
+     "hi": "ग्राहक से सुनिए"
+    },
+    "intro": {
+     "en": "Customers who sold gold at Mudra Gold, in their own words. Press play; the sound starts only when you do."
+    },
+    "items": [
+     {
+      "video": "/video/testimonial-1.mp4",
+      "poster": "/img/testimonial-1-poster.jpg",
+      "caption": {
+       "en": "A customer after selling at Mudra Gold"
+      },
+      "note": {
+       "en": "Recorded at our branch. 27 seconds."
       }
-    }
-  ]
+     },
+     {
+      "video": "/video/testimonial-2.mp4",
+      "poster": "/img/testimonial-2-poster.jpg",
+      "caption": {
+       "en": "Another customer, after selling at Mudra Gold"
+      },
+      "note": {
+       "en": "Recorded at our branch. 31 seconds."
+      }
+     },
+     {
+      "video": "/video/testimonial-3.mp4",
+      "poster": "/img/testimonial-3-poster.jpg",
+      "caption": {
+       "en": "Another customer, after selling at Mudra Gold"
+      },
+      "note": {
+       "en": "Recorded at our branch. 56 seconds."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rich_text-50",
+   "type": "rich_text",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Google reviews"
+    },
+    "body": {
+     "en": "Each branch has its own Google Business Profile, and customers leave their reviews there. The link to each profile will be added here.\n\nA quote is published on this page only when the customer has agreed to it in writing."
+    },
+    "bullets": [],
+    "align": "left"
+   }
+  },
+  {
+   "id": "call_to_action-51",
+   "type": "call_to_action",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Sold at Mudra Gold?"
+    },
+    "body": {
+     "en": "Tell the branch if you are happy to have your words shown here."
+    },
+    "primary_cta": {
+     "label": {
+      "en": "WhatsApp us"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "Call 9621319818"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
+    },
+    "tone": "brand"
+   }
+  }
+ ]
 }

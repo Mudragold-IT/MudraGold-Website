@@ -1,392 +1,434 @@
 {
-  "id": "home",
-  "lang": "en",
-  "route": "/",
-  "title": {
-    "en": "Mudra Gold | Gold and silver buyers in Gorakhpur and Lucknow"
+ "id": "home",
+ "lang": "en",
+ "route": "/",
+ "title": {
+  "en": "Mudra Gold | Gold and silver buyers in Gorakhpur and Lucknow"
+ },
+ "meta_description": {
+  "en": "Mudra Gold buys old gold and silver at the live market rate in Gorakhpur and Lucknow. Free purity test, cash or bank transfer before you leave. Call 9621319818."
+ },
+ "og_title": {
+  "en": "Mudra Gold | Gold and silver buyers in Gorakhpur and Lucknow"
+ },
+ "og_description": {
+  "en": "Mudra Gold buys old gold and silver at the live market rate in Gorakhpur and Lucknow. Free purity test, cash or bank transfer before you leave. Call 9621319818."
+ },
+ "og_image": "/img/og-default.png",
+ "noindex": false,
+ "status": "published",
+ "placeholder": false,
+ "blocks": [
+  {
+   "id": "hero-1",
+   "type": "hero",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Sona Becho, Nagad Pao",
+     "hi": "सोना बेचिये, नगद पाइये"
+    },
+    "subheading": {
+     "en": "Mudra Gold buys your old gold and silver at the live market rate, in Gorakhpur and Lucknow. Free purity test, cash or bank transfer before you leave the branch."
+    },
+    "image": "/img/hero-store-wide.jpg",
+    "primary_cta": {
+     "label": {
+      "en": "See how selling works"
+     },
+     "href": "/sell-gold",
+     "kind": "internal"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "Our branches"
+     },
+     "href": "/branches",
+     "kind": "internal"
+    },
+    "variant": "plain",
+    "rate_card": {
+     "enabled": true,
+     "heading": {
+      "en": "Today's rate"
+     },
+     "text": {
+      "en": "The rate moves through the day, so the branch quotes it when you are at the counter. Call or message for the rate right now."
+     },
+     "primary_cta": {
+      "label": {
+       "en": "Call 9621319818"
+      },
+      "href": "tel:+919621319818",
+      "kind": "tel"
+     },
+     "secondary_cta": {
+      "label": {
+       "en": "WhatsApp us"
+      },
+      "href": "https://wa.me/919621319818",
+      "kind": "whatsapp"
+     }
+    },
+    "image_alt": {
+     "en": "Inside a Mudra Gold branch: the counter, the laptop and the seating where customers wait"
+    },
+    "image_mobile": "/img/hero-store-mobile.jpg"
+   }
   },
-  "meta_description": {
-    "en": "Mudra Gold buys old gold and silver at the live market rate in Gorakhpur and Lucknow. Free purity test, cash or bank transfer before you leave. Call 9621319818."
+  {
+   "id": "bento-why",
+   "type": "bento_grid",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "What you get at the counter"
+    },
+    "intro": {
+     "en": "No appointment, no obligation to sell, and nothing you have to buy."
+    },
+    "items": [
+     {
+      "icon": null,
+      "title": {
+       "en": "Free cleaning and purity test"
+      },
+      "text": {
+       "en": "Every article is cleaned and purity tested in front of you. Nothing is charged for it, and there is no charge for a valuation either."
+      },
+      "span": "wide",
+      "accent": true
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "The live rate, at the counter"
+      },
+      "text": {
+       "en": "The rate is checked on the screen at the moment your gold is weighed, and the full working is shown to you before anything is paid."
+      },
+      "span": "tall",
+      "accent": false
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Paid before you leave"
+      },
+      "text": {
+       "en": "Cash up to ₹10,000. Above that, bank transfer."
+      },
+      "span": "normal",
+      "accent": false
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Pledged gold settled"
+      },
+      "text": {
+       "en": "Bring the pledge slip. We pay the lender the amount due and buy the gold, and your interest on that pledge stops that day."
+      },
+      "span": "normal",
+      "accent": false
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Three branches, one number"
+      },
+      "text": {
+       "en": "Two in Gorakhpur and one in Lucknow, with Ashiyana opening soon. The same number reaches all of them."
+      },
+      "span": "wide",
+      "accent": false
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Silver too"
+      },
+      "text": {
+       "en": "Silver is bought in any legal form: jewellery, coins, bars and articles."
+      },
+      "span": "tall",
+      "accent": false
+     }
+    ]
+   }
   },
-  "og_title": {
-    "en": "Mudra Gold | Gold and silver buyers in Gorakhpur and Lucknow"
+  {
+   "id": "process_steps-3",
+   "type": "process_steps",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "How selling works"
+    },
+    "steps": [
+     {
+      "icon": null,
+      "title": {
+       "en": "Bring it to the branch"
+      },
+      "text": {
+       "en": "Walk in with your gold. No appointment needed."
+      }
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Free cleaning"
+      },
+      "text": {
+       "en": "The article is cleaned first, so the purity test reads true."
+      }
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Purity test"
+      },
+      "text": {
+       "en": "A scientific purity test, done in front of you."
+      }
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Weighing"
+      },
+      "text": {
+       "en": "Weighed on a calibrated machine, in front of you."
+      }
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Rate check"
+      },
+      "text": {
+       "en": "The rate is checked at that moment, against the live market rate."
+      }
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Payment"
+      },
+      "text": {
+       "en": "You are paid by cash or bank transfer before you leave."
+      }
+     }
+    ]
+   }
   },
-  "og_description": {
-    "en": "Mudra Gold buys old gold and silver at the live market rate in Gorakhpur and Lucknow. Free purity test, cash or bank transfer before you leave. Call 9621319818."
-  },
-  "og_image": "/img/og-default.png",
-  "noindex": false,
-  "status": "published",
-  "placeholder": false,
-  "blocks": [
-    {
-      "id": "hero-1",
-      "type": "hero",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Sona Becho, Nagad Pao",
-          "hi": "सोना बेचिये, नगद पाइये"
-        },
-        "subheading": {
-          "en": "Mudra Gold buys your old gold and silver at the live market rate, in Gorakhpur and Lucknow. Free purity test, cash or bank transfer before you leave the branch."
-        },
-        "image": "/img/hero-store-wide.jpg",
-        "primary_cta": {
-          "label": {
-            "en": "See how selling works"
-          },
-          "href": "/sell-gold",
-          "kind": "internal"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "Our branches"
-          },
-          "href": "/branches",
-          "kind": "internal"
-        },
-        "variant": "plain",
-        "rate_card": {
-          "enabled": true,
-          "heading": {
-            "en": "Today's rate"
-          },
-          "text": {
-            "en": "The rate moves through the day, so the branch quotes it when you are at the counter. Call or message for the rate right now."
-          },
-          "primary_cta": {
-            "label": {
-              "en": "Call 9621319818"
-            },
-            "href": "tel:+919621319818",
-            "kind": "tel"
-          },
-          "secondary_cta": {
-            "label": {
-              "en": "WhatsApp us"
-            },
-            "href": "https://wa.me/919621319818",
-            "kind": "whatsapp"
-          }
-        },
-        "image_alt": {
-          "en": "Inside a Mudra Gold branch: the counter, the laptop and the seating where customers wait"
-        },
-        "image_mobile": "/img/hero-store-mobile.jpg"
-      }
+  {
+   "id": "estimator",
+   "type": "value_estimator",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Tell us what you have"
     },
-    {
-      "id": "bento-why",
-      "type": "bento_grid",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "What you get at the counter"
-        },
-        "intro": {
-          "en": "No appointment, no obligation to sell, and nothing you have to buy."
-        },
-        "items": [
-          {
-            "icon": null,
-            "title": {
-              "en": "Free cleaning and purity test"
-            },
-            "text": {
-              "en": "Every article is cleaned and purity tested in front of you. Nothing is charged for it, and there is no charge for a valuation either."
-            },
-            "span": "wide",
-            "accent": true
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "The live rate, at the counter"
-            },
-            "text": {
-              "en": "The rate is checked on the screen at the moment your gold is weighed, and the full working is shown to you before anything is paid."
-            },
-            "span": "tall",
-            "accent": false
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Paid before you leave"
-            },
-            "text": {
-              "en": "Cash up to ₹10,000. Above that, bank transfer."
-            },
-            "span": "normal",
-            "accent": false
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Pledged gold settled"
-            },
-            "text": {
-              "en": "Bring the pledge slip. We pay the lender the amount due and buy the gold, and your interest on that pledge stops that day."
-            },
-            "span": "normal",
-            "accent": false
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Three branches, one number"
-            },
-            "text": {
-              "en": "Two in Gorakhpur and one in Lucknow, with Ashiyana opening soon. The same number reaches all of them."
-            },
-            "span": "wide",
-            "accent": false
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Silver too"
-            },
-            "text": {
-              "en": "Silver is bought in any legal form: jewellery, coins, bars and articles."
-            },
-            "span": "tall",
-            "accent": false
-          }
-        ]
-      }
+    "body": {
+     "en": "Move the slider to the weight you have and pick the purity. The branch receives those details with your message, so you are not starting from scratch when you walk in."
     },
-    {
-      "id": "process_steps-3",
-      "type": "process_steps",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "How selling works"
-        },
-        "steps": [
-          {
-            "icon": null,
-            "title": {
-              "en": "Bring it to the branch"
-            },
-            "text": {
-              "en": "Walk in with your gold. No appointment needed."
-            }
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Free cleaning"
-            },
-            "text": {
-              "en": "The article is cleaned first, so the purity test reads true."
-            }
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Purity test"
-            },
-            "text": {
-              "en": "A scientific purity test, done in front of you."
-            }
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Weighing"
-            },
-            "text": {
-              "en": "Weighed on a calibrated machine, in front of you."
-            }
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Rate check"
-            },
-            "text": {
-              "en": "The rate is checked at that moment, against the live market rate."
-            }
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Payment"
-            },
-            "text": {
-              "en": "You are paid by cash or bank transfer before you leave."
-            }
-          }
-        ]
-      }
+    "min_grams": 1,
+    "max_grams": 200,
+    "step_grams": 0.5,
+    "default_grams": 10,
+    "purity_options": [
+     {
+      "label": {
+       "en": "22K"
+      },
+      "value": 22
+     },
+     {
+      "label": {
+       "en": "24K"
+      },
+      "value": 24
+     },
+     {
+      "label": {
+       "en": "18K"
+      },
+      "value": 18
+     }
+    ],
+    "quick_amounts": [
+     2,
+     5,
+     10
+    ],
+    "note": {
+     "en": "The rate moves through the day, so no figure is worked out on this page. Your weight and purity go to the branch with one tap."
     },
-    {
-      "id": "estimator",
-      "type": "value_estimator",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Tell us what you have"
-        },
-        "body": {
-          "en": "Move the slider to the weight you have and pick the purity. The branch receives those details with your message, so you are not starting from scratch when you walk in."
-        },
-        "min_grams": 1,
-        "max_grams": 200,
-        "step_grams": 0.5,
-        "default_grams": 10,
-        "purity_options": [
-          {
-            "label": {
-              "en": "22K"
-            },
-            "value": 22
-          },
-          {
-            "label": {
-              "en": "24K"
-            },
-            "value": 24
-          },
-          {
-            "label": {
-              "en": "18K"
-            },
-            "value": 18
-          }
-        ],
-        "quick_amounts": [
-          2,
-          5,
-          10
-        ],
-        "note": {
-          "en": "The rate moves through the day, so no figure is worked out on this page. Your weight and purity go to the branch with one tap."
-        },
-        "whatsapp_message": {
-          "en": "नमस्ते मुद्रा गोल्ड, मैं अपनी सोने की valuation जानना चाहता हूं। मेरा वज़न: {weight} ग्राम, शुद्धता: {purity}। क्या आप बता सकते हैं मुझे इसका valuation क्या मिलेगा?"
-        },
-        "call_cta": {
-          "label": {
-            "en": "Or call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "whatsapp_cta_label": {
-          "en": "Calculate"
-        },
-        "handoff_note": {
-          "en": "The exact value is confirmed on WhatsApp, after the branch sees your weight and purity."
-        }
-      }
+    "whatsapp_message": {
+     "en": "नमस्ते मुद्रा गोल्ड, मैं अपनी सोने की valuation जानना चाहता हूं। मेरा वज़न: {weight} ग्राम, शुद्धता: {purity}। क्या आप बता सकते हैं मुझे इसका valuation क्या मिलेगा?"
     },
-    {
-      "id": "image_text-4",
-      "type": "image_text",
-      "hidden": false,
-      "props": {
-        "image": "/img/branch-interior.jpg",
-        "alt": {
-          "en": "Inside a Mudra Gold branch: seating, the counter and the gold purity testing machine"
-        },
-        "heading": {
-          "en": "A gold buyer, not a jeweller"
-        },
-        "body": {
-          "en": "A jeweller sells you new gold. We buy the gold you already have.\n\nThere is no exchange, no new making charge and nothing you have to buy. You bring the gold, you watch the purity test and the weighing, you see the rate checked in front of you, and you are paid before you leave."
-        },
-        "image_side": "right",
-        "cta": {
-          "label": {
-            "en": "See how selling works"
-          },
-          "href": "/sell-gold",
-          "kind": "internal"
-        }
-      }
+    "call_cta": {
+     "label": {
+      "en": "Or call 9621319818"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
     },
-    {
-      "id": "card_grid-5",
-      "type": "card_grid",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Our branches"
-        },
-        "source": "branches",
-        "limit": 3,
-        "columns": 3
-      }
+    "whatsapp_cta_label": {
+     "en": "Calculate"
     },
-    {
-      "id": "card_grid-6",
-      "type": "card_grid",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "What customers say"
-        },
-        "source": "testimonials",
-        "limit": 3,
-        "columns": 3
-      }
-    },
-    {
-      "id": "offer_strip-7",
-      "type": "offer_strip",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Running at our branches"
-        },
-        "offer_id": null,
-        "style": "bar"
-      }
-    },
-    {
-      "id": "faq_accordion-8",
-      "type": "faq_accordion",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Common questions"
-        },
-        "source": "collection",
-        "faq_ids": [],
-        "limit": 3
-      }
-    },
-    {
-      "id": "call_to_action-9",
-      "type": "call_to_action",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Bring your gold today"
-        },
-        "body": {
-          "en": "Free purity test. No obligation to sell. Payment before you leave."
-        },
-        "primary_cta": {
-          "label": {
-            "en": "Call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "WhatsApp us"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "tone": "brand"
-      }
+    "handoff_note": {
+     "en": "The exact value is confirmed on WhatsApp, after the branch sees your weight and purity."
     }
-  ]
+   }
+  },
+  {
+   "id": "image_text-4",
+   "type": "image_text",
+   "hidden": false,
+   "props": {
+    "image": "/img/branch-interior.jpg",
+    "alt": {
+     "en": "Inside a Mudra Gold branch: seating, the counter and the gold purity testing machine"
+    },
+    "heading": {
+     "en": "A gold buyer, not a jeweller"
+    },
+    "body": {
+     "en": "A jeweller sells you new gold. We buy the gold you already have.\n\nThere is no exchange, no new making charge and nothing you have to buy. You bring the gold, you watch the purity test and the weighing, you see the rate checked in front of you, and you are paid before you leave."
+    },
+    "image_side": "right",
+    "cta": {
+     "label": {
+      "en": "See how selling works"
+     },
+     "href": "/sell-gold",
+     "kind": "internal"
+    }
+   }
+  },
+  {
+   "id": "card_grid-5",
+   "type": "card_grid",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Our branches"
+    },
+    "source": "branches",
+    "limit": 3,
+    "columns": 3
+   }
+  },
+  {
+   "id": "card_grid-6",
+   "type": "card_grid",
+   "hidden": true,
+   "props": {
+    "heading": {
+     "en": "What customers say"
+    },
+    "source": "testimonials",
+    "limit": 3,
+    "columns": 3
+   }
+  },
+  {
+   "id": "testimonial-videos-home",
+   "type": "testimonial_videos",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "What customers say"
+    },
+    "intro": {
+     "en": "Customers who sold gold at Mudra Gold, in their own words. Press play; the sound starts only when you do."
+    },
+    "items": [
+     {
+      "video": "/video/testimonial-1.mp4",
+      "poster": "/img/testimonial-1-poster.jpg",
+      "caption": {
+       "en": "A customer after selling at Mudra Gold"
+      },
+      "note": {
+       "en": "Recorded at our branch. 27 seconds."
+      }
+     },
+     {
+      "video": "/video/testimonial-2.mp4",
+      "poster": "/img/testimonial-2-poster.jpg",
+      "caption": {
+       "en": "Another customer, after selling at Mudra Gold"
+      },
+      "note": {
+       "en": "Recorded at our branch. 31 seconds."
+      }
+     }
+    ],
+    "cta": {
+     "label": {
+      "en": "See all three videos"
+     },
+     "href": "/reviews",
+     "kind": "internal"
+    }
+   }
+  },
+  {
+   "id": "offer_strip-7",
+   "type": "offer_strip",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Running at our branches"
+    },
+    "offer_id": null,
+    "style": "bar"
+   }
+  },
+  {
+   "id": "faq_accordion-8",
+   "type": "faq_accordion",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Common questions"
+    },
+    "source": "collection",
+    "faq_ids": [],
+    "limit": 3
+   }
+  },
+  {
+   "id": "call_to_action-9",
+   "type": "call_to_action",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Bring your gold today"
+    },
+    "body": {
+     "en": "Free purity test. No obligation to sell. Payment before you leave."
+    },
+    "primary_cta": {
+     "label": {
+      "en": "Call 9621319818"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "WhatsApp us"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
+    },
+    "tone": "brand"
+   }
+  }
+ ]
 }
