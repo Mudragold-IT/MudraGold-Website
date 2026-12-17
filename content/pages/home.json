@@ -288,9 +288,9 @@
       "type": "image_text",
       "hidden": false,
       "props": {
-        "image": null,
+        "image": "/img/shop-front.jpg",
         "alt": {
-          "en": "Photo placeholder — the counter at a Mudra Gold branch"
+          "en": "Mudra Gold glass front with its printed panels: Sona Bechiye Nagad Paiye, transparent process, instant payment"
         },
         "heading": {
           "en": "A gold buyer, not a jeweller"

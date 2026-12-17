@@ -81,6 +81,25 @@
       }
     },
     {
+      "id": "counter-photo",
+      "type": "image_text",
+      "hidden": false,
+      "props": {
+        "image": "/img/counter-interior.jpg",
+        "alt": {
+          "en": "Inside a Mudra Gold branch: the counter, the gold purity testing machine and seating"
+        },
+        "heading": {
+          "en": "Inside the branch"
+        },
+        "body": {
+          "en": "The counter, the purity testing machine and a seat while you wait. This is where your gold is cleaned, tested and weighed, with you standing there watching it happen."
+        },
+        "image_side": "left",
+        "image_size": "default"
+      }
+    },
+    {
       "id": "rich_text-38",
       "type": "rich_text",
       "hidden": false,
