@@ -842,7 +842,7 @@ main { display: block; }
 @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
   .pan { height: calc(100vh + var(--pan-count, 6) * 34vh); position: relative; }
   .pan__stage {
-    position: sticky; top: 92px; overflow: hidden;
+    position: sticky; top: 150px; overflow: hidden;
     display: flex; align-items: center; gap: 28px;
   }
   .steps--pan {
