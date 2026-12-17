@@ -283,6 +283,25 @@ main { display: block; }
   .hero__mark .lockup__art { width: clamp(170px, 22vw, 290px); }
   .hero__mark .lockup { gap: 8px; }
 }
+/* One gold thread down the page. Decoration only: it sits behind the content,
+   ignores the pointer, and never takes part in layout. No JavaScript means a
+   plain hairline instead, so nothing has to animate to be understood. */
+.thread {
+  position: absolute; inset: 0 0 auto 0; z-index: 0; pointer-events: none;
+  color: var(--gold); overflow: hidden;
+}
+.thread svg { display: block; }
+.thread path { opacity: 0.55; }
+.thread[data-ready='1'] path { opacity: 0.65; }
+@media (max-width: 859px) {
+  .thread { display: none; }
+  /* the phone keeps a simple static hairline instead of a woven path */
+  .thread--static { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .thread path { stroke-dashoffset: 0 !important; }
+}
+
 /* Hero brand plate: the supplied coin and wordmark set on the hero blue, with
    nothing drawn around them. Whitespace and type do the work - no panel, no
    rules, no glow, no shadow on the coin. */
