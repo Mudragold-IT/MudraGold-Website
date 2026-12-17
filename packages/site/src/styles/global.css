@@ -510,8 +510,20 @@ main { display: block; }
 .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 280px)); gap: 22px; }
 .testimonial { margin: 0; }
 .testimonial__frame {
+  position: relative;
   aspect-ratio: 9 / 16; max-width: 280px; border-radius: 20px; overflow: hidden;
   background: #0b1f1b; box-shadow: 0 10px 28px rgba(14, 59, 52, 0.16);
+}
+.testimonial__play {
+  position: absolute; inset: 0; display: block; border: 0; margin: 0; padding: 0;
+  background: #0b1f1b; cursor: pointer; line-height: 0;
+}
+.testimonial__play img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.testimonial__playbtn {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 64px; height: 64px; border-radius: 50%; background: rgba(14, 59, 52, 0.86);
+  color: #fff; display: grid; place-items: center; font-size: 1.25rem;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
 }
 .testimonial__video { display: block; width: 100%; height: 100%; object-fit: cover; }
 .testimonial figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--muted); max-width: 280px; }

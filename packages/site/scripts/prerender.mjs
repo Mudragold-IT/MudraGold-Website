@@ -34,6 +34,45 @@ function otherRoute(route, lang) {
   return route === '/' ? '/hi' : '/hi' + route
 }
 
+// Organization + one LocalBusiness per open branch, from the same content the
+// pages show. No firm name appears here, by the owner's instruction.
+function structuredData(route) {
+  const base = route.replace(/^\/hi/, '') || '/'
+  if (base !== '/' && base !== '/branches' && base !== '/contact') return ''
+  const s = bundle.settings
+  const brand = pick(s.brand_name, 'en')
+  const orgId = ORIGIN + '/#organization'
+  const org = {
+    '@type': 'Organization',
+    '@id': orgId,
+    name: brand,
+    url: ORIGIN + '/',
+    logo: ORIGIN + (s.logo || '/img/logo-lockup.png'),
+    telephone: s.phone_primary,
+  }
+  if (s.email_public) org.email = s.email_public
+  const places = (bundle.branches || [])
+    .filter((b) => b.status === 'open' && b.address && b.address.en && !b.address.en.startsWith('['))
+    .map((b) => ({
+      '@type': 'LocalBusiness',
+      '@id': ORIGIN + '/branches#' + b.id,
+      name: brand + ' - ' + b.name.en + ', ' + b.city.en,
+      url: ORIGIN + '/branches',
+      telephone: b.phone || s.phone_primary,
+      parentOrganization: { '@id': orgId },
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: b.address.en,
+        addressLocality: b.city.en,
+        addressRegion: 'Uttar Pradesh',
+        addressCountry: 'IN',
+        ...(b.pincode ? { postalCode: b.pincode } : {}),
+      },
+    }))
+  const data = { '@context': 'https://schema.org', '@graph': [org, ...places] }
+  return '<script type="application/ld+json">' + JSON.stringify(data) + '</script>'
+}
+
 function headFor({ title, description, route, lang, ogImage, noindex, isPost }) {
   const canonical = ORIGIN + (route === '/' ? '/' : route)
   const other = otherRoute(route, lang)
@@ -57,6 +96,8 @@ function headFor({ title, description, route, lang, ogImage, noindex, isPost }) 
     tags.push(`<link rel="alternate" hreflang="hi-IN" href="${esc(ORIGIN + (lang === 'hi' ? route : other))}" />`)
     tags.push(`<link rel="alternate" hreflang="x-default" href="${esc(ORIGIN + (lang === 'hi' ? other : route))}" />`)
   }
+  const ld = structuredData(route)
+  if (ld) tags.push(ld)
   return tags.join('\n    ')
 }
 
