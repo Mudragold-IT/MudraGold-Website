@@ -1,6 +1,7 @@
 import type { LocalizedString, Link as LinkT } from '@mudra/content-schema'
 import { t } from '../lib/i18n'
 import { Cta } from '../components/Cta'
+import type { CSSProperties } from 'react'
 import type { Lang } from '../lib/i18n'
 import type { Ctx } from './types'
 
@@ -16,6 +17,7 @@ type Props = {
   heading: LocalizedString
   subheading?: LocalizedString
   image?: string | null
+  image_mobile?: string | null
   image_alt?: LocalizedString
   primary_cta: LinkT
   secondary_cta?: LinkT
@@ -52,12 +54,10 @@ export function Hero(props: Props, ctx: Ctx) {
       className={'hero' + (props.image ? ' hero--photo' : '')}
       style={
         props.image
-          ? {
-              backgroundImage:
-                'linear-gradient(100deg, rgba(13,26,107,0.96) 0%, rgba(20,40,160,0.88) 46%, rgba(20,40,160,0.42) 100%), url(' +
-                props.image +
-                ')',
-            }
+          ? ({
+              '--hero-img': 'url(' + props.image + ')',
+              '--hero-img-m': 'url(' + (props.image_mobile || props.image) + ')',
+            } as CSSProperties)
           : undefined
       }
     >

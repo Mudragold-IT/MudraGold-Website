@@ -208,6 +208,26 @@ export function Layout({ children }: { children: ReactNode }) {
     if (canonical) canonical.href = window.location.origin + pathname
   }, [pathname, lang])
 
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    if (!('IntersectionObserver' in window)) return
+    const sections = Array.from(document.querySelectorAll('main .section'))
+    sections.forEach((el) => el.classList.add('reveal'))
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-in')
+            io.unobserve(entry.target)
+          }
+        })
+      },
+      { rootMargin: '0px 0px -8% 0px', threshold: 0.08 },
+    )
+    sections.forEach((el) => io.observe(el))
+    return () => io.disconnect()
+  }, [pathname])
+
   return (
     <>
       <a className="skip-link" href="#main">

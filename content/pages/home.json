@@ -31,7 +31,7 @@
         "subheading": {
           "en": "Mudra Gold buys your old gold and silver at the live market rate, in Gorakhpur and Lucknow. Free purity test, cash or bank transfer before you leave the branch."
         },
-        "image": null,
+        "image": "/img/hero-store-wide.jpg",
         "primary_cta": {
           "label": {
             "en": "See how selling works"
@@ -71,8 +71,9 @@
           }
         },
         "image_alt": {
-          "en": "Photo placeholder — gold coins and jewellery"
-        }
+          "en": "Inside a Mudra Gold branch: the counter, the laptop and the seating where customers wait"
+        },
+        "image_mobile": "/img/hero-store-mobile.jpg"
       }
     },
     {

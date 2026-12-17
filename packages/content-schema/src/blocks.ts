@@ -14,6 +14,7 @@ const Image = ImageRef
 const OptLocalized = LocalizedString.optional()
 
 export const HeroBlock = z.object({
+  image_mobile: z.string().nullable().default(null),
   heading: LocalizedString,
   subheading: OptLocalized,
   image: Image.default(null),
