@@ -638,7 +638,8 @@ main { display: block; }
   /* the brand block and the page list each get real width, so no column has to
      be twelve links tall and there is no empty field under the address */
   .footer-grid { grid-template-columns: 1.9fr 1.9fr 1fr 0.7fr; align-items: start; }
-  .footer-list--2 { columns: 2; column-gap: 22px; }
+  .footer-list--2 { display: block; columns: 2; column-gap: 22px; }
+  .footer-list--2 li { margin-bottom: 9px; }
   .footer-list--2 li { break-inside: avoid; }
 }
 
