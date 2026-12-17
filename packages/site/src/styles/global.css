@@ -836,29 +836,7 @@ main { display: block; }
     .gallery > * { scroll-snap-align: start; }
   }
 
-  /* The process stage: from 1024 up it holds still while the steps travel
-   sideways with the scroll. Transform only, so nothing reflows; the wheel is
-   never captured. Below 1024, or with motion off, it is the plain list. */
-@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
-  .pan { height: calc(100vh + var(--pan-count, 6) * 34vh); position: relative; }
-  .pan__stage {
-    position: sticky; top: 150px; overflow: hidden;
-    display: flex; align-items: center; gap: 28px;
-  }
-  .steps--pan {
-    display: flex; gap: 28px; flex: 0 0 auto;
-    transform: translate3d(calc(var(--p, 0) * -1 * (100% - 74vw)), 0, 0);
-    will-change: transform;
-  }
-  .steps--pan .step {
-    flex: 0 0 clamp(300px, 30vw, 400px);
-    background: var(--white); border: 1px solid var(--line);
-    border-radius: var(--radius-lg); padding: 26px;
-  }
-  .pan__coin { flex: 0 0 auto; width: 44px; height: 44px; opacity: 0.9; }
-}
-
-/* hover, only where a pointer can actually hover */
+  /* hover, only where a pointer can actually hover */
   @media (hover: hover) and (pointer: fine) {
     .card { transition: transform 0.28s ease, box-shadow 0.28s ease; }
     .card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(13, 26, 107, 0.15); }
