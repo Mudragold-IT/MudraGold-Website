@@ -161,23 +161,17 @@ writeFileSync(
 
 // sitemap + robots
 const urls = routes
+  .filter((r) => r.lang !== 'hi')
   .map((r) => {
     const loc = ORIGIN + (r.route === '/' ? '/' : r.route)
-    const alt = otherRoute(r.route, r.lang)
-    return [
-      '  <url>',
-      `    <loc>${esc(loc)}</loc>`,
-      `    <xhtml:link rel="alternate" hreflang="en-IN" href="${esc(ORIGIN + (r.lang === 'hi' ? alt : r.route))}" />`,
-      `    <xhtml:link rel="alternate" hreflang="hi-IN" href="${esc(ORIGIN + (r.lang === 'hi' ? r.route : alt))}" />`,
-      '  </url>',
-    ].join('\n')
+    return ['  <url>', `    <loc>${esc(loc)}</loc>`, '  </url>'].join('\n')
   })
   .join('\n')
 writeFileSync(
   join(outDir, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls}\n</urlset>\n`,
 )
-writeFileSync(join(outDir, 'robots.txt'), `User-agent: *\nDisallow: /admin\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`)
+writeFileSync(join(outDir, 'robots.txt'), `User-agent: *\nDisallow: /admin\nDisallow: /hi\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`)
 
 // old .aspx URLs from the current site, served by Cloudflare Pages itself
 const redirects = bundle.redirects

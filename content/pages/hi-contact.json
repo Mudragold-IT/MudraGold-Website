@@ -19,7 +19,7 @@
   "hi": "संपर्क — मुद्रा गोल्ड।"
  },
  "og_image": "/img/og-default.png",
- "noindex": false,
+ "noindex": true,
  "status": "published",
  "placeholder": true,
  "blocks": [
@@ -46,7 +46,7 @@
     },
     "secondary_cta": {
      "label": {
-      "en": "व्हाट्सऐप"
+      "en": "WhatsApp"
      },
      "href": "https://wa.me/919621319818",
      "kind": "whatsapp"
@@ -93,7 +93,7 @@
     },
     "secondary_cta": {
      "label": {
-      "en": "व्हाट्सऐप"
+      "en": "WhatsApp"
      },
      "href": "https://wa.me/919621319818",
      "kind": "whatsapp"

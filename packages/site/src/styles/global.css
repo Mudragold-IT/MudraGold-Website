@@ -525,8 +525,9 @@ main { display: block; }
 .bottomnav__item {
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   gap: 2px; min-height: 58px; padding: 6px 2px 7px; text-decoration: none;
-  color: #111111; font-size: var(--fs-small); font-weight: 600; letter-spacing: 0.01em;
+  color: #111111; font-size: 0.82rem; font-weight: 600; letter-spacing: 0;
   line-height: 1.15; text-align: center;
+  white-space: nowrap;
 }
 .bottomnav__item svg { width: 22px; height: 22px; display: block; }
 .bottomnav__item[aria-current='page'] { color: var(--emerald); }
@@ -534,7 +535,8 @@ main { display: block; }
 .bottomnav__call {
   border: 0; -webkit-appearance: none; appearance: none; font-family: var(--font-sans);
   margin: 7px 8px 8px 2px; border-radius: 14px; background: var(--gold); color: #111111;
-  font-weight: 800; font-size: var(--fs-small); gap: 3px; min-height: 46px; align-self: center;
+  font-weight: 800; font-size: 0.82rem; gap: 3px; min-height: 46px; align-self: center;
+  white-space: nowrap;
   box-shadow: 0 4px 14px rgba(230, 182, 34, 0.45);
 }
 .bottomnav__call svg { color: #111111; }

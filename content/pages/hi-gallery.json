@@ -19,7 +19,7 @@
   "hi": "गैलरी — मुद्रा गोल्ड।"
  },
  "og_image": "/img/og-default.png",
- "noindex": false,
+ "noindex": true,
  "status": "published",
  "placeholder": true,
  "blocks": [
@@ -29,8 +29,8 @@
    "hidden": false,
    "props": {
     "heading": {
-     "en": "हमारी ब्रांच के अंदर",
-     "hi": "हमारी ब्रांच के अंदर"
+     "en": "हमारी शाखा के अंदर",
+     "hi": "हमारी शाखा के अंदर"
     },
     "subheading": {
      "en": "Placeholder page: the Hindi layout is in place, the copy is being written.",
@@ -46,7 +46,7 @@
     },
     "secondary_cta": {
      "label": {
-      "en": "व्हाट्सऐप"
+      "en": "WhatsApp"
      },
      "href": "https://wa.me/919621319818",
      "kind": "whatsapp"
@@ -93,7 +93,7 @@
     },
     "secondary_cta": {
      "label": {
-      "en": "व्हाट्सऐप"
+      "en": "WhatsApp"
      },
      "href": "https://wa.me/919621319818",
      "kind": "whatsapp"

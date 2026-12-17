@@ -4,22 +4,22 @@
  "route": "/hi/branches",
  "title": {
   "en": "Branches in Gorakhpur and Lucknow | Mudra Gold",
-  "hi": "ब्रांच | मुद्रा गोल्ड"
+  "hi": "शाखा | मुद्रा गोल्ड"
  },
  "meta_description": {
   "en": "Mudra Gold branches in Betiahata and HN Singh in Gorakhpur, and Arjunganj in Lucknow. Open Monday to Saturday, 10 am to 8 pm.",
-  "hi": "ब्रांच — मुद्रा गोल्ड, गोरखपुर और लखनऊ।"
+  "hi": "शाखा — मुद्रा गोल्ड, गोरखपुर और लखनऊ।"
  },
  "og_title": {
   "en": "Branches in Gorakhpur and Lucknow | Mudra Gold",
-  "hi": "ब्रांच | मुद्रा गोल्ड"
+  "hi": "शाखा | मुद्रा गोल्ड"
  },
  "og_description": {
   "en": "Mudra Gold branches in Betiahata and HN Singh in Gorakhpur, and Arjunganj in Lucknow. Open Monday to Saturday, 10 am to 8 pm.",
-  "hi": "ब्रांच — मुद्रा गोल्ड।"
+  "hi": "शाखा — मुद्रा गोल्ड।"
  },
  "og_image": "/img/og-default.png",
- "noindex": false,
+ "noindex": true,
  "status": "published",
  "placeholder": true,
  "blocks": [
@@ -29,8 +29,8 @@
    "hidden": false,
    "props": {
     "heading": {
-     "en": "हमारी ब्रांच",
-     "hi": "हमारी ब्रांच"
+     "en": "हमारी शाखा",
+     "hi": "हमारी शाखा"
     },
     "subheading": {
      "en": "Placeholder page: the Hindi layout is in place, the copy is being written.",
@@ -46,7 +46,7 @@
     },
     "secondary_cta": {
      "label": {
-      "en": "व्हाट्सऐप"
+      "en": "WhatsApp"
      },
      "href": "https://wa.me/919621319818",
      "kind": "whatsapp"
@@ -64,7 +64,7 @@
      "hi": "हिंदी कॉपी"
     },
     "body": {
-     "en": "This is the Hindi version of the ब्रांच page. The blocks and the layout are in place; the Hindi copy is written by a person in a later phase.\n\nUntil then this page stays marked as a placeholder.",
+     "en": "This is the Hindi version of the शाखा page. The blocks and the layout are in place; the Hindi copy is written by a person in a later phase.\n\nUntil then this page stays marked as a placeholder.",
      "hi": "[हिंदी कॉपी अभी तैयार नहीं है। यह पेज सिर्फ़ layout देखने के लिए है। हिंदी कॉपी आगे के चरण में लिखी जाएगी।]"
     },
     "bullets": [],
@@ -93,7 +93,7 @@
     },
     "secondary_cta": {
      "label": {
-      "en": "व्हाट्सऐप"
+      "en": "WhatsApp"
      },
      "href": "https://wa.me/919621319818",
      "kind": "whatsapp"

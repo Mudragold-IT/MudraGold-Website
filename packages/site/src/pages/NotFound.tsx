@@ -17,7 +17,7 @@ export function NotFound({ lang = 'en' }: { lang?: Lang }) {
             {lang === 'hi' ? 'होम' : 'Home'}
           </Link>
           <Link className="btn btn--ghost-light" to={lang === 'hi' ? '/hi/branches' : '/branches'}>
-            {lang === 'hi' ? 'ब्रांच' : 'Branches'}
+            {lang === 'hi' ? 'शाखा' : 'Branches'}
           </Link>
         </div>
       </div>

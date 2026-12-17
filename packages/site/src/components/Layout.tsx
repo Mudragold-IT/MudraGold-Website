@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import type { ReactNode } from 'react'
 import { content, pageByRoute, pages, settings } from '../lib/content'
 import { formatPhone, telHref, whatsappHref } from '../lib/site'
-import { otherLangRoute, t, type Lang } from '../lib/i18n'
+import { t, type Lang } from '../lib/i18n'
 import { FOOTER_NAV, MAIN_NAV } from '../lib/nav'
 import { CallSheetProvider, useCallSheet } from './CallSheet'
 
@@ -18,8 +18,6 @@ function localizedHref(href: string, lang: Lang): string {
 
 function Header({ lang, path }: { lang: Lang; path: string }) {
   const { openCall } = useCallSheet()
-  const other: Lang = lang === 'hi' ? 'en' : 'hi'
-  const switchHref = otherLangRoute(path, other)
   return (
     <>
       {settings.announcement.enabled ? (
@@ -34,9 +32,6 @@ function Header({ lang, path }: { lang: Lang; path: string }) {
             <span className="brand__slogan">{t(settings.tagline, lang)}</span>
           </Link>
           <div className="header-actions">
-            <Link className="lang-switch" to={switchHref} hrefLang={other} lang={other}>
-              {other === 'hi' ? 'हिंदी' : 'English'}
-            </Link>
             <button
               type="button"
               className="btn btn--primary btn--sm header-call"
@@ -158,9 +153,9 @@ function BottomNav({ lang, path }: { lang: Lang; path: string }) {
   const hi = lang === 'hi'
   const items = [
     { href: hi ? '/hi' : '/', label: hi ? 'होम' : 'Home', icon: 'M3 11.2 12 4l9 7.2M5.5 9.6V20h13V9.6' },
-    { href: localizedHref('/sell-gold', lang), label: hi ? 'सोना बेचें' : 'Sell gold', icon: 'M4 8h16v10H4zM8 8V6h8v2M9.5 13h5' },
-    { href: localizedHref('/gold-rate', lang), label: hi ? 'आज का रेट' : 'Gold rate', icon: 'M4 18V9m5 9V5m5 13v-7m5 7V7' },
-    { href: localizedHref('/branches', lang), label: hi ? 'ब्रांच' : 'Branches', icon: 'M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z' },
+    { href: localizedHref('/sell-gold', lang), label: hi ? 'बेचें' : 'Sell', icon: 'M4 8h16v10H4zM8 8V6h8v2M9.5 13h5' },
+    { href: localizedHref('/gold-rate', lang), label: hi ? 'रेट' : 'Rate', icon: 'M4 18V9m5 9V5m5 13v-7m5 7V7' },
+    { href: localizedHref('/branches', lang), label: hi ? 'शाखा' : 'Branches', icon: 'M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z' },
   ]
   const isActive = (href: string) => (href === '/' || href === '/hi' ? path === href : path === href)
   return (
