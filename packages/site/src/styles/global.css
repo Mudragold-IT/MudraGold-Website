@@ -54,7 +54,7 @@
   --space-md: clamp(16px, 1.1vw + 10px, 28px);
   --space-lg: clamp(24px, 1.7vw + 14px, 44px);
   --space-xl: clamp(34px, 2.6vw + 16px, 68px);
-  --space-section: clamp(46px, 4.4vw + 20px, 104px);
+  --space-section: clamp(46px, 3.6vw + 22px, 84px);
   --tap: 52px;
 }
 
@@ -252,6 +252,14 @@ main { display: block; }
 .hero__visual { position: relative; }
 .hero__photo { border-radius: var(--radius-lg); overflow: hidden; }
 
+.hero__mark { display: none; }
+@media (min-width: 900px) {
+  /* inner-page heroes have no photo or rate card, so the second column would be
+     empty blue. The supplied lockup sits there: the asset, not a new claim. */
+  .hero__mark { display: block; justify-self: center; align-self: center; }
+  .hero__mark .lockup__art { width: clamp(170px, 22vw, 290px); }
+  .hero__mark .lockup { gap: 8px; }
+}
 /* Hero brand plate: the supplied coin and wordmark set on the hero blue, with
    nothing drawn around them. Whitespace and type do the work - no panel, no
    rules, no glow, no shadow on the coin. */
@@ -472,7 +480,7 @@ main { display: block; }
 .quote__who { font-size: var(--fs-body); color: var(--muted); }
 
 /* ---------------- faq ---------------- */
-.faq { display: grid; gap: 10px; }
+.faq { display: grid; gap: 10px; max-width: 1040px; }
 .faq details { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 20px; }
 .faq summary {
   cursor: pointer; list-style: none; padding: 16px 0; font-weight: 650; color: var(--emerald);

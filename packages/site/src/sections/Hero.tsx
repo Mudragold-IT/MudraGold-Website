@@ -58,7 +58,7 @@ function BrandLockup({ lang }: { lang: Lang }) {
         height="429"
       />
       <p className="lockup__meta">
-        <span className="lockup__site">mymydragold.in</span>
+        <span className="lockup__site">mymudragold.in</span>
       </p>
     </div>
   )
@@ -102,24 +102,28 @@ export function Hero(props: Props, ctx: Ctx) {
             </div>
           </div>
           {card || props.image ? (
-          <div className="hero__visual">
-            <div className="hero__photo">
+            <div className="hero__visual">
+              <div className="hero__photo">
+                <BrandLockup lang={lang} />
+              </div>
+              {card ? (
+                <div className="glass">
+                  <p className="glass__eyebrow">{t(card.heading, lang)}</p>
+                  <p className="glass__text">{t(card.text, lang)}</p>
+                  <div className="glass__actions">
+                    <Cta link={card.primary_cta} lang={lang} size="sm" />
+                    {card.secondary_cta ? (
+                      <Cta link={card.secondary_cta} lang={lang} variant="ghost-light" size="sm" />
+                    ) : null}
+                  </div>
+                </div>
+              ) : null}
+            </div>
+          ) : (
+            <div className="hero__mark">
               <BrandLockup lang={lang} />
             </div>
-            {card ? (
-              <div className="glass">
-                <p className="glass__eyebrow">{t(card.heading, lang)}</p>
-                <p className="glass__text">{t(card.text, lang)}</p>
-                <div className="glass__actions">
-                  <Cta link={card.primary_cta} lang={lang} size="sm" />
-                  {card.secondary_cta ? (
-                    <Cta link={card.secondary_cta} lang={lang} variant="ghost-light" size="sm" />
-                  ) : null}
-                </div>
-              </div>
-            ) : null}
-          </div>
-          ) : null}
+          )}
         </div>
       </div>
     </section>
