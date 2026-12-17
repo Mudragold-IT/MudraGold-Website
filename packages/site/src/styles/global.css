@@ -851,7 +851,7 @@ main { display: block; }
   background: var(--gold-wash); color: #6b5208; font-weight: 700;
 }
 .beat__title { font-size: var(--fs-h3); margin: 0 0 10px; }
-.beat__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: space-between; flex: 1; }
+.beat__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; align-content: start; }
 .beat__list strong { display: block; }
 .beat__list span { color: var(--muted); }
 
@@ -866,8 +866,10 @@ main { display: block; }
      cards fill the height that is left, so the band has no empty field */
   .beats__inner { width: 100%; display: flex; flex-direction: column; gap: 26px; }
   .beats__inner .section__head { margin-bottom: 0; }
-  .beats[data-ready='1'] .beats__track { height: min(60vh, 520px); align-items: stretch; }
-  .beats[data-ready='1'] .beat { display: flex; flex-direction: column; }
+  .beats[data-ready='1'] .beats__track { height: min(46vh, 420px); align-items: stretch; }
+  /* equal-height cards with the content centred in each, so a card with one
+     point reads as a card, not as a card with a hole in it */
+  .beats[data-ready='1'] .beat { display: flex; flex-direction: column; justify-content: center; }
   .beats[data-ready='1'] .beats__track {
     display: flex; flex-wrap: nowrap; gap: 32px;
     will-change: transform;
