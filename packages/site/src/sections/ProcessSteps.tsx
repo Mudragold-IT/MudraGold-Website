@@ -69,9 +69,10 @@ export function ProcessSteps(props: Props, ctx: Ctx) {
 
   return (
     <Section>
-      <SectionHead heading={props.heading ? t(props.heading, lang) : undefined} />
       <div className="beats" ref={wrap}>
         <div className="beats__stage">
+          <div className="beats__inner">
+            <SectionHead heading={props.heading ? t(props.heading, lang) : undefined} />
           <div className="beats__track" ref={track}>
             {list.map((beat, i) => (
               <article className="beat" key={i}>
@@ -89,6 +90,7 @@ export function ProcessSteps(props: Props, ctx: Ctx) {
                 </ul>
               </article>
             ))}
+          </div>
           </div>
         </div>
       </div>

@@ -862,6 +862,10 @@ main { display: block; }
     display: flex; align-items: center;
     overflow: visible;
   }
+  /* the band's own heading travels with the stage, so the pinned screen says
+     what the reader is looking at */
+  .beats__inner { width: 100%; }
+  .beats__inner .section__head { margin-bottom: 22px; }
   .beats[data-ready='1'] .beats__track {
     display: flex; flex-wrap: nowrap; gap: 32px;
     will-change: transform;
