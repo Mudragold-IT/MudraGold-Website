@@ -284,22 +284,7 @@ main { display: block; }
   padding: clamp(10px, 3vw, 22px) 0 clamp(6px, 2vw, 14px);
 }
 .lockup__art { width: clamp(190px, 58%, 320px); height: auto; display: block; }
-.lockup__meta {
-  display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline;
-  gap: 4px 22px; margin: 0;
-}
-.lockup__phone {
-  background: none; border: 0; padding: 4px 2px; cursor: pointer;
-  color: #ffffff; font-family: var(--font-sans); font-weight: 700;
-  font-size: var(--fs-body); letter-spacing: 0.02em;
-  text-decoration: underline; text-underline-offset: 3px;
-  text-decoration-thickness: 1px; text-decoration-color: rgba(255, 255, 255, 0.45);
-}
-.lockup__site { color: var(--gold-soft); font-weight: 500; font-size: var(--fs-body); }
 .hero__photo .ph { min-height: 280px; border-radius: var(--radius-lg); }
-@media (min-width: 860px) {
-  .hero__photo .lockup__meta { display: none; }
-}
 
 /* frosted glass card over the photo: the one piece of glass in the design */
 .glass {

@@ -57,9 +57,6 @@ function BrandLockup({ lang }: { lang: Lang }) {
         width="640"
         height="429"
       />
-      <p className="lockup__meta">
-        <span className="lockup__site">mymudragold.in</span>
-      </p>
     </div>
   )
 }
