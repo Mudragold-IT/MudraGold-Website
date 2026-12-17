@@ -3,16 +3,16 @@
   "lang": "en",
   "route": "/about",
   "title": {
-    "en": "About Mudra Gold | A unit of MKS Enterprises"
+    "en": "About Mudra Gold"
   },
   "meta_description": {
-    "en": "Mudra Gold is a unit of MKS Enterprises, buying gold and silver in Gorakhpur and Lucknow. GST registered and BIS registered, with more than 10,000 customers served."
+    "en": "Mudra Gold buys gold and silver in Gorakhpur and Lucknow. GST registered and BIS registered, with more than 10,000 customers served."
   },
   "og_title": {
-    "en": "About Mudra Gold | A unit of MKS Enterprises"
+    "en": "About Mudra Gold"
   },
   "og_description": {
-    "en": "Mudra Gold is a unit of MKS Enterprises, buying gold and silver in Gorakhpur and Lucknow. GST registered and BIS registered, with more than 10,000 customers served."
+    "en": "Mudra Gold buys gold and silver in Gorakhpur and Lucknow. GST registered and BIS registered, with more than 10,000 customers served."
   },
   "og_image": "/img/og-default.png",
   "noindex": false,
@@ -25,7 +25,7 @@
       "hidden": false,
       "props": {
         "heading": {
-          "en": "Mudra Gold, a unit of MKS Enterprises"
+          "en": "Mudra Gold"
         },
         "subheading": {
           "en": "Gold and silver buyers in Gorakhpur and Lucknow."

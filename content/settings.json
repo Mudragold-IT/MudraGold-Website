@@ -18,7 +18,7 @@
   "email_public": "mymudragold@gmail.com",
   "enquiry_inbox": "mymudragold@gmail.com",
   "address_registered": {
-    "en": "Mudra Gold, a unit of MKS Enterprises, Gorakhpur, Uttar Pradesh"
+    "en": "Mudra Gold, Gorakhpur and Lucknow, Uttar Pradesh"
   },
   "instagram_url": {
     "label": {
@@ -40,7 +40,7 @@
     "to": null
   },
   "footer_note": {
-    "en": "Mudra Gold is a unit of MKS Enterprises. GST registered and BIS registered."
+    "en": "Mudra Gold is GST registered and BIS registered."
   },
   "analytics_ids": {},
   "default_language": "en",

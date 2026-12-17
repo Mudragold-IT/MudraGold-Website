@@ -1,6 +1,6 @@
 # Mudra Gold website
 
-Gold and silver **buyer** site for Mudra Gold (a unit of MKS Enterprises), Gorakhpur and Lucknow.
+Gold and silver **buyer** site for Mudra Gold, Gorakhpur and Lucknow.
 Content-driven and prerendered: every page is real HTML at build time, then hydrated.
 
 Phase 1 status: the site itself. No admin panel, no form backend, no D1, no media library yet.

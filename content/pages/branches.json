@@ -68,13 +68,13 @@
       "props": {
         "image": "/img/shop-board.jpg",
         "alt": {
-          "en": "Mudra Gold shop front: the blue board with the gold lotus logo, We buy Gold & Silver, a unit of MKS Enterprises"
+          "en": "Mudra Gold shop front: the blue board with the gold lotus logo and We buy Gold & Silver"
         },
         "heading": {
           "en": "Look for this board"
         },
         "body": {
-          "en": "Mudra Gold, We buy Gold & Silver, a unit of MKS Enterprises. This is the board on the shop, so you know you are in the right place when you reach one of our branches."
+          "en": "Mudra Gold, We buy Gold & Silver. This is the board on the shop, so you know you are in the right place when you reach one of our branches."
         },
         "image_side": "right",
         "image_size": "compact"
@@ -97,6 +97,25 @@
         },
         "image_side": "left",
         "image_size": "default"
+      }
+    },
+    {
+      "id": "street-photo",
+      "type": "image_text",
+      "hidden": false,
+      "props": {
+        "image": "/img/branch-street.jpg",
+        "alt": {
+          "en": "A Mudra Gold branch from the street: the blue board with the gold lotus above a short flight of stairs"
+        },
+        "heading": {
+          "en": "The same board, whichever branch you walk into"
+        },
+        "body": {
+          "en": "You will find the same blue board with the gold lotus at our branches in Gorakhpur and in Lucknow. Some sit at street level, some are up a short flight of stairs.\n\nIf you cannot find us, call 9621319818 and we will guide you to the door."
+        },
+        "image_side": "right",
+        "image_size": "compact"
       }
     },
     {
