@@ -287,7 +287,10 @@ export function Layout({ children }: { children: ReactNode }) {
         Skip to content
       </a>
       <Header lang={lang} path={pathname} />
-      <main id="main">{children}</main>
+      <main id="main">
+        <GoldThread pathname={pathname} />
+        {children}
+      </main>
       <Footer lang={lang} />
       <BottomNav lang={lang} path={pathname} />
     </CallSheetProvider>
