@@ -71,7 +71,7 @@
           "hi": "ग्राहक से सुनिए"
         },
         "intro": {
-          "en": "A customer who sold gold at Mudra Gold, in her own words. Press play; the sound starts only when you do."
+          "en": "Customers who sold gold at Mudra Gold, in their own words. Press play; the sound starts only when you do."
         },
         "items": [
           {
@@ -82,6 +82,16 @@
             },
             "note": {
               "en": "Recorded at our branch. 27 seconds."
+            }
+          },
+          {
+            "video": "/video/testimonial-2.mp4",
+            "poster": "/img/testimonial-2-poster.jpg",
+            "caption": {
+              "en": "Another customer, after selling at Mudra Gold"
+            },
+            "note": {
+              "en": "Recorded at our branch. 31 seconds."
             }
           }
         ]
