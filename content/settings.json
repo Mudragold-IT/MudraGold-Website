@@ -46,7 +46,8 @@
  "announcement": {
   "enabled": true,
   "text": {
-   "en": "Rate changes every day. Call us for today’s rate."
+   "en": "Rate changes every day. Call us for today’s rate.",
+   "hi": "रेट हर दिन बदलता है। आज के रेट के लिए कॉल करें।"
   },
   "from": null,
   "to": null

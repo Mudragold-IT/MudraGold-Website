@@ -87,7 +87,11 @@ export function Hero(props: Props, ctx: Ctx) {
           }
         >
           <div className="hero__copy">
-            <p className="hero__eyebrow">Gold and silver buyers &middot; Gorakhpur &amp; Lucknow</p>
+            <p className="hero__eyebrow">
+              {lang === 'hi'
+                ? 'सोना और चांदी खरीदने वाले · गोरखपुर और लखनऊ'
+                : 'Gold and silver buyers \u00b7 Gorakhpur & Lucknow'}
+            </p>
             <h1>
               <Headline text={t(props.heading, lang)} />
             </h1>
