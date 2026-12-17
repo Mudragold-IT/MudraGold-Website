@@ -130,6 +130,15 @@ function Footer({ lang }: { lang: Lang }) {
             </ul>
           </div>
         </div>
+        <div className="footer-social">
+          {[settings.instagram_url, settings.youtube_url]
+            .filter((l): l is NonNullable<typeof l> => Boolean(l && l.href))
+            .map((l) => (
+              <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="footer-social__link">
+                {t(l.label, lang)}
+              </a>
+            ))}
+        </div>
         <div className="footer-bottom">
           <span className="footer-brand">
             <img src="/img/logo-lockup.png" alt="" width="72" height="48" loading="lazy" />

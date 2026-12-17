@@ -557,3 +557,11 @@ main { display: block; }
 .testimonial figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--muted); max-width: 280px; }
 .testimonial__note { margin-top: 4px; font-size: 0.86rem; color: var(--muted); max-width: 280px; }
 @media (max-width: 480px) { .testimonial__frame { max-width: 100%; } .testimonials { grid-template-columns: 1fr; } }
+
+.footer-social { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
+.footer-social__link {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px;
+  border: 1px solid rgba(255, 255, 255, 0.34); border-radius: 999px;
+  color: #ffffff; text-decoration: none; font-weight: 600; font-size: 0.95rem;
+}
+.footer-social__link:hover { background: rgba(255, 255, 255, 0.1); }
