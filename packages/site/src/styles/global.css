@@ -836,7 +836,40 @@ main { display: block; }
     .gallery > * { scroll-snap-align: start; }
   }
 
-  /* hover, only where a pointer can actually hover */
+  /* The process band, self-contained: the wrapper sets the scroll length, one
+   sticky stage holds still, and the four beats travel sideways. The stage has no
+   overflow of its own, so nothing is ever clipped. Without the script, or below
+   1024, the wrapper collapses and the beats are a plain stacked list. */
+.beats__track { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.beat {
+  background: var(--white); border: 1px solid var(--line);
+  border-radius: var(--radius-lg); padding: 22px 24px;
+}
+.beat__num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border-radius: 999px; margin-bottom: 10px;
+  background: var(--gold-wash); color: #6b5208; font-weight: 700;
+}
+.beat__title { font-size: var(--fs-h3); margin: 0 0 10px; }
+.beat__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.beat__list strong { display: block; }
+.beat__list span { color: var(--muted); }
+
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .beats { height: 300vh; position: relative; }
+  .beats__stage {
+    position: sticky; top: 0; height: 100vh;
+    display: flex; align-items: center;
+    overflow: visible;
+  }
+  .beats[data-ready='1'] .beats__track {
+    display: flex; flex-wrap: nowrap; gap: 32px;
+    will-change: transform;
+  }
+  .beats[data-ready='1'] .beat { flex: 0 0 clamp(320px, 40vw, 520px); }
+}
+
+/* hover, only where a pointer can actually hover */
   @media (hover: hover) and (pointer: fine) {
     .card { transition: transform 0.28s ease, box-shadow 0.28s ease; }
     .card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(13, 26, 107, 0.15); }
