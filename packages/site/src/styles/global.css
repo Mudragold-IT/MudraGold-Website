@@ -836,6 +836,8 @@ main { display: block; }
     .gallery > * { scroll-snap-align: start; }
   }
 
+}
+
   /* The process band, self-contained: the wrapper sets the scroll length, one
    sticky stage holds still, and the four beats travel sideways. The stage has no
    overflow of its own, so nothing is ever clipped. Without the script, or below
@@ -897,7 +899,7 @@ main { display: block; }
 }
 
 /* hover, only where a pointer can actually hover */
-  @media (hover: hover) and (pointer: fine) {
+  @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
     .card { transition: transform 0.28s ease, box-shadow 0.28s ease; }
     .card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(13, 26, 107, 0.15); }
     .card__photo, .card figure, .testimonial__frame { overflow: hidden; }
@@ -934,7 +936,6 @@ main { display: block; }
   @media (hover: none) {
     .card:active { transform: translateY(-3px); }
   }
-}
 
 /* ---------------- call sheet ----------------
    One tap on any "Call us" opens this instead of dialling straight away, so the
