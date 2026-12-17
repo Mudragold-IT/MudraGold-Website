@@ -62,6 +62,7 @@ export function Hero(props: Props, ctx: Ctx) {
           : undefined
       }
     >
+      <div className="hero__bg" aria-hidden="true" />
       <div className="container">
         <div
           className={

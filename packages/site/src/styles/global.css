@@ -186,8 +186,10 @@ main { display: block; }
   padding: clamp(34px, 6vw, 68px) 0 clamp(44px, 6vw, 72px);
 }
 /* With a photograph, the whole band carries it and a blue gradient sits over
-   it, so a softer image still reads as a brand rather than a snapshot. */
-.hero--photo {
+   it, so a softer image still reads as a brand rather than a snapshot. The photo
+   lives in its own layer so the scroll can move it without touching the copy. */
+.hero--photo .hero__bg {
+  position: absolute; inset: -18% 0; z-index: 0; pointer-events: none;
   background-image:
     linear-gradient(100deg, rgba(9, 18, 82, 0.985) 0%, rgba(12, 24, 104, 0.97) 38%, rgba(17, 33, 142, 0.9) 68%, rgba(20, 40, 160, 0.76) 100%),
     var(--hero-img);
@@ -196,7 +198,7 @@ main { display: block; }
   background-repeat: no-repeat;
 }
 @media (max-width: 859px) {
-  .hero--photo {
+  .hero--photo .hero__bg {
     background-image:
       linear-gradient(180deg, rgba(13, 26, 107, 0.97) 0%, rgba(17, 34, 140, 0.94) 52%, rgba(20, 40, 160, 0.74) 100%),
       var(--hero-img-m);
@@ -643,28 +645,85 @@ main { display: block; }
    reduced motion on there is no transition, no animation and no hidden content.
    No library: CSS plus one IntersectionObserver. */
 @media (prefers-reduced-motion: no-preference) {
+  /* a section fades up, and the row inside it arrives one item after another */
   .reveal {
-    opacity: 0; transform: translateY(14px);
-    transition: opacity 0.55s cubic-bezier(0.22, 0.61, 0.36, 1),
-                transform 0.55s cubic-bezier(0.22, 0.61, 0.36, 1);
-    will-change: opacity, transform;
+    opacity: 0; transform: translateY(18px);
+    transition: opacity 0.6s cubic-bezier(0.22, 0.61, 0.36, 1),
+                transform 0.6s cubic-bezier(0.22, 0.61, 0.36, 1);
   }
   .reveal.is-in { opacity: 1; transform: none; }
+  .stagger > * {
+    opacity: 0; transform: translateY(16px);
+    transition: opacity 0.55s cubic-bezier(0.22, 0.61, 0.36, 1),
+                transform 0.55s cubic-bezier(0.22, 0.61, 0.36, 1);
+    transition-delay: calc(var(--i, 0) * 70ms);
+  }
+  .is-in .stagger > * { opacity: 1; transform: none; }
+
+  /* a short gold rule draws in under every section heading */
+  .section__head h2::after {
+    content: ''; display: block; width: 46px; height: 3px; margin-top: 12px;
+    background: var(--gold); border-radius: 2px;
+    transform: scaleX(0); transform-origin: left center;
+    transition: transform 0.65s cubic-bezier(0.22, 0.61, 0.36, 1) 0.12s;
+  }
+  .is-in .section__head h2::after { transform: scaleX(1); }
+
+  /* the hero photo answers the scroll */
+  .hero__bg { transform: translate3d(0, var(--shift, 0px), 0) scale(1.06); will-change: transform; }
+
+  /* one living gold accent: a slow sweep of light through the hero blue */
   .hero::after {
-    content: ''; position: absolute; inset: -10% -20%; pointer-events: none; z-index: 0;
-    background: radial-gradient(760px 520px at 74% 0%, rgba(246, 207, 106, 0.16), rgba(246, 207, 106, 0) 62%);
-    animation: heroSheen 28s ease-in-out infinite alternate;
+    content: ''; position: absolute; top: -30%; bottom: -30%; left: -60%; width: 55%;
+    z-index: 0; pointer-events: none;
+    background: linear-gradient(100deg, rgba(246, 207, 106, 0) 0%, rgba(246, 207, 106, 0.14) 45%, rgba(246, 207, 106, 0) 100%);
+    animation: heroSweep 12s linear infinite;
   }
-  @keyframes heroSheen {
-    from { transform: translate3d(0, 0, 0); opacity: 0.65; }
-    to { transform: translate3d(-5%, 3%, 0); opacity: 1; }
+  @keyframes heroSweep {
+    0% { transform: translate3d(0, 0, 0); opacity: 0; }
+    6% { opacity: 1; }
+    50% { opacity: 1; }
+    64% { transform: translate3d(330%, 0, 0); opacity: 0; }
+    100% { transform: translate3d(330%, 0, 0); opacity: 0; }
   }
-  @media (min-width: 860px) {
-    .hero--photo { animation: heroPan 46s ease-in-out infinite alternate; }
-    @keyframes heroPan {
-      from { background-position: center 47%; }
-      to { background-position: center 41%; }
+
+  /* hover, only where a pointer can actually hover */
+  @media (hover: hover) and (pointer: fine) {
+    .card { transition: transform 0.28s ease, box-shadow 0.28s ease; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(13, 26, 107, 0.15); }
+    .card__photo, .card figure, .testimonial__frame { overflow: hidden; }
+    .card__photo img, .card figure img { transition: transform 0.5s cubic-bezier(0.22, 0.61, 0.36, 1); }
+    .card:hover .card__photo img, .card:hover figure img { transform: scale(1.03); }
+
+    .btn--primary { position: relative; overflow: hidden; }
+    .btn--primary::after {
+      content: ''; position: absolute; top: -40%; bottom: -40%; left: -80%; width: 45%;
+      background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.5) 50%, rgba(255, 255, 255, 0) 100%);
+      opacity: 0; pointer-events: none;
     }
+    .btn--primary:hover::after { animation: btnShine 0.7s ease-out 1; }
+    @keyframes btnShine {
+      from { opacity: 0.9; transform: translateX(0); }
+      to { opacity: 0; transform: translateX(430%); }
+    }
+
+    .site-nav__link { position: relative; }
+    .site-nav__link::after {
+      content: ''; position: absolute; left: 0; right: 0; bottom: 4px; height: 2px;
+      background: var(--gold-soft); border-radius: 2px;
+      transform: scaleX(0); transform-origin: left center; transition: transform 0.25s ease;
+    }
+    .site-nav__link:hover::after, .site-nav__link[aria-current='page']::after { transform: scaleX(1); }
+
+    .footer-social__link { transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease; }
+    .footer-social__link:hover { background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.62); }
+    .callsheet__opt { transition: background-color 0.18s ease; }
+    .callsheet__opt:hover { background: #e9edfa; }
+  }
+
+  /* touch gets the tap version and never a stuck hover */
+  @media (hover: none) {
+    .card:active { transform: translateY(-3px); }
   }
 }
 

@@ -214,6 +214,16 @@ export function Layout({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     if (!('IntersectionObserver' in window)) return
+
+    // groups whose children arrive one after another rather than all at once
+    const groups = Array.from(document.querySelectorAll('main .grid, main .bento, main .steps, main .testimonials'))
+    groups.forEach((group) => {
+      group.classList.add('stagger')
+      Array.from(group.children).forEach((child, i) => {
+        ;(child as HTMLElement).style.setProperty('--i', String(i))
+      })
+    })
+
     const sections = Array.from(document.querySelectorAll('main .section'))
     sections.forEach((el) => el.classList.add('reveal'))
     const io = new IntersectionObserver(
@@ -225,10 +235,31 @@ export function Layout({ children }: { children: ReactNode }) {
           }
         })
       },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.08 },
+      { rootMargin: '0px 0px -6% 0px', threshold: 0.06 },
     )
     sections.forEach((el) => io.observe(el))
-    return () => io.disconnect()
+
+    // the hero photo answers the scroll instead of drifting on its own
+    const hero = document.querySelector('.hero')
+    let frame = 0
+    const move = () => {
+      frame = 0
+      if (!hero) return
+      const shift = Math.min(window.scrollY, 620) * 0.14
+      ;(hero as HTMLElement).style.setProperty('--shift', shift.toFixed(1) + 'px')
+    }
+    const onScroll = () => {
+      if (frame) return
+      frame = window.requestAnimationFrame(move)
+    }
+    move()
+    window.addEventListener('scroll', onScroll, { passive: true })
+
+    return () => {
+      io.disconnect()
+      window.removeEventListener('scroll', onScroll)
+      if (frame) window.cancelAnimationFrame(frame)
+    }
   }, [pathname])
 
   return (
