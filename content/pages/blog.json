@@ -1,0 +1,80 @@
+{
+  "id": "blog",
+  "lang": "en",
+  "route": "/blog",
+  "title": {
+    "en": "Rate notes and guides | Mudra Gold"
+  },
+  "meta_description": {
+    "en": "Notes on the gold rate, purity testing and selling gold, from the Mudra Gold counter."
+  },
+  "og_title": {
+    "en": "Rate notes and guides | Mudra Gold"
+  },
+  "og_description": {
+    "en": "Notes on the gold rate, purity testing and selling gold, from the Mudra Gold counter."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": true,
+  "blocks": [
+    {
+      "id": "hero-56",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Rate notes and guides"
+        },
+        "subheading": {
+          "en": "What customers ask us at the counter, written down."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "call_to_action-57",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Want the rate right now?"
+        },
+        "body": {
+          "en": "Call the branch. The rate on the screen is the rate you are paid on."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "tone": "quiet"
+      }
+    }
+  ]
+}

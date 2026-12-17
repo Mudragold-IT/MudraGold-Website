@@ -1,0 +1,108 @@
+{
+  "id": "reviews",
+  "lang": "en",
+  "route": "/reviews",
+  "title": {
+    "en": "Customer reviews | Mudra Gold"
+  },
+  "meta_description": {
+    "en": "What customers say about selling gold and silver at Mudra Gold in Gorakhpur and Lucknow."
+  },
+  "og_title": {
+    "en": "Customer reviews | Mudra Gold"
+  },
+  "og_description": {
+    "en": "What customers say about selling gold and silver at Mudra Gold in Gorakhpur and Lucknow."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": true,
+  "blocks": [
+    {
+      "id": "hero-48",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "What customers say"
+        },
+        "subheading": {
+          "en": "Quotes from people who have sold at our branches."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "card_grid-49",
+      "type": "card_grid",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Reviews"
+        },
+        "source": "testimonials",
+        "limit": 12,
+        "columns": 3
+      }
+    },
+    {
+      "id": "rich_text-50",
+      "type": "rich_text",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Google reviews"
+        },
+        "body": {
+          "en": "Each branch has its own Google Business Profile, and customers leave their reviews there. The link to each profile will be added here.\n\nA quote is published on this page only when the customer has agreed to it in writing."
+        },
+        "bullets": [],
+        "align": "left"
+      }
+    },
+    {
+      "id": "call_to_action-51",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Sold at Mudra Gold?"
+        },
+        "body": {
+          "en": "Tell the branch if you are happy to have your words shown here."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "tone": "brand"
+      }
+    }
+  ]
+}

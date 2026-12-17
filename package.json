@@ -1,0 +1,18 @@
+{
+  "name": "mudra-gold",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Mudra Gold website - content-driven, prerendered. Phase 1.",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @mudra/content-schema && npm run build -w @mudra/site",
+    "dev": "npm run dev -w @mudra/site",
+    "validate": "npm run validate -w @mudra/site"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

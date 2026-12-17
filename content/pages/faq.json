@@ -1,0 +1,93 @@
+{
+  "id": "faq",
+  "lang": "en",
+  "route": "/faq",
+  "title": {
+    "en": "Questions and answers | Mudra Gold"
+  },
+  "meta_description": {
+    "en": "What customers ask at the Mudra Gold counter: the rate, the purity test, what to bring, how payment works."
+  },
+  "og_title": {
+    "en": "Questions and answers | Mudra Gold"
+  },
+  "og_description": {
+    "en": "What customers ask at the Mudra Gold counter: the rate, the purity test, what to bring, how payment works."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": false,
+  "blocks": [
+    {
+      "id": "hero-63",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Questions at the counter"
+        },
+        "subheading": {
+          "en": "The things customers ask us most, answered plainly."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "faq_accordion-64",
+      "type": "faq_accordion",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "All questions"
+        },
+        "source": "collection",
+        "faq_ids": [],
+        "limit": 20
+      }
+    },
+    {
+      "id": "call_to_action-65",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Still have a question?"
+        },
+        "body": {
+          "en": "Call the branch or send a WhatsApp message."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "tone": "brand"
+      }
+    }
+  ]
+}

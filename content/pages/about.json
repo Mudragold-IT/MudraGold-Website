@@ -1,0 +1,137 @@
+{
+  "id": "about",
+  "lang": "en",
+  "route": "/about",
+  "title": {
+    "en": "About Mudra Gold | A unit of MKS Enterprises"
+  },
+  "meta_description": {
+    "en": "Mudra Gold is a unit of MKS Enterprises, buying gold and silver in Gorakhpur and Lucknow. GST registered and BIS registered, with more than 10,000 customers served."
+  },
+  "og_title": {
+    "en": "About Mudra Gold | A unit of MKS Enterprises"
+  },
+  "og_description": {
+    "en": "Mudra Gold is a unit of MKS Enterprises, buying gold and silver in Gorakhpur and Lucknow. GST registered and BIS registered, with more than 10,000 customers served."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": false,
+  "blocks": [
+    {
+      "id": "hero-40",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Mudra Gold, a unit of MKS Enterprises"
+        },
+        "subheading": {
+          "en": "Gold and silver buyers in Gorakhpur and Lucknow."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "See our branches"
+          },
+          "href": "/branches",
+          "kind": "internal"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "rich_text-41",
+      "type": "rich_text",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Who we are"
+        },
+        "body": {
+          "en": "Mudra Gold buys gold and silver in Gorakhpur and Lucknow. In a little over a year we have served more than 10,000 customers across our branches.\n\nWe work the way a buyer should work: cleaning, purity test and weighing in front of you, the rate checked at that moment, and payment before you leave. There is no exchange and nothing you have to buy.\n\nThe business is GST registered and BIS registered."
+        },
+        "bullets": [],
+        "align": "left"
+      }
+    },
+    {
+      "id": "image_text-42",
+      "type": "image_text",
+      "hidden": false,
+      "props": {
+        "image": null,
+        "alt": {
+          "en": "Photo placeholder — the counter at a Mudra Gold branch"
+        },
+        "heading": {
+          "en": "At the counter"
+        },
+        "body": {
+          "en": "Everything that decides your amount happens where you can see it: the cleaning, the purity test, the weighing, and the rate on the screen.\n\nIf the amount does not suit you, you take your gold home."
+        },
+        "image_side": "right"
+      }
+    },
+    {
+      "id": "logo_strip-43",
+      "type": "logo_strip",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Registrations"
+        },
+        "logos": [
+          {
+            "image": "/img/placeholder.svg",
+            "alt": {
+              "en": "Logo placeholder — GST registration mark to be added"
+            }
+          },
+          {
+            "image": "/img/placeholder.svg",
+            "alt": {
+              "en": "Logo placeholder — BIS registration mark to be added"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "call_to_action-44",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Pioneer in Eastern UP"
+        },
+        "body": {
+          "en": "Come and see how the counter works before you sell anything."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "See our branches"
+          },
+          "href": "/branches",
+          "kind": "internal"
+        },
+        "tone": "brand"
+      }
+    }
+  ]
+}

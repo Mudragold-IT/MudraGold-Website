@@ -1,0 +1,121 @@
+{
+  "id": "contact",
+  "lang": "en",
+  "route": "/contact",
+  "title": {
+    "en": "Contact Mudra Gold | Gorakhpur and Lucknow"
+  },
+  "meta_description": {
+    "en": "Call 9621319818, message on WhatsApp, or come to a branch in Gorakhpur or Lucknow. Open Monday to Saturday, 10 am to 8 pm."
+  },
+  "og_title": {
+    "en": "Contact Mudra Gold | Gorakhpur and Lucknow"
+  },
+  "og_description": {
+    "en": "Call 9621319818, message on WhatsApp, or come to a branch in Gorakhpur or Lucknow. Open Monday to Saturday, 10 am to 8 pm."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": false,
+  "blocks": [
+    {
+      "id": "hero-58",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Contact Mudra Gold"
+        },
+        "subheading": {
+          "en": "Call, message, or walk into any branch."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "contact_form-59",
+      "type": "contact_form",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Send an enquiry"
+        },
+        "form_id": "enquiry",
+        "route_to_branch": null,
+        "show_whatsapp": true
+      }
+    },
+    {
+      "id": "card_grid-60",
+      "type": "card_grid",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Branches"
+        },
+        "source": "branches",
+        "limit": 5,
+        "columns": 3
+      }
+    },
+    {
+      "id": "rich_text-61",
+      "type": "rich_text",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Hours and directions"
+        },
+        "body": {
+          "en": "All branches are open Monday to Saturday, 10 am to 8 pm.\n\nEvery branch card above has a directions link that opens the branch in Google Maps."
+        },
+        "bullets": [],
+        "align": "left"
+      }
+    },
+    {
+      "id": "call_to_action-62",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "The fastest way to get today’s rate"
+        },
+        "body": {
+          "en": "Call the number. If the line is busy, send a WhatsApp message."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "tone": "brand"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "coins",
+  "question": {
+    "en": "Do you sell gold and silver coins?"
+  },
+  "answer": {
+    "en": "Yes, in any weight, in gold or silver, and coins can be made with your own logo or design. Ask at the branch and they will confirm the design, the weight and the delivery time with you."
+  },
+  "show_on": [
+    "all"
+  ],
+  "order": 10
+}

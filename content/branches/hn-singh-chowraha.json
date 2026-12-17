@@ -1,0 +1,32 @@
+{
+  "id": "hn-singh-chowraha",
+  "name": {
+    "en": "H.N. Singh Chowraha"
+  },
+  "status": "open",
+  "address": {
+    "en": "Below Pantaloons, Medical College Road, Basharatpur, Gorakhpur, Uttar Pradesh"
+  },
+  "city": {
+    "en": "Gorakhpur"
+  },
+  "pincode": "273004",
+  "phone": "+919621319818",
+  "whatsapp": "+919621319818",
+  "hours": [
+    {
+      "days": {
+        "en": "Monday to Saturday"
+      },
+      "open": "10:00",
+      "close": "20:00"
+    }
+  ],
+  "map_lat": null,
+  "map_lng": null,
+  "map_link": "https://www.google.com/maps/search/?api=1&query=Mudra+Gold+H+N+Singh+Chowraha+Gorakhpur",
+  "google_profile_url": null,
+  "photos": [],
+  "is_head_office": false,
+  "order": 2
+}

@@ -1,0 +1,13 @@
+{
+  "id": "purity-test",
+  "question": {
+    "en": "Is the purity test free?"
+  },
+  "answer": {
+    "en": "Yes. Cleaning and the purity test are free, and there is no charge for getting a valuation."
+  },
+  "show_on": [
+    "all"
+  ],
+  "order": 4
+}

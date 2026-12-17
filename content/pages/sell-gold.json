@@ -1,0 +1,212 @@
+{
+  "id": "sell-gold",
+  "lang": "en",
+  "route": "/sell-gold",
+  "title": {
+    "en": "Sell old gold in Gorakhpur and Lucknow | Mudra Gold"
+  },
+  "meta_description": {
+    "en": "Sell old gold jewellery, coins or bars at the live market rate. Free purity test and weighing in front of you, payment before you leave. Branches in Gorakhpur and Lucknow."
+  },
+  "og_title": {
+    "en": "Sell old gold in Gorakhpur and Lucknow | Mudra Gold"
+  },
+  "og_description": {
+    "en": "Sell old gold jewellery, coins or bars at the live market rate. Free purity test and weighing in front of you, payment before you leave. Branches in Gorakhpur and Lucknow."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": false,
+  "blocks": [
+    {
+      "id": "hero-10",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Sell your old gold at the live market rate"
+        },
+        "subheading": {
+          "en": "Old jewellery, broken chains, single earrings, coins, bars. Any form, any condition."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "rich_text-11",
+      "type": "rich_text",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "What we buy"
+        },
+        "body": {
+          "en": "We buy gold in the form you have it. Cleaning and the purity test happen at the branch, free of charge, so nothing needs to be sorted or cleaned before you come."
+        },
+        "bullets": [
+          {
+            "en": "Gold jewellery, old or broken"
+          },
+          {
+            "en": "Single pieces and unmatched sets"
+          },
+          {
+            "en": "Gold coins and bars"
+          },
+          {
+            "en": "Gold of any purity, tested free at the branch"
+          }
+        ],
+        "align": "left"
+      }
+    },
+    {
+      "id": "process_steps-12",
+      "type": "process_steps",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "How selling works"
+        },
+        "steps": [
+          {
+            "icon": null,
+            "title": {
+              "en": "Bring it to the branch"
+            },
+            "text": {
+              "en": "Walk in with your gold. No appointment needed."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Free cleaning"
+            },
+            "text": {
+              "en": "The article is cleaned first, so the purity test reads true."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Purity test"
+            },
+            "text": {
+              "en": "A scientific purity test, done in front of you."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Weighing"
+            },
+            "text": {
+              "en": "Weighed on a calibrated machine, in front of you."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Rate check"
+            },
+            "text": {
+              "en": "The rate is checked at that moment, against the live market rate."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Payment"
+            },
+            "text": {
+              "en": "You are paid by cash or bank transfer before you leave."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "rich_text-13",
+      "type": "rich_text",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "What to bring"
+        },
+        "body": {
+          "en": "For every sale we need proof of identity and proof of address, and the person selling must be 21 or older.\n\nPayment is by cash, or by bank transfer for amounts above ₹10,000. It is made at the branch before you leave."
+        },
+        "bullets": [
+          {
+            "en": "Identity: Aadhaar, PAN, driving licence or voter ID"
+          },
+          {
+            "en": "Address: any document showing your current address"
+          },
+          {
+            "en": "The original bill or invoice, if you have one"
+          }
+        ],
+        "align": "left"
+      }
+    },
+    {
+      "id": "faq_accordion-14",
+      "type": "faq_accordion",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Questions about selling gold"
+        },
+        "source": "collection",
+        "faq_ids": [],
+        "limit": 6
+      }
+    },
+    {
+      "id": "call_to_action-15",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Come to the nearest branch"
+        },
+        "body": {
+          "en": "Walk in with your gold. Free purity test, no obligation to sell."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "See all branches"
+          },
+          "href": "/branches",
+          "kind": "internal"
+        },
+        "tone": "brand"
+      }
+    }
+  ]
+}

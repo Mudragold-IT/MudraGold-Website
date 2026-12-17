@@ -1,0 +1,239 @@
+{
+  "id": "home",
+  "lang": "en",
+  "route": "/",
+  "title": {
+    "en": "Mudra Gold | Gold and silver buyers in Gorakhpur and Lucknow"
+  },
+  "meta_description": {
+    "en": "Mudra Gold buys old gold and silver at the live market rate in Gorakhpur and Lucknow. Free purity test, cash or bank transfer before you leave. Call 9621319818."
+  },
+  "og_title": {
+    "en": "Mudra Gold | Gold and silver buyers in Gorakhpur and Lucknow"
+  },
+  "og_description": {
+    "en": "Mudra Gold buys old gold and silver at the live market rate in Gorakhpur and Lucknow. Free purity test, cash or bank transfer before you leave. Call 9621319818."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": false,
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Sona Becho, Nagad Pao",
+          "hi": "सोना बेचिये, नगद पाइये"
+        },
+        "subheading": {
+          "en": "Mudra Gold buys your old gold and silver at the live market rate, in Gorakhpur and Lucknow. Free purity test, cash or bank transfer before you leave the branch."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "rate_strip-2",
+      "type": "rate_strip",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Today’s rate"
+        },
+        "cities": [],
+        "metals": [],
+        "show_updated_at": true,
+        "disclaimer": {
+          "en": "Rates change through the day. The final amount is confirmed at the branch after the free purity test and weighing."
+        }
+      }
+    },
+    {
+      "id": "process_steps-3",
+      "type": "process_steps",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "How selling works"
+        },
+        "steps": [
+          {
+            "icon": null,
+            "title": {
+              "en": "Bring it to the branch"
+            },
+            "text": {
+              "en": "Walk in with your gold. No appointment needed."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Free cleaning"
+            },
+            "text": {
+              "en": "The article is cleaned first, so the purity test reads true."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Purity test"
+            },
+            "text": {
+              "en": "A scientific purity test, done in front of you."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Weighing"
+            },
+            "text": {
+              "en": "Weighed on a calibrated machine, in front of you."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Rate check"
+            },
+            "text": {
+              "en": "The rate is checked at that moment, against the live market rate."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Payment"
+            },
+            "text": {
+              "en": "You are paid by cash or bank transfer before you leave."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "image_text-4",
+      "type": "image_text",
+      "hidden": false,
+      "props": {
+        "image": null,
+        "alt": {
+          "en": "Photo placeholder — the counter at a Mudra Gold branch"
+        },
+        "heading": {
+          "en": "A gold buyer, not a jeweller"
+        },
+        "body": {
+          "en": "A jeweller sells you new gold. We buy the gold you already have.\n\nThere is no exchange, no new making charge and nothing you have to buy. You bring the gold, you watch the purity test and the weighing, you see the rate checked in front of you, and you are paid before you leave."
+        },
+        "image_side": "right",
+        "cta": {
+          "label": {
+            "en": "See how selling works"
+          },
+          "href": "/sell-gold",
+          "kind": "internal"
+        }
+      }
+    },
+    {
+      "id": "card_grid-5",
+      "type": "card_grid",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Our branches"
+        },
+        "source": "branches",
+        "limit": 3,
+        "columns": 3
+      }
+    },
+    {
+      "id": "card_grid-6",
+      "type": "card_grid",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "What customers say"
+        },
+        "source": "testimonials",
+        "limit": 3,
+        "columns": 3
+      }
+    },
+    {
+      "id": "offer_strip-7",
+      "type": "offer_strip",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Running at our branches"
+        },
+        "offer_id": null,
+        "style": "bar"
+      }
+    },
+    {
+      "id": "faq_accordion-8",
+      "type": "faq_accordion",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Common questions"
+        },
+        "source": "collection",
+        "faq_ids": [],
+        "limit": 3
+      }
+    },
+    {
+      "id": "call_to_action-9",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Bring your gold today"
+        },
+        "body": {
+          "en": "Free purity test. No obligation to sell. Payment before you leave."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "tone": "brand"
+      }
+    }
+  ]
+}

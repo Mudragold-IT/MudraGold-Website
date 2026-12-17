@@ -1,0 +1,67 @@
+{
+  "id": "privacy",
+  "lang": "en",
+  "route": "/privacy",
+  "title": {
+    "en": "Privacy | Mudra Gold"
+  },
+  "meta_description": {
+    "en": "How Mudra Gold handles the details you give us."
+  },
+  "og_title": {
+    "en": "Privacy | Mudra Gold"
+  },
+  "og_description": {
+    "en": "How Mudra Gold handles the details you give us."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": true,
+  "blocks": [
+    {
+      "id": "hero-66",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Privacy"
+        },
+        "subheading": {
+          "en": "How we handle the details you give us."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "Contact us"
+          },
+          "href": "/contact",
+          "kind": "internal"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "rich_text-67",
+      "type": "rich_text",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Placeholder"
+        },
+        "body": {
+          "en": "[Placeholder — the privacy policy is being written and is not final. Do not rely on this text.]\n\nWhat this page will cover: what details are taken when you sell, why they are taken, how long they are kept, and who they are shared with."
+        },
+        "bullets": [],
+        "align": "left"
+      }
+    }
+  ]
+}

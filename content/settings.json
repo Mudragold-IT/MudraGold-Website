@@ -1,0 +1,48 @@
+{
+  "brand_name": {
+    "en": "Mudra Gold"
+  },
+  "brand_name_hi": {
+    "en": "Mudra Gold",
+    "hi": "मुद्रा गोल्ड"
+  },
+  "tagline": {
+    "en": "Sona Becho, Nagad Pao",
+    "hi": "सोना बेचिये, नगद पाइये"
+  },
+  "logo": "/img/logo.svg",
+  "logo_dark": "/img/logo.svg",
+  "phone_primary": "+919621319818",
+  "phone_secondary": null,
+  "whatsapp_number": "+919621319818",
+  "email_public": "mymudragold@gmail.com",
+  "enquiry_inbox": "mymudragold@gmail.com",
+  "address_registered": {
+    "en": "Mudra Gold, a unit of MKS Enterprises, Gorakhpur, Uttar Pradesh"
+  },
+  "instagram_url": {
+    "label": {
+      "en": "Instagram"
+    },
+    "href": "https://instagram.com/mudra_gold_",
+    "kind": "external"
+  },
+  "facebook_url": null,
+  "linkedin_url": null,
+  "google_business_url": null,
+  "youtube_url": null,
+  "announcement": {
+    "enabled": true,
+    "text": {
+      "en": "Rate changes every day. Call 9621319818 for today’s rate."
+    },
+    "from": null,
+    "to": null
+  },
+  "footer_note": {
+    "en": "Mudra Gold is a unit of MKS Enterprises. GST registered and BIS registered."
+  },
+  "analytics_ids": {},
+  "default_language": "en",
+  "rate_reminder_hour": 11
+}

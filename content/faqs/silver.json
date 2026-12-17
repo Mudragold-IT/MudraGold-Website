@@ -1,0 +1,13 @@
+{
+  "id": "silver",
+  "question": {
+    "en": "Do you buy silver?"
+  },
+  "answer": {
+    "en": "Yes. Silver is bought in any legal form: jewellery, coins, bars and articles."
+  },
+  "show_on": [
+    "all"
+  ],
+  "order": 7
+}

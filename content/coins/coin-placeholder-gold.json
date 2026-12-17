@@ -1,0 +1,14 @@
+{
+  "id": "coin-placeholder-gold",
+  "name": {
+    "en": "[Coin option 1 — weight and design to be confirmed]"
+  },
+  "metal": "gold",
+  "weight_g": null,
+  "description": {
+    "en": "Placeholder card. Weight, design and delivery time are confirmed at the branch."
+  },
+  "image": null,
+  "custom_logo": true,
+  "placeholder": true
+}

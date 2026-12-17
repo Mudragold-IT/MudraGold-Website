@@ -1,0 +1,27 @@
+{
+  "id": "placeholder-rate-guide",
+  "slug": "placeholder-rate-guide",
+  "title": {
+    "en": "[Placeholder post] How the gold rate is read at the counter"
+  },
+  "excerpt": {
+    "en": "Placeholder post so the blog layout can be reviewed. Real articles are written in a later phase."
+  },
+  "cover": null,
+  "body": {
+    "en": "This is a placeholder post. It exists so the blog index and the post layout can be reviewed on a phone before any real article is written.\n\nThe real articles will answer the questions customers ask at the counter: how the rate moves through the day, what happens during a purity test, and what to bring when you sell."
+  },
+  "category": null,
+  "tags": [],
+  "author": "Mudra Gold",
+  "published_at": "2026-12-17T10:00:00+05:30",
+  "status": "published",
+  "meta_title": {
+    "en": "[Placeholder post] How the gold rate is read at the counter"
+  },
+  "meta_description": {
+    "en": "Placeholder post for layout review."
+  },
+  "reading_minutes": 2,
+  "placeholder": true
+}

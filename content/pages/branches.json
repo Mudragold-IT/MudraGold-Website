@@ -1,0 +1,108 @@
+{
+  "id": "branches",
+  "lang": "en",
+  "route": "/branches",
+  "title": {
+    "en": "Branches in Gorakhpur and Lucknow | Mudra Gold"
+  },
+  "meta_description": {
+    "en": "Mudra Gold branches in Shastri Chowk, H.N. Singh Chowraha and Sahjanwa in Gorakhpur, and Arjunganj in Lucknow. Open Monday to Saturday, 10 am to 8 pm."
+  },
+  "og_title": {
+    "en": "Branches in Gorakhpur and Lucknow | Mudra Gold"
+  },
+  "og_description": {
+    "en": "Mudra Gold branches in Shastri Chowk, H.N. Singh Chowraha and Sahjanwa in Gorakhpur, and Arjunganj in Lucknow. Open Monday to Saturday, 10 am to 8 pm."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": false,
+  "blocks": [
+    {
+      "id": "hero-36",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Our branches"
+        },
+        "subheading": {
+          "en": "Four branches open in Gorakhpur and Lucknow. Ashiyana in Lucknow is opening soon."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "card_grid-37",
+      "type": "card_grid",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Find the nearest branch"
+        },
+        "source": "branches",
+        "limit": 5,
+        "columns": 3
+      }
+    },
+    {
+      "id": "rich_text-38",
+      "type": "rich_text",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Branch hours"
+        },
+        "body": {
+          "en": "All branches are open Monday to Saturday, 10 am to 8 pm.\n\nWalk in with your gold or silver. No appointment needed."
+        },
+        "bullets": [],
+        "align": "left"
+      }
+    },
+    {
+      "id": "call_to_action-39",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Not sure which branch to go to?"
+        },
+        "body": {
+          "en": "Call 9621319818 and we will tell you the nearest one."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "tone": "brand"
+      }
+    }
+  ]
+}

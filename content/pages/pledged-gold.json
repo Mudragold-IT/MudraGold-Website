@@ -1,0 +1,160 @@
+{
+  "id": "pledged-gold",
+  "lang": "en",
+  "route": "/pledged-gold",
+  "title": {
+    "en": "Pledged gold (girvi sona) | Mudra Gold"
+  },
+  "meta_description": {
+    "en": "Gold pledged with a lender? Mudra Gold settles the lender and buys the gold at the live rate, so the interest stops. Bring the pledge slip to any branch."
+  },
+  "og_title": {
+    "en": "Pledged gold (girvi sona) | Mudra Gold"
+  },
+  "og_description": {
+    "en": "Gold pledged with a lender? Mudra Gold settles the lender and buys the gold at the live rate, so the interest stops. Bring the pledge slip to any branch."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": false,
+  "blocks": [
+    {
+      "id": "hero-22",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Pledged gold? We settle the lender and buy the gold"
+        },
+        "subheading": {
+          "en": "Girvi sona. Bring the pledge slip and the branch takes it from there."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "rich_text-23",
+      "type": "rich_text",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "How it works"
+        },
+        "body": {
+          "en": "If your gold is pledged with a lender, bring the pledge slip to the branch. We pay the lender the amount due on the pledge and buy the gold from you at the live rate. Your interest on that pledge stops from that day, and the amount left after the lender is settled is paid to you."
+        },
+        "bullets": [],
+        "align": "left"
+      }
+    },
+    {
+      "id": "process_steps-24",
+      "type": "process_steps",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "The steps"
+        },
+        "steps": [
+          {
+            "icon": null,
+            "title": {
+              "en": "Bring the pledge slip"
+            },
+            "text": {
+              "en": "Bring the slip and the details of the lender to any branch."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "The lender is settled"
+            },
+            "text": {
+              "en": "We pay the lender the amount due on the pledge and the gold is released."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Test, weigh, rate"
+            },
+            "text": {
+              "en": "Purity test and weighing in front of you, and the rate checked at that moment."
+            }
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "The balance is paid to you"
+            },
+            "text": {
+              "en": "Whatever is left after the lender is settled is paid to you before you leave."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq_accordion-25",
+      "type": "faq_accordion",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Questions about pledged gold"
+        },
+        "source": "collection",
+        "faq_ids": [
+          "pledged",
+          "how-it-works",
+          "payment"
+        ],
+        "limit": 3
+      }
+    },
+    {
+      "id": "call_to_action-26",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Talk to the branch before the interest builds up"
+        },
+        "body": {
+          "en": "Bring the pledge slip to any branch, or call first."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "tone": "brand"
+      }
+    }
+  ]
+}

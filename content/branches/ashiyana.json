@@ -1,0 +1,24 @@
+{
+  "id": "ashiyana",
+  "name": {
+    "en": "Ashiyana"
+  },
+  "status": "opening_soon",
+  "address": {
+    "en": ""
+  },
+  "city": {
+    "en": "Lucknow"
+  },
+  "pincode": null,
+  "phone": "+919621319818",
+  "whatsapp": "+919621319818",
+  "hours": [],
+  "map_lat": null,
+  "map_lng": null,
+  "map_link": null,
+  "google_profile_url": null,
+  "photos": [],
+  "is_head_office": false,
+  "order": 5
+}

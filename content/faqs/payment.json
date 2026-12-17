@@ -1,0 +1,13 @@
+{
+  "id": "payment",
+  "question": {
+    "en": "How will I be paid?"
+  },
+  "answer": {
+    "en": "Cash, or bank transfer for amounts above ₹10,000. Payment is made at the branch before you leave."
+  },
+  "show_on": [
+    "all"
+  ],
+  "order": 6
+}

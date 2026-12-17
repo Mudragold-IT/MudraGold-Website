@@ -1,0 +1,93 @@
+{
+  "id": "gallery",
+  "lang": "en",
+  "route": "/gallery",
+  "title": {
+    "en": "Gallery | Mudra Gold"
+  },
+  "meta_description": {
+    "en": "Photos of the Mudra Gold branches, the counter and the machines."
+  },
+  "og_title": {
+    "en": "Gallery | Mudra Gold"
+  },
+  "og_description": {
+    "en": "Photos of the Mudra Gold branches, the counter and the machines."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": true,
+  "blocks": [
+    {
+      "id": "hero-45",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Inside our branches"
+        },
+        "subheading": {
+          "en": "The counter, the machines and the people you will meet."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "gallery_strip-46",
+      "type": "gallery_strip",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Store and counter"
+        },
+        "album": "store-and-counter",
+        "photos": [],
+        "limit": 9
+      }
+    },
+    {
+      "id": "call_to_action-47",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Come to a branch"
+        },
+        "body": {
+          "en": "See the counter and the machines for yourself."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "See all branches"
+          },
+          "href": "/branches",
+          "kind": "internal"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "tone": "brand"
+      }
+    }
+  ]
+}

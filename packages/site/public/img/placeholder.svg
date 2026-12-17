@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Photo placeholder">
+  <defs>
+    <pattern id="stripes" width="24" height="24" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#F2EEE4"/>
+      <rect width="12" height="24" fill="#EFE7D2"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="450" fill="url(#stripes)"/>
+  <rect x="8" y="8" width="584" height="434" fill="none" stroke="#0B2A4A" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="10 8" rx="10"/>
+  <g fill="#0B2A4A" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" text-anchor="middle">
+    <text x="300" y="215" font-size="30" font-weight="700" letter-spacing="2">PHOTO PLACEHOLDER</text>
+    <text x="300" y="252" font-size="19" opacity="0.7">Real photo to be added</text>
+  </g>
+</svg>

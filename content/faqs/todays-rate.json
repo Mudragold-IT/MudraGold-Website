@@ -1,0 +1,13 @@
+{
+  "id": "todays-rate",
+  "question": {
+    "en": "What is today’s gold rate?"
+  },
+  "answer": {
+    "en": "The rate changes through the day. Call 9621319818 for the rate right now, or ask at the counter. The amount you are paid is fixed at the rate on the screen when your gold is being weighed."
+  },
+  "show_on": [
+    "all"
+  ],
+  "order": 1
+}

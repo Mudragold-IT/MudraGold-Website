@@ -1,0 +1,126 @@
+{
+  "id": "coins",
+  "lang": "en",
+  "route": "/coins",
+  "title": {
+    "en": "Gold and silver coins | Mudra Gold"
+  },
+  "meta_description": {
+    "en": "Gold and silver coins in any weight, made with your logo or design. Ask at any Mudra Gold branch in Gorakhpur or Lucknow."
+  },
+  "og_title": {
+    "en": "Gold and silver coins | Mudra Gold"
+  },
+  "og_description": {
+    "en": "Gold and silver coins in any weight, made with your logo or design. Ask at any Mudra Gold branch in Gorakhpur or Lucknow."
+  },
+  "og_image": "/img/og-default.png",
+  "noindex": false,
+  "status": "published",
+  "placeholder": true,
+  "blocks": [
+    {
+      "id": "hero-27",
+      "type": "hero",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Gold and silver coins, made to order"
+        },
+        "subheading": {
+          "en": "Any weight, in gold or silver, with your logo or design. Ask at any branch."
+        },
+        "image": null,
+        "primary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "variant": "plain"
+      }
+    },
+    {
+      "id": "card_grid-28",
+      "type": "card_grid",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Coin options"
+        },
+        "source": "coins",
+        "limit": 4,
+        "columns": 2
+      }
+    },
+    {
+      "id": "image_text-29",
+      "type": "image_text",
+      "hidden": false,
+      "props": {
+        "image": null,
+        "alt": {
+          "en": "Photo placeholder — a coin with a customer logo"
+        },
+        "heading": {
+          "en": "Your logo on the coin"
+        },
+        "body": {
+          "en": "Coins can be made with your logo, a name or a design, for a wedding, a corporate order or a gift.\n\nWeight and metal are your choice. The branch confirms the design, the weight and the delivery time with you before the order is placed."
+        },
+        "image_side": "left"
+      }
+    },
+    {
+      "id": "faq_accordion-30",
+      "type": "faq_accordion",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Questions about coins"
+        },
+        "source": "collection",
+        "faq_ids": [
+          "coins"
+        ],
+        "limit": 1
+      }
+    },
+    {
+      "id": "call_to_action-31",
+      "type": "call_to_action",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Ask about coins at a branch"
+        },
+        "body": {
+          "en": "The branch will confirm the design, the weight and the delivery time with you."
+        },
+        "primary_cta": {
+          "label": {
+            "en": "WhatsApp us"
+          },
+          "href": "https://wa.me/919621319818",
+          "kind": "whatsapp"
+        },
+        "secondary_cta": {
+          "label": {
+            "en": "See all branches"
+          },
+          "href": "/branches",
+          "kind": "internal"
+        },
+        "tone": "brand"
+      }
+    }
+  ]
+}
