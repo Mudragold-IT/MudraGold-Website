@@ -231,9 +231,7 @@
     "heading": {
      "en": "Why people trust us with their gold"
     },
-    "intro": {
-     "en": "A year of buying in Gorakhpur and Lucknow."
-    },
+    "intro": null,
     "items": [
      {
       "value": 10000,
@@ -241,14 +239,6 @@
       "suffix": "+",
       "label": {
        "en": "gold and silver sellers served"
-      }
-     },
-     {
-      "value": 1,
-      "prefix": null,
-      "suffix": " yr",
-      "label": {
-       "en": "of buying gold and silver in Gorakhpur"
       }
      },
      {
