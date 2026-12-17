@@ -866,7 +866,7 @@ main { display: block; }
      cards fill the height that is left, so the band has no empty field */
   .beats__inner { width: 100%; display: flex; flex-direction: column; gap: 26px; }
   .beats__inner .section__head { margin-bottom: 0; }
-  .beats[data-ready='1'] .beats__track { height: min(46vh, 420px); align-items: stretch; }
+  .beats[data-ready='1'] .beats__track { height: calc(100vh - 300px); min-height: 380px; align-items: stretch; }
   /* equal-height cards with the content centred in each, so a card with one
      point reads as a card, not as a card with a hole in it */
   .beats[data-ready='1'] .beat { display: flex; flex-direction: column; justify-content: center; }
