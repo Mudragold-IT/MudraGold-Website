@@ -856,38 +856,37 @@ main { display: block; }
 .beat__list span { color: var(--muted); }
 
 @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
-  /* the row is wider than the screen, so the band clips it on the x axis only;
-     clip (not hidden) keeps the sticky stage working and adds no scroll box, and
-     the vertical axis stays visible so nothing is ever cut off */
-  .beats { height: 300vh; position: relative; overflow-x: clip; overflow-y: visible; }
-  .beats__stage {
+  /* Every rule here needs data-ready, which only the script sets. Without it -
+     no JavaScript, a script error, reduced motion, or a narrow screen - none of
+     this applies and the beats stay a plain numbered list. */
+  .beats[data-ready='1'] { height: 300vh; position: relative; overflow-x: clip; overflow-y: visible; }
+  /* the row is wider than the screen: clip on x keeps the page from scrolling
+     sideways, and clip (not hidden) adds no scroll box, so the stage still pins
+     and nothing is cut off vertically */
+  .beats[data-ready='1'] .beats__stage {
     position: sticky; top: 0; height: 100vh;
-    /* clear of the fixed header, with the band's own content centred below it */
     padding-top: 150px; box-sizing: border-box;
     display: flex; align-items: center;
     overflow: visible;
   }
-  /* the heading holds still at the top of the stage while the cards pan; the
-     cards fill the height that is left, so the band has no empty field */
-  .beats__inner { width: 100%; display: flex; flex-direction: column; gap: 26px; }
-  .beats__inner .section__head { margin-bottom: 0; }
-  .beats[data-ready='1'] .beats__track { height: auto; align-items: stretch; }
+  /* the heading holds still at the top of the stage while the cards pan */
+  .beats[data-ready='1'] .beats__inner { width: 100%; display: flex; flex-direction: column; gap: 26px; }
+  .beats[data-ready='1'] .beats__inner .section__head { margin-bottom: 0; }
+  .beats[data-ready='1'] .beats__track {
+    height: auto; align-items: stretch;
+    display: flex; flex-wrap: nowrap; gap: 32px;
+    will-change: transform;
+  }
   /* full-height panels: the number and the beat's own title anchor the top of
-     the card, the points anchor the foot. Both edges are used on every card, so
-     a beat with one point still fills its panel and none reads half-empty. */
+     the card and the points anchor the foot, so a beat with one point still
+     fills its panel and no card carries a hollow middle */
   .beats[data-ready='1'] .beat {
+    flex: 0 0 clamp(320px, 40vw, 520px);
     display: flex; flex-direction: column; padding: 26px 28px;
     min-height: clamp(360px, 46vh, 440px);
   }
   .beats[data-ready='1'] .beat__title { font-size: clamp(24px, 2vw, 31px); line-height: 1.22; }
-  /* the points sit on the card's foot, so a beat with one point still fills its
-     panel to the bottom edge and no card carries a hollow middle */
   .beats[data-ready='1'] .beat__list { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); }
-  .beats[data-ready='1'] .beats__track {
-    display: flex; flex-wrap: nowrap; gap: 32px;
-    will-change: transform;
-  }
-  .beats[data-ready='1'] .beat { flex: 0 0 clamp(320px, 40vw, 520px); }
 }
 
 /* hover, only where a pointer can actually hover */
