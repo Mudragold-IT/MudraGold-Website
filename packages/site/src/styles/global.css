@@ -530,7 +530,10 @@ main { display: block; }
    swipe, so the page keeps scrolling normally underneath a finger. */
 @media (max-width: 1023px) {
   .gallery {
-    display: grid; grid-auto-flow: column; grid-auto-columns: 76%;
+    /* the two explicit grid columns from the base rule must go, or the first two
+       photos land in them and collapse to nothing */
+    display: grid; grid-template-columns: none;
+    grid-auto-flow: column; grid-auto-columns: 76%;
     gap: 12px; overflow-x: auto; overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
     -webkit-overflow-scrolling: touch; padding-bottom: 4px;
