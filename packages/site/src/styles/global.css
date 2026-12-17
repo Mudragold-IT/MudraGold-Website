@@ -248,10 +248,14 @@ main { display: block; }
 
   .hero h1 { margin-bottom: 10px; }
   .hero .btn-row { margin-top: 18px; }
+  /* the photo is a band, not wallpaper: its layer ends exactly where the copy
+     begins, and the wash goes solid blue at that edge so the picture fades out
+     rather than being cut off */
   .hero--photo .hero__bg {
-    inset: 0;
+    inset: 0 0 auto 0;
+    height: calc(clamp(130px, 42vw, 300px) + 10px);
     background-image:
-      linear-gradient(180deg, rgba(13, 26, 107, 0.30) 0%, rgba(13, 26, 107, 0.12) 55%, rgba(13, 26, 107, 0) 85%),
+      linear-gradient(180deg, rgba(13, 26, 107, 0.28) 0%, rgba(13, 26, 107, 0.10) 45%, var(--emerald) 100%),
       var(--hero-img-m);
     background-size: 100% 100%, 100% auto;
     background-position: center top, center top;
