@@ -122,6 +122,50 @@ export const ContactFormBlock = z.object({
   show_whatsapp: z.boolean().default(true),
 })
 
+
+/**
+ * Bento grid: key features in boxes of different sizes. No rate figure may appear
+ * in an item - a "live rate" feature is described, never numbered.
+ */
+export const BentoGridBlock = z.object({
+  heading: OptLocalized,
+  intro: OptLocalized,
+  items: z
+    .array(
+      z.object({
+        icon: Image.default(null),
+        title: LocalizedString,
+        text: LocalizedString,
+        span: z.enum(['normal', 'wide', 'tall']).default('normal'),
+        accent: z.boolean().default(false),
+      }),
+    )
+    .min(2)
+    .max(8),
+})
+
+/**
+ * Value estimator. It collects weight and purity and hands off to a call or a
+ * WhatsApp message that carries those details. It must never compute or show a
+ * rupee figure: a price here would disclose the rate the owner refuses to publish.
+ */
+export const ValueEstimatorBlock = z.object({
+  heading: LocalizedString,
+  body: OptLocalized,
+  min_grams: z.number().positive().default(1),
+  max_grams: z.number().positive().default(200),
+  step_grams: z.number().positive().default(0.5),
+  default_grams: z.number().positive().default(10),
+  purity_options: z
+    .array(z.object({ label: LocalizedString, value: z.number().positive() }))
+    .min(1),
+  quick_amounts: z.array(z.number().positive()).default([2, 5, 10]),
+  note: LocalizedString,
+  whatsapp_message: LocalizedString,
+  call_cta: Link,
+  whatsapp_cta_label: LocalizedString,
+})
+
 export const BLOCK_SCHEMAS = {
   hero: HeroBlock,
   rich_text: RichTextBlock,
@@ -136,6 +180,8 @@ export const BLOCK_SCHEMAS = {
   video: VideoBlock,
   logo_strip: LogoStripBlock,
   contact_form: ContactFormBlock,
+  bento_grid: BentoGridBlock,
+  value_estimator: ValueEstimatorBlock,
 } as const
 
 export type BlockType = keyof typeof BLOCK_SCHEMAS
@@ -155,6 +201,8 @@ export type Block =
   | ({ id: string; type: 'video'; hidden: boolean } & z.infer<typeof VideoBlock>)
   | ({ id: string; type: 'logo_strip'; hidden: boolean } & z.infer<typeof LogoStripBlock>)
   | ({ id: string; type: 'contact_form'; hidden: boolean } & z.infer<typeof ContactFormBlock>)
+  | ({ id: string; type: 'bento_grid'; hidden: boolean } & z.infer<typeof BentoGridBlock>)
+  | ({ id: string; type: 'value_estimator'; hidden: boolean } & z.infer<typeof ValueEstimatorBlock>)
 
 export const BlockEnvelope = z.object({
   id: z.string().min(1),

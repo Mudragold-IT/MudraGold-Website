@@ -12,6 +12,8 @@ import { CallToAction } from './CallToAction'
 import { Video } from './Video'
 import { LogoStrip } from './LogoStrip'
 import { ContactForm } from './ContactForm'
+import { BentoGrid } from './BentoGrid'
+import { ValueEstimator } from './ValueEstimator'
 import type { Ctx } from './types'
 
 type Renderer = (props: any, ctx: Ctx) => JSX.Element | null
@@ -34,6 +36,8 @@ export const SECTION_RENDERERS: Record<string, Renderer> = {
   video: Video,
   logo_strip: LogoStrip,
   contact_form: ContactForm,
+  bento_grid: BentoGrid,
+  value_estimator: ValueEstimator,
 }
 
 export function BlockRenderer({ block, ctx }: { block: BlockEnvelope; ctx: Ctx }) {

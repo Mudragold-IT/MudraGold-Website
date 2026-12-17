@@ -25,6 +25,8 @@ const BLOCK_LABELS: Record<BlockType, string> = {
   video: 'Video',
   logo_strip: 'Logo strip',
   contact_form: 'Contact form',
+  bento_grid: 'Bento grid',
+  value_estimator: 'Value estimator',
 }
 
 const BLOCK_FIELDS: Record<BlockType, FieldDescriptor[]> = {
@@ -106,6 +108,25 @@ const BLOCK_FIELDS: Record<BlockType, FieldDescriptor[]> = {
     { name: 'form_id', type: 'select', label: 'Form' },
     { name: 'route_to_branch', type: 'ref', label: 'Route to branch' },
     { name: 'show_whatsapp', type: 'bool', label: 'Show WhatsApp' },
+  ],
+  bento_grid: [
+    { name: 'heading', type: 'text', label: 'Heading' },
+    { name: 'intro', type: 'text', label: 'Intro' },
+    { name: 'items', type: 'array', label: 'Boxes (2-8)', required: true },
+  ],
+  value_estimator: [
+    { name: 'heading', type: 'text', label: 'Heading', required: true },
+    { name: 'body', type: 'richtext', label: 'Body' },
+    { name: 'min_grams', type: 'number', label: 'Lightest weight' },
+    { name: 'max_grams', type: 'number', label: 'Heaviest weight' },
+    { name: 'step_grams', type: 'number', label: 'Slider step' },
+    { name: 'default_grams', type: 'number', label: 'Starting weight' },
+    { name: 'purity_options', type: 'array', label: 'Purity choices', required: true },
+    { name: 'quick_amounts', type: 'array', label: 'Quick weight buttons' },
+    { name: 'note', type: 'text', label: 'Note under the control', required: true },
+    { name: 'whatsapp_message', type: 'text', label: 'WhatsApp message template', required: true },
+    { name: 'call_cta', type: 'link', label: 'Call button', required: true },
+    { name: 'whatsapp_cta_label', type: 'text', label: 'WhatsApp button label', required: true },
   ],
 }
 

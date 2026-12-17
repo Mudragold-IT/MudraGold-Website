@@ -34,19 +34,126 @@
         "image": null,
         "primary_cta": {
           "label": {
-            "en": "Call 9621319818"
+            "en": "See how selling works"
           },
-          "href": "tel:+919621319818",
-          "kind": "tel"
+          "href": "/sell-gold",
+          "kind": "internal"
         },
         "secondary_cta": {
           "label": {
-            "en": "WhatsApp us"
+            "en": "Our branches"
           },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
+          "href": "/branches",
+          "kind": "internal"
         },
-        "variant": "plain"
+        "variant": "plain",
+        "rate_card": {
+          "enabled": true,
+          "heading": {
+            "en": "Today's rate"
+          },
+          "text": {
+            "en": "The rate moves through the day, so the branch quotes it when you are at the counter. Call or message for the rate right now."
+          },
+          "primary_cta": {
+            "label": {
+              "en": "Call 9621319818"
+            },
+            "href": "tel:+919621319818",
+            "kind": "tel"
+          },
+          "secondary_cta": {
+            "label": {
+              "en": "WhatsApp us"
+            },
+            "href": "https://wa.me/919621319818",
+            "kind": "whatsapp"
+          }
+        },
+        "image_alt": {
+          "en": "Photo placeholder — gold coins and jewellery"
+        }
+      }
+    },
+    {
+      "id": "bento-why",
+      "type": "bento_grid",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "What you get at the counter"
+        },
+        "intro": {
+          "en": "No appointment, no obligation to sell, and nothing you have to buy."
+        },
+        "items": [
+          {
+            "icon": null,
+            "title": {
+              "en": "Free cleaning and purity test"
+            },
+            "text": {
+              "en": "Every article is cleaned and purity tested in front of you. Nothing is charged for it, and there is no charge for a valuation either."
+            },
+            "span": "wide",
+            "accent": true
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "The live rate, at the counter"
+            },
+            "text": {
+              "en": "The rate is checked on the screen at the moment your gold is weighed, and the full working is shown to you before anything is paid."
+            },
+            "span": "tall",
+            "accent": false
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Paid before you leave"
+            },
+            "text": {
+              "en": "Cash, or bank transfer for amounts above ₹10,000."
+            },
+            "span": "normal",
+            "accent": false
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Pledged gold settled"
+            },
+            "text": {
+              "en": "Bring the pledge slip. We pay the lender the amount due and buy the gold, and your interest on that pledge stops that day."
+            },
+            "span": "normal",
+            "accent": false
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Four branches, one number"
+            },
+            "text": {
+              "en": "Three in Gorakhpur and one in Lucknow, with Ashiyana opening soon. The same number reaches all of them."
+            },
+            "span": "wide",
+            "accent": false
+          },
+          {
+            "icon": null,
+            "title": {
+              "en": "Silver too"
+            },
+            "text": {
+              "en": "Silver is bought in any legal form: jewellery, coins, bars and articles."
+            },
+            "span": "tall",
+            "accent": false
+          }
+        ]
       }
     },
     {
@@ -113,6 +220,64 @@
             }
           }
         ]
+      }
+    },
+    {
+      "id": "estimator",
+      "type": "value_estimator",
+      "hidden": false,
+      "props": {
+        "heading": {
+          "en": "Tell us what you have"
+        },
+        "body": {
+          "en": "Move the slider to the weight you have and pick the purity. The branch receives those details with your message, so you are not starting from scratch when you walk in."
+        },
+        "min_grams": 1,
+        "max_grams": 200,
+        "step_grams": 0.5,
+        "default_grams": 10,
+        "purity_options": [
+          {
+            "label": {
+              "en": "22K"
+            },
+            "value": 22
+          },
+          {
+            "label": {
+              "en": "24K"
+            },
+            "value": 24
+          },
+          {
+            "label": {
+              "en": "18K"
+            },
+            "value": 18
+          }
+        ],
+        "quick_amounts": [
+          2,
+          5,
+          10
+        ],
+        "note": {
+          "en": "No price is worked out here, because the rate moves through the day. The branch confirms the amount at the counter, after the free purity test and weighing."
+        },
+        "whatsapp_message": {
+          "en": "Hello Mudra Gold, I want to sell about {weight} g of {purity} gold. Please tell me today's rate."
+        },
+        "call_cta": {
+          "label": {
+            "en": "Call 9621319818"
+          },
+          "href": "tel:+919621319818",
+          "kind": "tel"
+        },
+        "whatsapp_cta_label": {
+          "en": "Send these details on WhatsApp"
+        }
       }
     },
     {
