@@ -27,6 +27,21 @@ export function GalleryStrip(props: Props, ctx: Ctx) {
     : (props.photos ?? []).map((src) => ({ src, alt: { en: 'Photo' } as LocalizedString }))
   ).slice(0, props.limit ?? 6)
 
+  if (!items.length) return null
+  return (
+    <Section>
+      <SectionHead heading={props.heading ? t(props.heading, lang) : undefined} />
+      <GalleryRail items={items} lang={lang} />
+    </Section>
+  )
+}
+
+/**
+ * The rail and its buttons. A real component element, not a function called
+ * inline: the section renderers run as plain functions, so hooks inside them
+ * would land on the wrong fibre.
+ */
+function GalleryRail({ items, lang }: { items: { src: string; alt: LocalizedString }[]; lang: string }) {
   const rail = useRef<HTMLDivElement>(null)
   const [index, setIndex] = useState(0)
 
@@ -62,11 +77,7 @@ export function GalleryStrip(props: Props, ctx: Ctx) {
     return () => el.removeEventListener('scroll', onScroll)
   }, [cardStep, items.length])
 
-  if (!items.length) return null
-
   return (
-    <Section>
-      <SectionHead heading={props.heading ? t(props.heading, lang) : undefined} />
       <div className="gallery-block">
         <div className="gallery" ref={rail}>
           {items.map((item, i) => (
@@ -101,6 +112,5 @@ export function GalleryStrip(props: Props, ctx: Ctx) {
           </div>
         ) : null}
       </div>
-    </Section>
   )
 }
