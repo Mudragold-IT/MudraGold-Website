@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import type { LocalizedString } from '@mudra/content-schema'
 import { t } from '../lib/i18n'
 import { Section, SectionHead } from '../components/Section'
+import { Cta } from '../components/Cta'
 import type { Ctx } from './types'
 
 type Step = { icon?: string | null; title: LocalizedString; text: LocalizedString }
@@ -101,6 +102,12 @@ export function ProcessSteps(props: Props, ctx: Ctx) {
               </article>
             ))}
           </div>
+          {props.note ? (
+            <div className="beats__note">
+              <p>{t(props.note, lang)}</p>
+              {props.note_cta ? <Cta link={props.note_cta} lang={lang} variant="primary" /> : null}
+            </div>
+          ) : null}
           </div>
           <span className="beats__fade" aria-hidden="true" />
         </div>

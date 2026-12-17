@@ -856,6 +856,15 @@ main { display: block; }
 .beat__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; align-content: start; }
 .beat__list strong { display: block; }
 .beat__list span { color: var(--muted); }
+/* the one thing a reader must know before coming in, said under the steps */
+.beats__note {
+  display: flex; align-items: center; gap: 22px; flex-wrap: wrap; margin-top: 30px;
+}
+.beats__note p { margin: 0; max-width: 62ch; font-size: var(--fs-lead); color: var(--charcoal); }
+@media (max-width: 859px) {
+  .beats__note { gap: 14px; margin-top: 22px; }
+  .beats__note p { font-size: var(--fs-body); }
+}
 
 /* Without the script the band is a plain stacked list at every width: one
    column, no pin, no pan. The pan block below is the only thing that changes it,

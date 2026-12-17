@@ -57,6 +57,8 @@ const BLOCK_FIELDS: Record<BlockType, FieldDescriptor[]> = {
   process_steps: [
     { name: 'heading', type: 'text', label: 'Heading' },
     { name: 'steps', type: 'array', label: 'Steps (3-6)', required: true },
+    { name: 'note', type: 'text', label: 'Line under the steps' },
+    { name: 'note_cta', type: 'link', label: 'Button under the steps' },
   ],
   rate_strip: [
     { name: 'heading', type: 'text', label: 'Heading' },

@@ -53,6 +53,9 @@ export const ProcessStepsBlock = z.object({
     )
     .min(3)
     .max(6),
+  /** A line under the steps, for the one thing a reader must know before coming in. */
+  note: OptLocalized,
+  note_cta: Link.optional(),
 })
 
 export const RateStripBlock = z.object({
