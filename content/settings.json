@@ -20,13 +20,7 @@
   "address_registered": {
     "en": "Mudra Gold, Gorakhpur and Lucknow, Uttar Pradesh"
   },
-  "instagram_url": {
-    "label": {
-      "en": "Instagram"
-    },
-    "href": "https://instagram.com/mudra_gold_",
-    "kind": "external"
-  },
+  "instagram_url": null,
   "facebook_url": null,
   "linkedin_url": null,
   "google_business_url": null,
