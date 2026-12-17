@@ -855,6 +855,13 @@ main { display: block; }
 .beat__list strong { display: block; }
 .beat__list span { color: var(--muted); }
 
+/* Without the script the band is a plain stacked list at every width: one
+   column, no pin, no pan. The pan block below is the only thing that changes it,
+   and it only applies once the script has set data-ready. */
+@media (min-width: 1024px) {
+  .beats__track { grid-template-columns: 1fr; gap: 18px; }
+}
+
 @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
   /* Every rule here needs data-ready, which only the script sets. Without it -
      no JavaScript, a script error, reduced motion, or a narrow screen - none of
