@@ -11,7 +11,9 @@ const clientDir = join(distDir, 'client')
 const serverEntry = join(distDir, 'server', 'entry-server.js')
 const outDir = join(distDir, 'site')
 
-const ORIGIN = (process.env.SITE_ORIGIN || 'https://mudra-gold.pages.dev').replace(/\/$/, '')
+// The real address. Every canonical, og:url and the sitemap are built from this.
+// SITE_ORIGIN still overrides it for a preview build.
+const ORIGIN = (process.env.SITE_ORIGIN || 'https://mymudragold.com').replace(/\/$/, '')
 
 const bundle = JSON.parse(readFileSync(join(pkgDir, 'src', 'generated', 'content.json'), 'utf8'))
 const template = readFileSync(join(clientDir, 'index.html'), 'utf8')
