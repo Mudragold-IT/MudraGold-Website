@@ -28,7 +28,7 @@ function Header({ lang, path }: { lang: Lang; path: string }) {
       <header className="site-header">
         <div className="site-header__bar">
           <Link className="brand" to={lang === 'hi' ? '/hi' : '/'} aria-label={t(settings.brand_name, lang) + ' home'}>
-            <img className="brand__logo" src="/img/logo-lockup.png" alt="" width="84" height="56" />
+            <img className="brand__logo" src="/img/logo-lockup-sm.png" alt="" width="84" height="56" />
             <span className="brand__text">
               <span className="brand__tagline">{t(settings.tagline, lang)}</span>
             </span>
@@ -132,7 +132,7 @@ function Footer({ lang }: { lang: Lang }) {
         </div>
         <div className="footer-bottom">
           <span className="footer-brand">
-            <img src="/img/logo-lockup.png" alt="" width="72" height="48" loading="lazy" />
+            <img src="/img/logo-lockup-sm.png" alt="" width="72" height="48" loading="lazy" />
             {t(settings.footer_note, lang)}
           </span>
           <span>

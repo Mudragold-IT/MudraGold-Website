@@ -33,7 +33,7 @@ type Props = {
 function BrandLockup({ lang }: { lang: Lang }) {
   return (
     <div className="lockup" role="img" aria-label="Mudra Gold. We buy gold and silver. 9621319818. mymudragold.in">
-      <img className="lockup__coin" src="/img/logo.png" alt="" width="800" height="800" />
+      <img className="lockup__coin" src="/img/logo-coin-sm.png" alt="" width="800" height="800" />
       <div className="lockup__text">
         <p className="lockup__name">{lang === 'hi' ? 'मुद्रा गोल्ड' : 'Mudra Gold'}</p>
         <p className="lockup__tag">{lang === 'hi' ? 'सोना और चांदी खरीदते हैं' : 'We buy Gold & Silver'}</p>
