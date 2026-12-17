@@ -85,9 +85,9 @@
       "type": "image_text",
       "hidden": false,
       "props": {
-        "image": "/img/counter-interior.jpg",
+        "image": "/img/branch-interior.jpg",
         "alt": {
-          "en": "Inside a Mudra Gold branch: the counter, the gold purity testing machine and seating"
+          "en": "Inside a Mudra Gold branch: seating, the counter, the purity testing machine and the Gold & Silver Available panel"
         },
         "heading": {
           "en": "Inside the branch"

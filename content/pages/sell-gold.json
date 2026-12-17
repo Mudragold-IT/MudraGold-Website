@@ -168,6 +168,25 @@
       }
     },
     {
+      "id": "glass-panels",
+      "type": "image_text",
+      "hidden": false,
+      "props": {
+        "image": "/img/shop-front.jpg",
+        "alt": {
+          "en": "The printed panels on a Mudra Gold glass front: Sona Bechiye Nagad Paiye, transparent process, instant payment"
+        },
+        "heading": {
+          "en": "The same promise is printed on our glass"
+        },
+        "body": {
+          "en": "Walk up to any of our branches and the panels on the front say it before you are inside: Sona Bechiye, Nagad Paiye, transparent process, instant payment.\n\nThe page says the same thing, and the counter has to prove it every time."
+        },
+        "image_side": "left",
+        "image_size": "compact"
+      }
+    },
+    {
       "id": "faq_accordion-14",
       "type": "faq_accordion",
       "hidden": false,
