@@ -173,7 +173,7 @@ main { display: block; }
 .hero {
   position: relative;
   background:
-    radial-gradient(900px 480px at 82% -10%, rgba(212, 175, 55, 0.18), rgba(212, 175, 55, 0) 62%),
+    radial-gradient(900px 480px at 82% -10%, rgba(230, 182, 34, 0.18), rgba(230, 182, 34, 0) 62%),
     linear-gradient(180deg, var(--emerald) 0%, var(--emerald-deep) 100%);
   color: #eaeefa;
   padding: clamp(34px, 6vw, 68px) 0 clamp(44px, 6vw, 72px);
@@ -216,7 +216,7 @@ main { display: block; }
   min-height: 190px; padding: 18px; border-radius: var(--radius);
   border: 1px dashed rgba(20, 40, 160, 0.3);
   background:
-    repeating-linear-gradient(135deg, rgba(212, 175, 55, 0.16) 0 12px, rgba(212, 175, 55, 0) 12px 24px),
+    repeating-linear-gradient(135deg, rgba(230, 182, 34, 0.16) 0 12px, rgba(230, 182, 34, 0) 12px 24px),
     var(--cream-3);
   color: var(--emerald);
 }
@@ -231,8 +231,8 @@ main { display: block; }
   padding: 22px;
   border-color: rgba(255, 255, 255, 0.28);
   background:
-    repeating-linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0 12px, rgba(212, 175, 55, 0.02) 12px 24px),
-    linear-gradient(160deg, #14463d, #0a2b26);
+    repeating-linear-gradient(135deg, rgba(230, 182, 34, 0.2) 0 12px, rgba(230, 182, 34, 0.02) 12px 24px),
+    linear-gradient(160deg, #1b34c4, #0d1a6b);
   color: #d8dff6;
 }
 
@@ -263,7 +263,7 @@ main { display: block; }
 .step__num {
   width: 46px; height: 46px; border-radius: 50%; background: var(--gold-wash);
   color: #6b5509; display: grid; place-items: center; font-family: var(--font-serif);
-  font-size: 1.18rem; font-weight: 700; border: 1px solid rgba(212, 175, 55, 0.55);
+  font-size: 1.18rem; font-weight: 700; border: 1px solid rgba(230, 182, 34, 0.55);
 }
 .step h3 { margin: 2px 0 4px; font-size: 1.02rem; }
 .step p { margin: 0; color: var(--muted); font-size: 0.97rem; }
@@ -361,7 +361,7 @@ main { display: block; }
 .badge {
   display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.09em;
   text-transform: uppercase; padding: 5px 10px; border-radius: 999px;
-  background: var(--gold-wash); color: #6b5509; border: 1px solid rgba(212, 175, 55, 0.5);
+  background: var(--gold-wash); color: #6b5509; border: 1px solid rgba(230, 182, 34, 0.5);
 }
 .badge--navy { background: var(--emerald); color: var(--gold-soft); border-color: transparent; }
 
