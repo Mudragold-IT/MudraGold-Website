@@ -523,9 +523,6 @@ main { display: block; }
 .gallery__pos { margin: 0; min-width: 108px; text-align: center; color: var(--muted); font-size: var(--fs-body); font-variant-numeric: tabular-nums; }
 @media (min-width: 1024px) {
   .gallery__nav { display: none; }
-  /* three across, so six photos fill two even rows instead of leaving a
-     two-card tail hanging off a four-column row */
-  .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 }
 .logo-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .logo-strip .ph { min-height: 96px; }
@@ -1091,4 +1088,11 @@ html[lang='hi'] .hero h1 { max-width: 15ch; }
    chips on one row, so nothing is left stranded on a line of its own */
 @media (min-width: 1280px) {
   .footer-grid { grid-template-columns: 2.4fr 1.9fr 1.35fr; }
+}
+
+/* Laptop gallery: three across, so six photos fill two even rows instead of
+   leaving a two-card tail hanging off a four-column row. Last in the file on
+   purpose: the 900px auto-fit rule above sets four columns at this width. */
+@media (min-width: 1024px) {
+  .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 }
