@@ -81,6 +81,18 @@ function Footer({ lang }: { lang: Lang }) {
             <p style={{ margin: '0 0 12px' }}>
               <a href={'mailto:' + settings.email_public}>{settings.email_public}</a>
             </p>
+          <div className="footer-social">
+            {[settings.instagram_url, settings.facebook_url, settings.youtube_url]
+              .filter((l): l is NonNullable<typeof l> => Boolean(l && l.href))
+              .map((l) => (
+                <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="footer-social__link">
+                  {t(l.label, lang)}
+                </a>
+              ))}
+            <span className="footer-social__link footer-social__link--pending" aria-disabled="true">
+              LinkedIn
+            </span>
+          </div>
           </div>
           <div>
             <h3>Pages</h3>
@@ -114,18 +126,6 @@ function Footer({ lang }: { lang: Lang }) {
               </li>
             </ul>
           </div>
-        </div>
-        <div className="footer-social">
-          {[settings.instagram_url, settings.facebook_url, settings.youtube_url]
-            .filter((l): l is NonNullable<typeof l> => Boolean(l && l.href))
-            .map((l) => (
-              <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="footer-social__link">
-                {t(l.label, lang)}
-              </a>
-            ))}
-          <span className="footer-social__link footer-social__link--pending" aria-disabled="true">
-            LinkedIn
-          </span>
         </div>
         <div className="footer-bottom">
           <span className="footer-brand">

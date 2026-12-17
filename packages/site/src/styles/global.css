@@ -646,7 +646,7 @@ main { display: block; }
 @media (min-width: 768px) {
   body { font-size: var(--fs-body); }
   .bottomnav { display: none; }
-  .site-footer { padding-bottom: 44px; }
+  .site-footer { padding-bottom: 32px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -683,7 +683,7 @@ main { display: block; }
 .testimonial__note { margin-top: 4px; font-size: var(--fs-small); color: var(--muted); max-width: 280px; }
 @media (max-width: 480px) { .testimonial__frame { max-width: 100%; } .testimonials { grid-template-columns: 1fr; } }
 
-.footer-social { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
+.footer-social { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 0; }
 .footer-social__link {
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px;
   border: 1px solid rgba(255, 255, 255, 0.34); border-radius: 999px;
