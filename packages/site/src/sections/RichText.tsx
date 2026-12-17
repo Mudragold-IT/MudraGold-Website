@@ -16,6 +16,7 @@ export function RichText(props: Props, ctx: Ctx) {
   const bullets = props.bullets ?? []
   return (
     <Section>
+      <div className={'rich' + (props.align === 'center' ? ' rich--center' : '')}>
       {props.heading ? <SectionHead heading={t(props.heading, lang)} /> : null}
       <div className={'prose' + (props.align === 'center' ? ' prose--center' : '')}>
         <RichBody text={t(props.body, lang)} />
@@ -26,6 +27,7 @@ export function RichText(props: Props, ctx: Ctx) {
             ))}
           </ul>
         ) : null}
+      </div>
       </div>
     </Section>
   )
