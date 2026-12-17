@@ -637,7 +637,7 @@ main { display: block; }
   .site-nav-wrap::after, .site-nav-wrap::before { display: none; }
   /* the brand block and the page list each get real width, so no column has to
      be twelve links tall and there is no empty field under the address */
-  .footer-grid { grid-template-columns: 2.3fr 1.7fr 0.9fr 0.6fr; align-items: start; }
+  .footer-grid { grid-template-columns: 2.8fr 1.7fr 0.95fr 0.62fr; align-items: start; }
   .footer-list--2 { display: block; columns: 2; column-gap: 22px; }
   .footer-list--2 li { margin-bottom: 9px; }
   .footer-list--2 li { break-inside: avoid; }
@@ -684,6 +684,8 @@ main { display: block; }
 @media (max-width: 480px) { .testimonial__frame { max-width: 100%; } .testimonials { grid-template-columns: 1fr; } }
 
 .footer-social { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 0; }
+/* the opening-soon note is a status suffix, not part of the locality label */
+.footer-branch-note { font-size: var(--fs-small); opacity: 0.72; white-space: nowrap; }
 .footer-social__link {
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px;
   border: 1px solid rgba(255, 255, 255, 0.34); border-radius: 999px;
