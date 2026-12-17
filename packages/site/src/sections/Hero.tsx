@@ -2,6 +2,7 @@ import type { LocalizedString, Link as LinkT } from '@mudra/content-schema'
 import { t } from '../lib/i18n'
 import { Media } from '../components/Placeholder'
 import { Cta } from '../components/Cta'
+import type { Lang } from '../lib/i18n'
 import type { Ctx } from './types'
 
 type RateCard = {
@@ -21,6 +22,27 @@ type Props = {
   secondary_cta?: LinkT
   variant?: 'plain' | 'image_right' | 'overlay'
   rate_card?: RateCard
+}
+
+/**
+ * The brand panel that stands in the hero until a photograph arrives. Built in
+ * HTML and CSS around the supplied coin asset so it stays crisp at any width
+ * and reflows on a phone, rather than a flat image pasted into the page.
+ */
+function BrandLockup({ lang }: { lang: Lang }) {
+  return (
+    <div className="lockup" role="img" aria-label="Mudra Gold. We buy gold and silver. 9621319818. mymudragold.in">
+      <img className="lockup__coin" src="/img/logo.png" alt="" width="800" height="800" />
+      <div className="lockup__text">
+        <p className="lockup__name">{lang === 'hi' ? 'मुद्रा गोल्ड' : 'Mudra Gold'}</p>
+        <p className="lockup__tag">{lang === 'hi' ? 'सोना और चांदी खरीदते हैं' : 'We buy Gold & Silver'}</p>
+        <p className="lockup__meta">
+          <span className="lockup__phone">9621319818</span>
+          <span className="lockup__site">mymudragold.in</span>
+        </p>
+      </div>
+    </div>
+  )
 }
 
 export function Hero(props: Props, ctx: Ctx) {
@@ -46,7 +68,11 @@ export function Hero(props: Props, ctx: Ctx) {
           {card || props.image ? (
           <div className="hero__visual">
             <div className="hero__photo">
-              <Media alt={props.image_alt ?? props.heading} src={props.image} lang={lang} size="tall" />
+              {props.image ? (
+                <Media alt={props.image_alt ?? props.heading} src={props.image} lang={lang} size="tall" />
+              ) : (
+                <BrandLockup lang={lang} />
+              )}
             </div>
             {card ? (
               <div className="glass">
