@@ -511,8 +511,32 @@ main { display: block; }
 /* ---------------- gallery / logos ---------------- */
 .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .gallery .ph { min-height: 130px; aspect-ratio: 1 / 1; }
+/* the carousel controls: real buttons, 52px targets, and the position read out */
+.gallery__nav { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 14px; }
+.gallery__btn {
+  width: 52px; height: 52px; flex: none; cursor: pointer;
+  display: grid; place-items: center; font-size: 22px; line-height: 1;
+  color: var(--emerald); background: var(--white);
+  border: 1.5px solid #cfd6ea; border-radius: 999px;
+}
+.gallery__btn:disabled { opacity: 0.38; cursor: default; }
+.gallery__pos { margin: 0; min-width: 108px; text-align: center; color: var(--muted); font-size: var(--fs-body); font-variant-numeric: tabular-nums; }
+@media (min-width: 1024px) { .gallery__nav { display: none; } }
 .logo-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .logo-strip .ph { min-height: 96px; }
+
+/* Below the laptop width the photos are a sideways carousel: a snap rail plus
+   the buttons above. It scrolls sideways only and never swallows a vertical
+   swipe, so the page keeps scrolling normally underneath a finger. */
+@media (max-width: 1023px) {
+  .gallery {
+    display: grid; grid-auto-flow: column; grid-auto-columns: 76%;
+    gap: 12px; overflow-x: auto; overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch; padding-bottom: 4px;
+  }
+  .gallery > * { scroll-snap-align: start; }
+}
 
 /* ---------------- form ---------------- */
 .form-card {
@@ -826,16 +850,6 @@ main { display: block; }
   /* On a phone the photo strip is a finger-swipe rail with snap points. It
      scrolls sideways only; vertical scrolling is untouched, and with motion off
      it is the same plain grid it has always been. */
-  @media (max-width: 859px) {
-    .gallery {
-      display: grid; grid-auto-flow: column; grid-auto-columns: 76%;
-      gap: 12px; overflow-x: auto; overscroll-behavior-x: contain;
-      scroll-snap-type: x mandatory;
-      -webkit-overflow-scrolling: touch; padding-bottom: 4px;
-    }
-    .gallery > * { scroll-snap-align: start; }
-  }
-
 }
 
   /* The process band, self-contained: the wrapper sets the scroll length, one
