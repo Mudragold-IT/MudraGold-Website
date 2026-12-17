@@ -856,7 +856,10 @@ main { display: block; }
 .beat__list span { color: var(--muted); }
 
 @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
-  .beats { height: 300vh; position: relative; }
+  /* the row is wider than the screen, so the band clips it on the x axis only;
+     clip (not hidden) keeps the sticky stage working and adds no scroll box, and
+     the vertical axis stays visible so nothing is ever cut off */
+  .beats { height: 300vh; position: relative; overflow-x: clip; overflow-y: visible; }
   .beats__stage {
     position: sticky; top: 0; height: 100vh;
     /* clear of the fixed header, with the band's own content centred below it */
