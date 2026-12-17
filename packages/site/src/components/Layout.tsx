@@ -28,9 +28,8 @@ function Header({ lang, path }: { lang: Lang; path: string }) {
       <header className="site-header">
         <div className="site-header__bar">
           <Link className="brand" to={lang === 'hi' ? '/hi' : '/'} aria-label={t(settings.brand_name, lang) + ' home'}>
-            <img className="brand__logo" src="/img/logo.svg" alt="" width="40" height="40" />
+            <img className="brand__logo" src="/img/logo.png" alt="" width="52" height="52" />
             <span className="brand__text">
-              <span className="brand__name">{t(settings.brand_name, lang)}</span>
               <span className="brand__tagline">{t(settings.tagline, lang)}</span>
             </span>
           </Link>
@@ -132,7 +131,10 @@ function Footer({ lang }: { lang: Lang }) {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>{t(settings.footer_note, lang)}</span>
+          <span className="footer-brand">
+            <img src="/img/logo.png" alt="" width="36" height="36" loading="lazy" />
+            {t(settings.footer_note, lang)}
+          </span>
           <span>
             {t(settings.brand_name, lang)} &middot; {new Date().getFullYear()}
           </span>
