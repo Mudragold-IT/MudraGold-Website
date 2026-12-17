@@ -263,20 +263,23 @@
           10
         ],
         "note": {
-          "en": "No price is worked out here, because the rate moves through the day. The branch confirms the amount at the counter, after the free purity test and weighing."
+          "en": "The rate moves through the day, so no figure is worked out on this page. Your weight and purity go to the branch with one tap."
         },
         "whatsapp_message": {
-          "en": "Hello Mudra Gold, I want to sell about {weight} g of {purity} gold. Please tell me today's rate."
+          "en": "नमस्ते मुद्रा गोल्ड, मैं अपनी सोने की valuation जानना चाहता हूं। मेरा वज़न: {weight} ग्राम, शुद्धता: {purity}। क्या आप बता सकते हैं मुझे इसका valuation क्या मिलेगा?"
         },
         "call_cta": {
           "label": {
-            "en": "Call 9621319818"
+            "en": "Or call 9621319818"
           },
           "href": "tel:+919621319818",
           "kind": "tel"
         },
         "whatsapp_cta_label": {
-          "en": "Send these details on WhatsApp"
+          "en": "Calculate"
+        },
+        "handoff_note": {
+          "en": "The exact value is confirmed on WhatsApp, after the branch sees your weight and purity."
         }
       }
     },

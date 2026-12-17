@@ -35,6 +35,8 @@ export const ImageTextBlock = z.object({
   heading: LocalizedString,
   body: LocalizedString,
   image_side: z.enum(['left', 'right']).default('left'),
+  /** 'compact' keeps a small supplied photo at its own size instead of stretching it. */
+  image_size: z.enum(['default', 'compact']).default('default'),
   cta: Link.optional(),
 })
 
@@ -161,6 +163,8 @@ export const ValueEstimatorBlock = z.object({
     .min(1),
   quick_amounts: z.array(z.number().positive()).default([2, 5, 10]),
   note: LocalizedString,
+  /** Shown under the Calculate button: where the exact value is confirmed. */
+  handoff_note: LocalizedString,
   whatsapp_message: LocalizedString,
   call_cta: Link,
   whatsapp_cta_label: LocalizedString,

@@ -62,6 +62,25 @@
       }
     },
     {
+      "id": "shop-board",
+      "type": "image_text",
+      "hidden": false,
+      "props": {
+        "image": "/img/shop-board.jpg",
+        "alt": {
+          "en": "Mudra Gold shop front: the blue board with the gold lotus logo, We buy Gold & Silver, a unit of MKS Enterprises"
+        },
+        "heading": {
+          "en": "Look for this board"
+        },
+        "body": {
+          "en": "Mudra Gold, We buy Gold & Silver, a unit of MKS Enterprises. This is the board on the shop, so you know you are in the right place when you reach one of our branches."
+        },
+        "image_side": "right",
+        "image_size": "compact"
+      }
+    },
+    {
       "id": "rich_text-38",
       "type": "rich_text",
       "hidden": false,

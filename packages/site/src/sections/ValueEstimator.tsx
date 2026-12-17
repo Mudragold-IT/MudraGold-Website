@@ -17,6 +17,7 @@ type Props = {
   purity_options: Purity[]
   quick_amounts?: number[]
   note: LocalizedString
+  handoff_note: LocalizedString
   whatsapp_message: LocalizedString
   call_cta: LinkT
   whatsapp_cta_label: LocalizedString
@@ -141,7 +142,7 @@ export function ValueEstimator(props: Props, ctx: Ctx) {
           <p className="calc__note">{t(props.note, lang)}</p>
           <div className="btn-row">
             <a
-              className="btn btn--primary"
+              className="btn btn--primary btn--wide"
               href={waLink}
               target="_blank"
               rel="noopener noreferrer"
@@ -149,10 +150,13 @@ export function ValueEstimator(props: Props, ctx: Ctx) {
             >
               {t(props.whatsapp_cta_label, lang)}
             </a>
-            <a className="btn btn--outline" href={props.call_cta.href} data-event="call_click">
+          </div>
+          <p className="calc__handoff">{t(props.handoff_note, lang)}</p>
+          <p className="calc__call">
+            <a href={props.call_cta.href} data-event="call_click">
               {t(props.call_cta.label, lang)}
             </a>
-          </div>
+          </p>
         </div>
       </div>
     </Section>

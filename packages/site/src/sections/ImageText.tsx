@@ -12,6 +12,7 @@ type Props = {
   heading: LocalizedString
   body: LocalizedString
   image_side?: 'left' | 'right'
+  image_size?: 'default' | 'compact'
   cta?: LinkT
 }
 
@@ -20,7 +21,7 @@ export function ImageText(props: Props, ctx: Ctx) {
   return (
     <Section tint>
       <div className={'split' + (props.image_side === 'right' ? ' split--right' : '')}>
-        <div className="split__media">
+        <div className={'split__media' + (props.image_size === 'compact' ? ' split__media--compact' : '')}>
           <Media alt={props.alt} src={props.image} lang={lang} size="wide" />
         </div>
         <div className="prose">

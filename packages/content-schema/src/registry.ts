@@ -50,6 +50,7 @@ const BLOCK_FIELDS: Record<BlockType, FieldDescriptor[]> = {
     { name: 'heading', type: 'text', label: 'Heading', required: true },
     { name: 'body', type: 'richtext', label: 'Body', required: true },
     { name: 'image_side', type: 'select', label: 'Image side', required: true },
+    { name: 'image_size', type: 'select', label: 'Image size' },
     { name: 'cta', type: 'link', label: 'Button' },
   ],
   process_steps: [
@@ -124,6 +125,7 @@ const BLOCK_FIELDS: Record<BlockType, FieldDescriptor[]> = {
     { name: 'purity_options', type: 'array', label: 'Purity choices', required: true },
     { name: 'quick_amounts', type: 'array', label: 'Quick weight buttons' },
     { name: 'note', type: 'text', label: 'Note under the control', required: true },
+    { name: 'handoff_note', type: 'text', label: 'Line under the Calculate button', required: true },
     { name: 'whatsapp_message', type: 'text', label: 'WhatsApp message template', required: true },
     { name: 'call_cta', type: 'link', label: 'Call button', required: true },
     { name: 'whatsapp_cta_label', type: 'text', label: 'WhatsApp button label', required: true },
