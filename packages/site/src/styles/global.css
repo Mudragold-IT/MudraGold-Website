@@ -637,7 +637,7 @@ main { display: block; }
   .site-nav-wrap::after, .site-nav-wrap::before { display: none; }
   /* the brand block and the page list each get real width, so no column has to
      be twelve links tall and there is no empty field under the address */
-  .footer-grid { grid-template-columns: 2.8fr 1.7fr 0.95fr 0.62fr; align-items: start; }
+  .footer-grid { grid-template-columns: 2.1fr 1.9fr 0.95fr 0.62fr; align-items: start; }
   .footer-list--2 { display: block; columns: 2; column-gap: 22px; }
   .footer-list--2 li { margin-bottom: 9px; }
   .footer-list--2 li { break-inside: avoid; }
@@ -647,6 +647,11 @@ main { display: block; }
   body { font-size: var(--fs-body); }
   .bottomnav { display: none; }
   .site-footer { padding-bottom: 32px; }
+}
+
+@media (min-width: 1280px) {
+  .footer-grid { grid-template-columns: 2.8fr 1.7fr 0.95fr 0.62fr; }
+  .footer-social { gap: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
