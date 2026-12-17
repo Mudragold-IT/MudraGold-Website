@@ -251,7 +251,7 @@ export function Layout({ children }: { children: ReactNode }) {
           }
         })
       },
-      { rootMargin: '0px 0px -6% 0px', threshold: 0.06 },
+      { rootMargin: '0px 0px -10% 0px', threshold: 0.15 },
     )
     sections.forEach((el) => io.observe(el))
 
@@ -261,7 +261,9 @@ export function Layout({ children }: { children: ReactNode }) {
     const move = () => {
       frame = 0
       if (!hero) return
-      const shift = Math.min(window.scrollY, 620) * 0.14
+      // capped at 7% of the band's own height: depth, not a moving background
+      const band = hero.getBoundingClientRect().height || 1
+      const shift = Math.min(window.scrollY * 0.12, band * 0.07)
       ;(hero as HTMLElement).style.setProperty('--shift', shift.toFixed(1) + 'px')
     }
     const onScroll = () => {

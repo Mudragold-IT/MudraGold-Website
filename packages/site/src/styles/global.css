@@ -781,16 +781,16 @@ main { display: block; }
 @media (prefers-reduced-motion: no-preference) {
   /* a section fades up, and the row inside it arrives one item after another */
   .reveal {
-    opacity: 0; transform: translateY(18px);
-    transition: opacity 0.6s cubic-bezier(0.22, 0.61, 0.36, 1),
-                transform 0.6s cubic-bezier(0.22, 0.61, 0.36, 1);
+    opacity: 0; transform: translateY(16px);
+    transition: opacity 0.45s cubic-bezier(0.22, 0.61, 0.36, 1),
+                transform 0.45s cubic-bezier(0.22, 0.61, 0.36, 1);
   }
   .reveal.is-in { opacity: 1; transform: none; }
   .stagger > * {
     opacity: 0; transform: translateY(16px);
     transition: opacity 0.55s cubic-bezier(0.22, 0.61, 0.36, 1),
                 transform 0.55s cubic-bezier(0.22, 0.61, 0.36, 1);
-    transition-delay: calc(var(--i, 0) * 70ms);
+    transition-delay: calc(var(--i, 0) * 60ms);
   }
   .is-in .stagger > * { opacity: 1; transform: none; }
 
@@ -821,6 +821,19 @@ main { display: block; }
     50% { opacity: 1; }
     64% { transform: translate3d(330%, 0, 0); opacity: 0; }
     100% { transform: translate3d(330%, 0, 0); opacity: 0; }
+  }
+
+  /* On a phone the photo strip is a finger-swipe rail with snap points. It
+     scrolls sideways only; vertical scrolling is untouched, and with motion off
+     it is the same plain grid it has always been. */
+  @media (max-width: 859px) {
+    .gallery {
+      display: grid; grid-auto-flow: column; grid-auto-columns: 76%;
+      gap: 12px; overflow-x: auto; overscroll-behavior-x: contain;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch; padding-bottom: 4px;
+    }
+    .gallery > * { scroll-snap-align: start; }
   }
 
   /* hover, only where a pointer can actually hover */
