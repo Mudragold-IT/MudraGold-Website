@@ -294,9 +294,8 @@ main { display: block; }
 .thread path { opacity: 0.55; }
 .thread[data-ready='1'] path { opacity: 0.65; }
 @media (max-width: 859px) {
-  .thread { display: none; }
-  /* the phone keeps a simple static hairline instead of a woven path */
-  .thread--static { display: block; }
+  /* a narrow screen gets a straight hairline near the left margin, not a weave */
+  .thread path { stroke-width: 1.5; opacity: 0.4; }
 }
 @media (prefers-reduced-motion: reduce) {
   .thread path { stroke-dashoffset: 0 !important; }
