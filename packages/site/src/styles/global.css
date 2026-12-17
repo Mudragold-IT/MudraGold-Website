@@ -599,7 +599,8 @@ main { display: block; }
 .prose li { margin-bottom: 7px; }
 .prose--center { margin-left: auto; margin-right: auto; text-align: center; }
 .split { display: grid; gap: 26px; align-items: center; }
-.split__media img { border-radius: var(--radius); }
+.split__media { min-height: clamp(200px, 27vw, 400px); display: flex; align-items: center; }
+.split__media img { border-radius: var(--radius); width: 100%; height: auto; display: block; }
 /* a small phone photo of the shop board: show it at its own size, never stretched */
 .split__media--compact img { max-width: 300px; margin: 0 auto; border: 1px solid var(--line); box-shadow: var(--shadow); }
 .post-list { display: grid; gap: 14px; }
@@ -934,6 +935,16 @@ html[lang='hi'] .section-intro { line-height: 1.75; }
 .hero h1 { max-width: 16ch; }
 .hero__accent { color: var(--gold-soft); }
 html[lang='hi'] .hero h1 { max-width: 15ch; }
+
+@media (min-width: 1280px) {
+  /* the video pair is only so wide; put the heading beside it so the band is
+     not a narrow island in the middle of a 1440 shell */
+  .reviews-band { display: grid; grid-template-columns: minmax(280px, 1fr) auto; column-gap: var(--space-lg); align-items: center; }
+  .reviews-band > .section__head, .reviews-band > .section-intro, .reviews-band > .btn-row { grid-column: 1; }
+  .reviews-band > .testimonials { grid-column: 2; grid-row: 1 / span 3; justify-content: end; }
+  /* a page whose FAQ holds one question should not leave the second column empty */
+  .faq:has(details:only-child) { column-count: 1; }
+}
 
 /* wide screens: the brand column is wide enough to keep all four social
    chips on one row, so nothing is left stranded on a line of its own */

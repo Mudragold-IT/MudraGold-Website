@@ -60,6 +60,7 @@ export function TestimonialVideos(props: Props, ctx: Ctx) {
   if (!items.length) return null
   return (
     <Section>
+      <div className="reviews-band">
       <SectionHead heading={t(props.heading, lang)} />
       {props.intro ? <p className="section-intro">{t(props.intro, lang)}</p> : null}
       <div className="testimonials">
@@ -76,6 +77,7 @@ export function TestimonialVideos(props: Props, ctx: Ctx) {
           <Cta link={props.cta} lang={lang} variant="outline" />
         </div>
       ) : null}
+      </div>
     </Section>
   )
 }
