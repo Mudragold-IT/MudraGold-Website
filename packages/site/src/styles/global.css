@@ -594,6 +594,8 @@ main { display: block; }
   display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 280px));
   gap: 22px; justify-content: center;
 }
+/* the pair sits centred, so the one button under it does too */
+.testimonials + .btn-row { justify-content: center; }
 .testimonial { margin: 0; }
 .testimonial__frame {
   position: relative;
