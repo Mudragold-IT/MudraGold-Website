@@ -46,6 +46,8 @@ export function ProcessSteps(props: Props, ctx: Ctx) {
       const progress = Math.min(Math.max(-rect.top / travel, 0), 1)
       const distance = Math.max(row.scrollWidth - window.innerWidth + 96, 0)
       row.style.transform = `translate3d(${(-progress * distance).toFixed(1)}px, 0, 0)`
+      /* the edge fade only means something while cards are still arriving */
+      host.style.setProperty('--pan-fade', progress > 0.97 ? '0' : '1')
     }
     const onScroll = () => {
       if (frame) return
@@ -100,6 +102,7 @@ export function ProcessSteps(props: Props, ctx: Ctx) {
             ))}
           </div>
           </div>
+          <span className="beats__fade" aria-hidden="true" />
         </div>
       </div>
     </Section>

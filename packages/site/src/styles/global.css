@@ -872,30 +872,40 @@ main { display: block; }
   /* the row is wider than the screen: clip on x keeps the page from scrolling
      sideways, and clip (not hidden) adds no scroll box, so the stage still pins
      and nothing is cut off vertically */
+  /* the stage is only as tall as the band: heading, cards, a comfortable margin.
+     The pin does not need the full screen to work, and a shorter stage means the
+     cards are not floating in a tall empty field. */
   .beats[data-ready='1'] .beats__stage {
-    position: sticky; top: 0; height: 100vh;
-    padding-top: 150px; box-sizing: border-box;
-    display: flex; align-items: center;
+    position: sticky; top: 0; height: auto;
+    padding: 266px 0 72px; box-sizing: border-box;
+    display: flex; flex-direction: column;
     overflow: visible;
+  }
+  /* cards dissolve at the frame edge instead of being chopped mid-word: a narrow
+     wash of the page colour, gone once the last card has landed */
+  .beats[data-ready='1'] .beats__fade {
+    position: absolute; top: 356px; bottom: 72px; right: 0; width: 104px;
+    pointer-events: none; z-index: 2;
+    opacity: var(--pan-fade, 1); transition: opacity 0.25s ease;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, var(--white) 82%);
   }
   /* the heading holds still at the top of the stage while the cards pan */
   .beats[data-ready='1'] .beats__inner { width: 100%; display: flex; flex-direction: column; gap: 26px; }
   .beats[data-ready='1'] .beats__inner .section__head { margin-bottom: 0; }
   .beats[data-ready='1'] .beats__track {
-    height: auto; align-items: stretch;
+    height: auto; align-items: flex-start;
     display: flex; flex-wrap: nowrap; gap: 32px;
     will-change: transform;
   }
   /* full-height panels: the number and the beat's own title anchor the top of
      the card and the points anchor the foot, so a beat with one point still
      fills its panel and no card carries a hollow middle */
+  /* compact, content-sized cards: each ends where its own copy ends */
   .beats[data-ready='1'] .beat {
     flex: 0 0 clamp(320px, 40vw, 520px);
-    display: flex; flex-direction: column; padding: 26px 28px;
-    min-height: clamp(360px, 46vh, 440px);
+    padding: 24px 26px;
   }
-  .beats[data-ready='1'] .beat__title { font-size: clamp(24px, 2vw, 31px); line-height: 1.22; }
-  .beats[data-ready='1'] .beat__list { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); }
+  .beats[data-ready='1'] .beat__title { font-size: clamp(22px, 1.7vw, 27px); line-height: 1.24; }
 }
 
 /* hover, only where a pointer can actually hover */
