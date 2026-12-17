@@ -536,7 +536,7 @@ main { display: block; }
 .form-result { border-left: 4px solid var(--gold); background: var(--gold-wash); padding: 16px; border-radius: 0 10px 10px 0; color: #5a4708; }
 
 /* ---------------- footer ---------------- */
-.site-footer { background: var(--emerald-deep); color: #b9c4e8; padding: 44px 0 100px; font-size: var(--fs-body); }
+.site-footer { background: var(--emerald-deep); color: #b9c4e8; padding: 44px 0 24px; font-size: var(--fs-body); }
 .site-footer h3 {
   color: var(--gold-soft); font-size: var(--fs-small); letter-spacing: 0.11em; text-transform: uppercase;
   margin-bottom: 12px; font-family: var(--font-sans);
