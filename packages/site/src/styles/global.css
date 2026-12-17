@@ -178,6 +178,14 @@ main { display: block; }
   color: #eaeefa;
   padding: clamp(34px, 6vw, 68px) 0 clamp(44px, 6vw, 72px);
 }
+/* With a photograph, the whole band carries it and a blue gradient sits over
+   it, so a softer image still reads as a brand rather than a snapshot. */
+.hero--photo {
+  background-size: cover;
+  background-position: center 42%;
+  background-repeat: no-repeat;
+}
+.hero--photo .lockup__name { color: var(--gold-soft); }
 .hero__grid { display: grid; gap: 26px; align-items: center; }
 .hero__copy { max-width: 34ch; }
 .hero__eyebrow {
@@ -201,7 +209,7 @@ main { display: block; }
 }
 .lockup__coin { width: clamp(84px, 24vw, 124px); height: auto; }
 .lockup__name {
-  font-family: var(--font-serif); color: var(--gold);
+  font-family: var(--font-serif); color: var(--gold-soft);
   font-size: clamp(1.9rem, 8vw, 2.7rem); line-height: 1.05;
   margin: 4px 0 0; letter-spacing: 0.005em;
 }

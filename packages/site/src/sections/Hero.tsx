@@ -1,6 +1,5 @@
 import type { LocalizedString, Link as LinkT } from '@mudra/content-schema'
 import { t } from '../lib/i18n'
-import { Media } from '../components/Placeholder'
 import { Cta } from '../components/Cta'
 import type { Lang } from '../lib/i18n'
 import type { Ctx } from './types'
@@ -49,7 +48,19 @@ export function Hero(props: Props, ctx: Ctx) {
   const { lang } = ctx
   const card = props.rate_card?.enabled ? props.rate_card : undefined
   return (
-    <section className="hero">
+    <section
+      className={'hero' + (props.image ? ' hero--photo' : '')}
+      style={
+        props.image
+          ? {
+              backgroundImage:
+                'linear-gradient(100deg, rgba(13,26,107,0.96) 0%, rgba(20,40,160,0.88) 46%, rgba(20,40,160,0.42) 100%), url(' +
+                props.image +
+                ')',
+            }
+          : undefined
+      }
+    >
       <div className="container">
         <div
           className={
@@ -68,11 +79,7 @@ export function Hero(props: Props, ctx: Ctx) {
           {card || props.image ? (
           <div className="hero__visual">
             <div className="hero__photo">
-              {props.image ? (
-                <Media alt={props.image_alt ?? props.heading} src={props.image} lang={lang} size="tall" />
-              ) : (
-                <BrandLockup lang={lang} />
-              )}
+              <BrandLockup lang={lang} />
             </div>
             {card ? (
               <div className="glass">
