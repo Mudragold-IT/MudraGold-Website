@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import type { ReactNode } from 'react'
 import { content, pageByRoute, pages, settings } from '../lib/content'
@@ -144,16 +144,44 @@ function Footer({ lang }: { lang: Lang }) {
   )
 }
 
-function StickyBar({ lang }: { lang: Lang }) {
+function BottomNav({ lang, path }: { lang: Lang; path: string }) {
+  const [scrolled, setScrolled] = useState(false)
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+  const hi = lang === 'hi'
+  const items = [
+    { href: hi ? '/hi' : '/', label: hi ? 'होम' : 'Home', icon: 'M3 11.2 12 4l9 7.2M5.5 9.6V20h13V9.6' },
+    { href: localizedHref('/sell-gold', lang), label: hi ? 'सोना बेचें' : 'Sell gold', icon: 'M4 8h16v10H4zM8 8V6h8v2M9.5 13h5' },
+    { href: localizedHref('/gold-rate', lang), label: hi ? 'आज का रेट' : 'Gold rate', icon: 'M4 18V9m5 9V5m5 13v-7m5 7V7' },
+    { href: localizedHref('/branches', lang), label: hi ? 'ब्रांच' : 'Branches', icon: 'M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z' },
+  ]
+  const isActive = (href: string) => (href === '/' || href === '/hi' ? path === href : path === href)
   return (
-    <div className="stickybar">
-      <a className="btn btn--primary" href={telHref(settings.phone_primary)} data-event="call_click">
-        Call
+    <nav className={'bottomnav' + (scrolled ? ' bottomnav--scrolled' : '')} aria-label="Main">
+      {items.map((it) => (
+        <Link
+          key={it.href}
+          className="bottomnav__item"
+          to={it.href}
+          aria-current={isActive(it.href) ? 'page' : undefined}
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d={it.icon} />
+          </svg>
+          {it.label}
+        </Link>
+      ))}
+      <a className="bottomnav__item bottomnav__call" href={telHref(settings.phone_primary)} data-event="call_click">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z" />
+        </svg>
+        {hi ? 'कॉल' : 'Call'}
       </a>
-      <a className="btn btn--wa" href={whatsappHref()} data-event="whatsapp_click" target="_blank" rel="noopener noreferrer">
-        WhatsApp
-      </a>
-    </div>
+    </nav>
   )
 }
 
@@ -188,7 +216,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <Header lang={lang} path={pathname} />
       <main id="main">{children}</main>
       <Footer lang={lang} />
-      <StickyBar lang={lang} />
+      <BottomNav lang={lang} path={pathname} />
     </>
   )
 }
