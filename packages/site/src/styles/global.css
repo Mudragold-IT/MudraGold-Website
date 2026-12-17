@@ -836,24 +836,7 @@ main { display: block; }
     .gallery > * { scroll-snap-align: start; }
   }
 
-  /* Section stack, laptop and up: each band holds at the top of the viewport
-   while the next one slides up over it, the outgoing one easing back a little
-   and dimming behind. Transform and opacity only, so nothing reflows and the
-   wheel stays native. Below 1024, with reduced motion, or with no JavaScript it
-   is the plain stacked page. */
-@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
-  .stack > .section {
-    position: sticky; top: 0;
-    transform-origin: 50% 0;
-    will-change: transform, opacity;
-    backface-visibility: hidden;
-  }
-  /* a band sliding over another has to be opaque, or the two texts show through
-     each other; tinted and navy bands keep their own background */
-  .stack > .section:not(.section--tint):not(.section--navy) { background-color: var(--white); }
-}
-
-/* hover, only where a pointer can actually hover */
+  /* hover, only where a pointer can actually hover */
   @media (hover: hover) and (pointer: fine) {
     .card { transition: transform 0.28s ease, box-shadow 0.28s ease; }
     .card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(13, 26, 107, 0.15); }
