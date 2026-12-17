@@ -956,6 +956,25 @@ main { display: block; }
     .card:active { transform: translateY(-3px); }
   }
 
+/* ---------------- figures band ----------------
+   Counts, not prices. The number is already in the HTML; the count-up runs on
+   top of it once the row is in view, and never with reduced motion. */
+.proof__row {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px; margin: 8px 0 0;
+}
+.proof__item { border-left: 2px solid var(--gold); padding-left: 18px; }
+.proof__num {
+  margin: 0 0 6px; font-family: var(--font-serif); color: var(--emerald);
+  font-size: clamp(36px, 4vw, 56px); line-height: 1; font-variant-numeric: tabular-nums;
+}
+.proof__label { margin: 0; color: var(--muted); font-size: var(--fs-body); line-height: 1.45; }
+@media (max-width: 859px) {
+  .proof__row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+  .proof__num { font-size: 34px; }
+  .proof__item { padding-left: 14px; }
+}
+
 /* ---------------- call sheet ----------------
    One tap on any "Call us" opens this instead of dialling straight away, so the
    visitor picks phone or WhatsApp. Phone copies the number first: on a desktop

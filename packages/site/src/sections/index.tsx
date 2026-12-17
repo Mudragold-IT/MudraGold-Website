@@ -15,6 +15,7 @@ import { ContactForm } from './ContactForm'
 import { BentoGrid } from './BentoGrid'
 import { ValueEstimator } from './ValueEstimator'
 import { TestimonialVideos } from './TestimonialVideos'
+import { ProofRow } from './ProofRow'
 import type { Ctx } from './types'
 
 type Renderer = (props: any, ctx: Ctx) => JSX.Element | null
@@ -40,6 +41,7 @@ export const SECTION_RENDERERS: Record<string, Renderer> = {
   bento_grid: BentoGrid,
   value_estimator: ValueEstimator,
   testimonial_videos: TestimonialVideos,
+  proof_row: ProofRow,
 }
 
 export function BlockRenderer({ block, ctx }: { block: BlockEnvelope; ctx: Ctx }) {

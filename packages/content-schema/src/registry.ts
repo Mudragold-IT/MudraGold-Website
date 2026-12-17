@@ -28,9 +28,15 @@ const BLOCK_LABELS: Record<BlockType, string> = {
   bento_grid: 'Bento grid',
   value_estimator: 'Value estimator',
   testimonial_videos: 'Testimonial videos',
+  proof_row: 'Figures band',
 }
 
 const BLOCK_FIELDS: Record<BlockType, FieldDescriptor[]> = {
+  proof_row: [
+    { name: 'heading', type: 'text', label: 'Heading' },
+    { name: 'intro', type: 'text', label: 'Intro line' },
+    { name: 'items', type: 'array', label: 'Figures (2-4)', required: true },
+  ],
   hero: [
     { name: 'heading', type: 'text', label: 'Heading', required: true },
     { name: 'subheading', type: 'text', label: 'Subheading' },

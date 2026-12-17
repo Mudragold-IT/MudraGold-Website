@@ -224,6 +224,53 @@
    }
   },
   {
+   "id": "proof_row-1",
+   "type": "proof_row",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Why people trust us with their gold"
+    },
+    "intro": {
+     "en": "A year of buying in Gorakhpur and Lucknow."
+    },
+    "items": [
+     {
+      "value": 10000,
+      "prefix": null,
+      "suffix": "+",
+      "label": {
+       "en": "gold and silver sellers served"
+      }
+     },
+     {
+      "value": 1,
+      "prefix": null,
+      "suffix": " yr",
+      "label": {
+       "en": "of buying gold and silver in Gorakhpur"
+      }
+     },
+     {
+      "value": 4,
+      "prefix": null,
+      "suffix": null,
+      "label": {
+       "en": "branches, one opening soon"
+      }
+     },
+     {
+      "value": 2,
+      "prefix": null,
+      "suffix": null,
+      "label": {
+       "en": "cities: Gorakhpur and Lucknow"
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "estimator",
    "type": "value_estimator",
    "hidden": false,

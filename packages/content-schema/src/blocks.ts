@@ -194,6 +194,26 @@ export const TestimonialVideosBlock = z.object({
   cta: Link.optional(),
 })
 
+/**
+ * The figures band. Counts only - customers, years, branches, cities. A rate, a
+ * price or an amount of money is never a value here.
+ */
+export const ProofRowBlock = z.object({
+  heading: OptLocalized,
+  intro: OptLocalized,
+  items: z
+    .array(
+      z.object({
+        value: z.number().nonnegative(),
+        prefix: z.string().nullable().default(null),
+        suffix: z.string().nullable().default(null),
+        label: LocalizedString,
+      }),
+    )
+    .min(2)
+    .max(4),
+})
+
 export const BLOCK_SCHEMAS = {
   hero: HeroBlock,
   rich_text: RichTextBlock,
@@ -211,6 +231,7 @@ export const BLOCK_SCHEMAS = {
   bento_grid: BentoGridBlock,
   value_estimator: ValueEstimatorBlock,
   testimonial_videos: TestimonialVideosBlock,
+  proof_row: ProofRowBlock,
 } as const
 
 export type BlockType = keyof typeof BLOCK_SCHEMAS
