@@ -236,7 +236,12 @@ main { display: block; }
      at the top of the hero, in its own portrait crop, with only a light wash on
      it. The copy starts underneath, on the solid blue, so the headline is
      always legible and the photograph is always visible. */
-  .hero--photo { background: linear-gradient(180deg, var(--emerald-deep) 0%, var(--emerald) 58%, var(--emerald-deep) 100%); padding-top: calc(clamp(150px, 50vw, 280px) + 14px); }
+  .hero--photo { background: linear-gradient(180deg, var(--emerald-deep) 0%, var(--emerald) 58%, var(--emerald-deep) 100%); padding-top: calc(clamp(160px, 57.5vw, 320px) + 10px); }
+  /* the phone hero is tight on purpose: the first button has to be on the
+     first screen without taking the body copy below 16px */
+  .hero__eyebrow { margin-bottom: 10px; }
+  .hero h1 { margin-bottom: 10px; }
+  .hero .btn-row { margin-top: 18px; }
   .hero--photo .hero__bg {
     inset: 0;
     background-image:
