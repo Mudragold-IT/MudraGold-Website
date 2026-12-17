@@ -29,7 +29,6 @@ function BranchCards(props: Props, ctx: Ctx) {
               <h3>{t(b.name, lang)}</h3>
               {opening ? <span className="badge">Opening soon</span> : null}
             </div>
-            <p className="branch-card__city">{t(b.address, lang)}</p>
             {!opening && address ? <p>{address}</p> : null}
             {opening ? <p>Address will be added when the branch opens.</p> : null}
             {hours.length && !opening ? <p className="card__meta">{hours.join(' \u00b7 ')}</p> : null}
