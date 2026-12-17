@@ -3,7 +3,6 @@ import { t } from '../lib/i18n'
 import { Cta } from '../components/Cta'
 import type { CSSProperties } from 'react'
 import type { Lang } from '../lib/i18n'
-import { useCallSheet } from '../components/CallSheet'
 import type { Ctx } from './types'
 
 type RateCard = {
@@ -32,7 +31,6 @@ type Props = {
  * here by hand.
  */
 function BrandLockup({ lang }: { lang: Lang }) {
-  const { openCall } = useCallSheet()
   return (
     <div className="lockup">
       <img
@@ -43,9 +41,6 @@ function BrandLockup({ lang }: { lang: Lang }) {
         height="429"
       />
       <p className="lockup__meta">
-        <button type="button" className="lockup__phone" onClick={() => openCall()} data-event="call_click">
-          {lang === 'hi' ? 'कॉल करें' : 'Call us'}
-        </button>
         <span className="lockup__site">mymydragold.in</span>
       </p>
     </div>

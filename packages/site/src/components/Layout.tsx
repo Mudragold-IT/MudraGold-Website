@@ -31,6 +31,7 @@ function Header({ lang, path }: { lang: Lang; path: string }) {
         <div className="site-header__bar">
           <Link className="brand" to={lang === 'hi' ? '/hi' : '/'} aria-label={t(settings.brand_name, lang) + ' home'}>
             <img className="brand__logo" src="/img/logo-coin-xs.webp" alt={t(settings.brand_name, lang)} width="160" height="160" />
+            <span className="brand__slogan">{t(settings.tagline, lang)}</span>
           </Link>
           <div className="header-actions">
             <Link className="lang-switch" to={switchHref} hrefLang={other} lang={other}>
@@ -115,9 +116,6 @@ function Footer({ lang }: { lang: Lang }) {
               </li>
               <li>
                 <Link to={localizedHref('/terms', lang)}>Terms</Link>
-              </li>
-              <li>
-                <Link to={localizedHref('/faq', lang)}>Questions</Link>
               </li>
             </ul>
           </div>
