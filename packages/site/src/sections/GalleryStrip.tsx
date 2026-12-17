@@ -45,37 +45,53 @@ function GalleryRail({ items, lang }: { items: { src: string; alt: LocalizedStri
   const rail = useRef<HTMLDivElement>(null)
   const [index, setIndex] = useState(0)
 
-  const cardStep = useCallback(() => {
+  /* positions are read from the cards themselves: the card nearest the rail's
+     left edge is the one the reader is looking at, whatever the gap or width */
+  const cardLefts = useCallback(() => {
+    const el = rail.current
+    if (!el) return []
+    const railLeft = el.getBoundingClientRect().left
+    return Array.from(el.children).map(
+      (k) => (k as HTMLElement).getBoundingClientRect().left - railLeft + el.scrollLeft,
+    )
+  }, [])
+
+  const nearest = useCallback(() => {
     const el = rail.current
     if (!el) return 0
-    const first = el.firstElementChild as HTMLElement | null
-    const gap = parseFloat(getComputedStyle(el).columnGap || '12') || 12
-    return first ? first.getBoundingClientRect().width + gap : el.clientWidth * 0.76
-  }, [])
+    const lefts = cardLefts()
+    let best = 0
+    let bestD = Infinity
+    lefts.forEach((left, i) => {
+      const d = Math.abs(left - el.scrollLeft)
+      if (d < bestD) {
+        bestD = d
+        best = i
+      }
+    })
+    return best
+  }, [cardLefts])
 
   const step = useCallback(
     (dir: number) => {
       const el = rail.current
       if (!el) return
+      const lefts = cardLefts()
+      const target = Math.min(Math.max(nearest() + dir, 0), lefts.length - 1)
       const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      el.scrollBy({ left: dir * cardStep(), behavior: reduce ? 'auto' : 'smooth' })
+      el.scrollTo({ left: lefts[target], behavior: reduce ? 'auto' : 'smooth' })
     },
-    [cardStep],
+    [cardLefts, nearest],
   )
 
   useEffect(() => {
     const el = rail.current
     if (!el) return
-    const onScroll = () => {
-      const w = cardStep()
-      if (!w) return
-      const next = Math.round(el.scrollLeft / w)
-      setIndex(Math.max(0, Math.min(next, items.length - 1)))
-    }
+    const onScroll = () => setIndex(nearest())
     onScroll()
     el.addEventListener('scroll', onScroll, { passive: true })
     return () => el.removeEventListener('scroll', onScroll)
-  }, [cardStep, items.length])
+  }, [nearest, items.length])
 
   return (
       <div className="gallery-block">
