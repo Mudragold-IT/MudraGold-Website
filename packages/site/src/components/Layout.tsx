@@ -81,18 +81,6 @@ function Footer({ lang }: { lang: Lang }) {
             <p style={{ margin: '0 0 12px' }}>
               <a href={'mailto:' + settings.email_public}>{settings.email_public}</a>
             </p>
-            <p style={{ margin: 0, display: 'flex', gap: 14 }}>
-              {settings.instagram_url ? (
-                <a href={settings.instagram_url.href} target="_blank" rel="noopener noreferrer">
-                  {t(settings.instagram_url.label, lang)}
-                </a>
-              ) : null}
-              {settings.facebook_url ? (
-                <a href={settings.facebook_url.href} target="_blank" rel="noopener noreferrer">
-                  {t(settings.facebook_url.label, lang)}
-                </a>
-              ) : null}
-            </p>
           </div>
           <div>
             <h3>Pages</h3>
