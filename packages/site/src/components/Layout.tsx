@@ -126,6 +126,9 @@ function Footer({ lang }: { lang: Lang }) {
                 {t(l.label, lang)}
               </a>
             ))}
+          <span className="footer-social__link footer-social__link--pending" aria-disabled="true">
+            LinkedIn
+          </span>
         </div>
         <div className="footer-bottom">
           <span className="footer-brand">

@@ -93,6 +93,16 @@
             "note": {
               "en": "Recorded at our branch. 31 seconds."
             }
+          },
+          {
+            "video": "/video/testimonial-3.mp4",
+            "poster": "/img/testimonial-3-poster.jpg",
+            "caption": {
+              "en": "Another customer, after selling at Mudra Gold"
+            },
+            "note": {
+              "en": "Recorded at our branch. 56 seconds."
+            }
           }
         ]
       }
