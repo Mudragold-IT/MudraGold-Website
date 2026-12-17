@@ -1,32 +1,32 @@
 {
-  "id": "shastri-chowk",
-  "name": {
-    "en": "Betiahata"
-  },
-  "status": "open",
-  "address": {
-    "en": "Opposite St. Andrews Inter College, Shastri Chowk, Gorakhpur, Uttar Pradesh"
-  },
-  "city": {
-    "en": "Gorakhpur"
-  },
-  "pincode": "273001",
-  "phone": "+919621319818",
-  "whatsapp": "+919621319818",
-  "hours": [
-    {
-      "days": {
-        "en": "Monday to Saturday"
-      },
-      "open": "10:00",
-      "close": "20:00"
-    }
-  ],
-  "map_lat": null,
-  "map_lng": null,
-  "map_link": "https://www.google.com/maps/search/?api=1&query=Mudra+Gold+Shastri+Chowk+Gorakhpur",
-  "google_profile_url": null,
-  "photos": [],
-  "is_head_office": true,
-  "order": 1
+ "id": "shastri-chowk",
+ "name": {
+  "en": "Betiahata"
+ },
+ "status": "open",
+ "address": {
+  "en": "Opposite St. Andrews Inter College, Shastri Chowk, Gorakhpur, Uttar Pradesh"
+ },
+ "city": {
+  "en": "Gorakhpur"
+ },
+ "pincode": "273001",
+ "phone": "+919621319818",
+ "whatsapp": "+919621319818",
+ "hours": [
+  {
+   "days": {
+    "en": "Monday to Saturday"
+   },
+   "open": "10:00",
+   "close": "20:00"
+  }
+ ],
+ "map_lat": null,
+ "map_lng": null,
+ "map_link": "https://www.google.com/maps/search/?api=1&query=Mudra+Gold+Shastri+Chowk+Gorakhpur",
+ "google_profile_url": null,
+ "photos": [],
+ "is_head_office": true,
+ "order": 1
 }

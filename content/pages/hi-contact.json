@@ -1,105 +1,105 @@
 {
-  "id": "hi-contact",
-  "lang": "hi",
-  "route": "/hi/contact",
-  "title": {
-    "en": "Contact Mudra Gold | Gorakhpur and Lucknow",
-    "hi": "संपर्क | मुद्रा गोल्ड"
-  },
-  "meta_description": {
-    "en": "Call 9621319818, message on WhatsApp, or come to a branch in Gorakhpur or Lucknow. Open Monday to Saturday, 10 am to 8 pm.",
-    "hi": "संपर्क — मुद्रा गोल्ड, गोरखपुर और लखनऊ।"
-  },
-  "og_title": {
-    "en": "Contact Mudra Gold | Gorakhpur and Lucknow",
-    "hi": "संपर्क | मुद्रा गोल्ड"
-  },
-  "og_description": {
-    "en": "Call 9621319818, message on WhatsApp, or come to a branch in Gorakhpur or Lucknow. Open Monday to Saturday, 10 am to 8 pm.",
-    "hi": "संपर्क — मुद्रा गोल्ड।"
-  },
-  "og_image": "/img/og-default.png",
-  "noindex": false,
-  "status": "published",
-  "placeholder": true,
-  "blocks": [
-    {
-      "id": "hero-106",
-      "type": "hero",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "मुद्रा गोल्ड से संपर्क करें",
-          "hi": "मुद्रा गोल्ड से संपर्क करें"
-        },
-        "subheading": {
-          "en": "Placeholder page: the Hindi layout is in place, the copy is being written.",
-          "hi": "[यह पेज अभी placeholder है।]"
-        },
-        "image": null,
-        "primary_cta": {
-          "label": {
-            "en": "कॉल करें 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "व्हाट्सऐप"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "variant": "plain"
-      }
+ "id": "hi-contact",
+ "lang": "hi",
+ "route": "/hi/contact",
+ "title": {
+  "en": "Contact Mudra Gold | Gorakhpur and Lucknow",
+  "hi": "संपर्क | मुद्रा गोल्ड"
+ },
+ "meta_description": {
+  "en": "Call us, message on WhatsApp, or come to a branch in Gorakhpur or Lucknow. Open Monday to Saturday, 10 am to 8 pm.",
+  "hi": "संपर्क — मुद्रा गोल्ड, गोरखपुर और लखनऊ।"
+ },
+ "og_title": {
+  "en": "Contact Mudra Gold | Gorakhpur and Lucknow",
+  "hi": "संपर्क | मुद्रा गोल्ड"
+ },
+ "og_description": {
+  "en": "Call us, message on WhatsApp, or come to a branch in Gorakhpur or Lucknow. Open Monday to Saturday, 10 am to 8 pm.",
+  "hi": "संपर्क — मुद्रा गोल्ड।"
+ },
+ "og_image": "/img/og-default.png",
+ "noindex": false,
+ "status": "published",
+ "placeholder": true,
+ "blocks": [
+  {
+   "id": "hero-106",
+   "type": "hero",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "मुद्रा गोल्ड से संपर्क करें",
+     "hi": "मुद्रा गोल्ड से संपर्क करें"
     },
-    {
-      "id": "rich_text-107",
-      "type": "rich_text",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Hindi copy",
-          "hi": "हिंदी कॉपी"
-        },
-        "body": {
-          "en": "This is the Hindi version of the संपर्क page. The blocks and the layout are in place; the Hindi copy is written by a person in a later phase.\n\nUntil then this page stays marked as a placeholder.",
-          "hi": "[हिंदी कॉपी अभी तैयार नहीं है। यह पेज सिर्फ़ layout देखने के लिए है। हिंदी कॉपी आगे के चरण में लिखी जाएगी।]"
-        },
-        "bullets": [],
-        "align": "left"
-      }
+    "subheading": {
+     "en": "Placeholder page: the Hindi layout is in place, the copy is being written.",
+     "hi": "[यह पेज अभी placeholder है।]"
     },
-    {
-      "id": "call_to_action-108",
-      "type": "call_to_action",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Call 9621319818",
-          "hi": "कॉल करें 9621319818"
-        },
-        "body": {
-          "en": "Ask for today’s rate.",
-          "hi": "आज का रेट पूछें।"
-        },
-        "primary_cta": {
-          "label": {
-            "en": "कॉल करें 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "व्हाट्सऐप"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "tone": "brand"
-      }
-    }
-  ]
+    "image": null,
+    "primary_cta": {
+     "label": {
+      "en": "कॉल करें"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "व्हाट्सऐप"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
+    },
+    "variant": "plain"
+   }
+  },
+  {
+   "id": "rich_text-107",
+   "type": "rich_text",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Hindi copy",
+     "hi": "हिंदी कॉपी"
+    },
+    "body": {
+     "en": "This is the Hindi version of the संपर्क page. The blocks and the layout are in place; the Hindi copy is written by a person in a later phase.\n\nUntil then this page stays marked as a placeholder.",
+     "hi": "[हिंदी कॉपी अभी तैयार नहीं है। यह पेज सिर्फ़ layout देखने के लिए है। हिंदी कॉपी आगे के चरण में लिखी जाएगी।]"
+    },
+    "bullets": [],
+    "align": "left"
+   }
+  },
+  {
+   "id": "call_to_action-108",
+   "type": "call_to_action",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Call us",
+     "hi": "कॉल करें"
+    },
+    "body": {
+     "en": "Ask for today’s rate.",
+     "hi": "आज का रेट पूछें।"
+    },
+    "primary_cta": {
+     "label": {
+      "en": "कॉल करें"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "व्हाट्सऐप"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
+    },
+    "tone": "brand"
+   }
+  }
+ ]
 }

@@ -2,7 +2,8 @@ import type { LocalizedString } from '@mudra/content-schema'
 import { t } from '../lib/i18n'
 import { Section } from '../components/Section'
 import { content, settings } from '../lib/content'
-import { formatPhone, telHref, whatsappHref } from '../lib/site'
+import { whatsappHref } from '../lib/site'
+import { useCallSheet } from '../components/CallSheet'
 import type { Ctx } from './types'
 
 type Props = {
@@ -17,6 +18,7 @@ const METAL_LABEL: Record<string, string> = { gold: 'Gold', silver: 'Silver' }
 
 export function RateStrip(props: Props, ctx: Ctx) {
   const { lang } = ctx
+  const { openCall } = useCallSheet()
   const rates = content.rates
   // This owner does not publish rates (see content/rates/current.json). The block
   // type stays registered so pages keep validating, but nothing renders.
@@ -68,9 +70,9 @@ export function RateStrip(props: Props, ctx: Ctx) {
               the exact rate for right now.
             </p>
             <div className="btn-row" style={{ marginTop: 4 }}>
-              <a className="btn btn--primary btn--sm" href={telHref(settings.phone_primary)} data-event="call_click">
-                Call {formatPhone(settings.phone_primary)}
-              </a>
+              <button type="button" className="btn btn--primary btn--sm" onClick={() => openCall()} data-event="call_click">
+                Call us
+              </button>
               <a
                 className="btn btn--wa btn--sm"
                 href={whatsappHref()}

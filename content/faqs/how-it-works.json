@@ -1,13 +1,13 @@
 {
-  "id": "how-it-works",
-  "question": {
-    "en": "How does selling work?"
-  },
-  "answer": {
-    "en": "Bring the gold to any branch. It is cleaned, purity tested and weighed in front of you. The rate is checked at that moment, the final amount is shown to you, and you are paid before you leave. If you do not like the amount, you can walk away with your gold."
-  },
-  "show_on": [
-    "all"
-  ],
-  "order": 2
+ "id": "how-it-works",
+ "question": {
+  "en": "How does selling work?"
+ },
+ "answer": {
+  "en": "Bring the gold to any branch. It is cleaned, purity tested and weighed in front of you. The rate is checked at that moment, the final amount is shown to you, and you are paid before you leave. If you do not like the amount, you can walk away with your gold."
+ },
+ "show_on": [
+  "all"
+ ],
+ "order": 2
 }

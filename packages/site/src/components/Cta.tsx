@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import type { Link as LinkT } from '@mudra/content-schema'
 import { t, type Lang } from '../lib/i18n'
+import { useCallSheet } from './CallSheet'
 
 type Props = {
   link: LinkT
@@ -16,10 +17,19 @@ const KIND_TO_VARIANT: Record<string, Props['variant']> = {
 }
 
 export function Cta({ link, lang, variant, size = 'md', track }: Props) {
+  const { openCall } = useCallSheet()
   const v = variant ?? KIND_TO_VARIANT[link.kind] ?? 'primary'
   const cls = ['btn', 'btn--' + v, size === 'sm' ? 'btn--sm' : ''].filter(Boolean).join(' ')
   const label = t(link.label, lang)
   const dataEvent = track ?? (link.kind === 'tel' ? 'call_click' : link.kind === 'whatsapp' ? 'whatsapp_click' : undefined)
+
+  if (link.kind === 'tel') {
+    return (
+      <button type="button" className={cls} data-event={dataEvent} onClick={() => openCall(link.href.replace(/^tel:/, ''))}>
+        {label}
+      </button>
+    )
+  }
 
   if (link.kind === 'internal') {
     return (

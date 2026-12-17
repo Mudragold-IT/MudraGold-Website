@@ -1,199 +1,199 @@
 {
-  "id": "sell-silver",
-  "lang": "en",
-  "route": "/sell-silver",
-  "title": {
-    "en": "Sell old silver in Gorakhpur and Lucknow | Mudra Gold"
+ "id": "sell-silver",
+ "lang": "en",
+ "route": "/sell-silver",
+ "title": {
+  "en": "Sell old silver in Gorakhpur and Lucknow | Mudra Gold"
+ },
+ "meta_description": {
+  "en": "Sell silver jewellery, coins, bars or articles at the live market rate. Free purity test and weighing in front of you, payment before you leave."
+ },
+ "og_title": {
+  "en": "Sell old silver in Gorakhpur and Lucknow | Mudra Gold"
+ },
+ "og_description": {
+  "en": "Sell silver jewellery, coins, bars or articles at the live market rate. Free purity test and weighing in front of you, payment before you leave."
+ },
+ "og_image": "/img/og-default.png",
+ "noindex": false,
+ "status": "published",
+ "placeholder": false,
+ "blocks": [
+  {
+   "id": "hero-16",
+   "type": "hero",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Sell your silver at the live market rate"
+    },
+    "subheading": {
+     "en": "Silver jewellery, coins, bars and articles, in any legal form."
+    },
+    "image": null,
+    "primary_cta": {
+     "label": {
+      "en": "Call us"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "WhatsApp us"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
+    },
+    "variant": "plain"
+   }
   },
-  "meta_description": {
-    "en": "Sell silver jewellery, coins, bars or articles at the live market rate. Free purity test and weighing in front of you, payment before you leave."
+  {
+   "id": "rich_text-17",
+   "type": "rich_text",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "What we buy"
+    },
+    "body": {
+     "en": "Silver is bought in any legal form. Cleaning and the purity test happen at the branch, free of charge."
+    },
+    "bullets": [
+     {
+      "en": "Silver jewellery"
+     },
+     {
+      "en": "Silver coins and bars"
+     },
+     {
+      "en": "Silver articles and utensils"
+     }
+    ],
+    "align": "left"
+   }
   },
-  "og_title": {
-    "en": "Sell old silver in Gorakhpur and Lucknow | Mudra Gold"
+  {
+   "id": "process_steps-18",
+   "type": "process_steps",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "How selling works"
+    },
+    "steps": [
+     {
+      "icon": null,
+      "title": {
+       "en": "Bring it to the branch"
+      },
+      "text": {
+       "en": "Walk in with your silver. No appointment needed."
+      }
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Free cleaning"
+      },
+      "text": {
+       "en": "The article is cleaned first, so the purity test reads true."
+      }
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Purity test"
+      },
+      "text": {
+       "en": "A scientific purity test, done in front of you."
+      }
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Weighing"
+      },
+      "text": {
+       "en": "Weighed on a calibrated machine, in front of you."
+      }
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Rate check"
+      },
+      "text": {
+       "en": "The rate is checked at that moment, against the live market rate."
+      }
+     },
+     {
+      "icon": null,
+      "title": {
+       "en": "Payment"
+      },
+      "text": {
+       "en": "You are paid by cash or bank transfer before you leave."
+      }
+     }
+    ]
+   }
   },
-  "og_description": {
-    "en": "Sell silver jewellery, coins, bars or articles at the live market rate. Free purity test and weighing in front of you, payment before you leave."
+  {
+   "id": "rich_text-19",
+   "type": "rich_text",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "What to bring"
+    },
+    "body": {
+     "en": "Proof of identity, proof of address, and the original bill or invoice if you have one. The person selling must be 21 or older."
+    },
+    "bullets": [],
+    "align": "left"
+   }
   },
-  "og_image": "/img/og-default.png",
-  "noindex": false,
-  "status": "published",
-  "placeholder": false,
-  "blocks": [
-    {
-      "id": "hero-16",
-      "type": "hero",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Sell your silver at the live market rate"
-        },
-        "subheading": {
-          "en": "Silver jewellery, coins, bars and articles, in any legal form."
-        },
-        "image": null,
-        "primary_cta": {
-          "label": {
-            "en": "Call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "WhatsApp us"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "variant": "plain"
-      }
+  {
+   "id": "faq_accordion-20",
+   "type": "faq_accordion",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Questions about selling silver"
     },
-    {
-      "id": "rich_text-17",
-      "type": "rich_text",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "What we buy"
-        },
-        "body": {
-          "en": "Silver is bought in any legal form. Cleaning and the purity test happen at the branch, free of charge."
-        },
-        "bullets": [
-          {
-            "en": "Silver jewellery"
-          },
-          {
-            "en": "Silver coins and bars"
-          },
-          {
-            "en": "Silver articles and utensils"
-          }
-        ],
-        "align": "left"
-      }
+    "source": "collection",
+    "faq_ids": [],
+    "limit": 5
+   }
+  },
+  {
+   "id": "call_to_action-21",
+   "type": "call_to_action",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Bring your silver to a branch"
     },
-    {
-      "id": "process_steps-18",
-      "type": "process_steps",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "How selling works"
-        },
-        "steps": [
-          {
-            "icon": null,
-            "title": {
-              "en": "Bring it to the branch"
-            },
-            "text": {
-              "en": "Walk in with your silver. No appointment needed."
-            }
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Free cleaning"
-            },
-            "text": {
-              "en": "The article is cleaned first, so the purity test reads true."
-            }
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Purity test"
-            },
-            "text": {
-              "en": "A scientific purity test, done in front of you."
-            }
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Weighing"
-            },
-            "text": {
-              "en": "Weighed on a calibrated machine, in front of you."
-            }
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Rate check"
-            },
-            "text": {
-              "en": "The rate is checked at that moment, against the live market rate."
-            }
-          },
-          {
-            "icon": null,
-            "title": {
-              "en": "Payment"
-            },
-            "text": {
-              "en": "You are paid by cash or bank transfer before you leave."
-            }
-          }
-        ]
-      }
+    "body": {
+     "en": "Free purity test, no obligation to sell."
     },
-    {
-      "id": "rich_text-19",
-      "type": "rich_text",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "What to bring"
-        },
-        "body": {
-          "en": "Proof of identity, proof of address, and the original bill or invoice if you have one. The person selling must be 21 or older."
-        },
-        "bullets": [],
-        "align": "left"
-      }
+    "primary_cta": {
+     "label": {
+      "en": "Call us"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
     },
-    {
-      "id": "faq_accordion-20",
-      "type": "faq_accordion",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Questions about selling silver"
-        },
-        "source": "collection",
-        "faq_ids": [],
-        "limit": 5
-      }
+    "secondary_cta": {
+     "label": {
+      "en": "See all branches"
+     },
+     "href": "/branches",
+     "kind": "internal"
     },
-    {
-      "id": "call_to_action-21",
-      "type": "call_to_action",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Bring your silver to a branch"
-        },
-        "body": {
-          "en": "Free purity test, no obligation to sell."
-        },
-        "primary_cta": {
-          "label": {
-            "en": "Call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "See all branches"
-          },
-          "href": "/branches",
-          "kind": "internal"
-        },
-        "tone": "brand"
-      }
-    }
-  ]
+    "tone": "brand"
+   }
+  }
+ ]
 }

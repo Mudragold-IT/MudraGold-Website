@@ -33,7 +33,7 @@
     "image": null,
     "primary_cta": {
      "label": {
-      "en": "Call 9621319818"
+      "en": "Call us"
      },
      "href": "tel:+919621319818",
      "kind": "tel"
@@ -142,7 +142,7 @@
     },
     "secondary_cta": {
      "label": {
-      "en": "Call 9621319818"
+      "en": "Call us"
      },
      "href": "tel:+919621319818",
      "kind": "tel"

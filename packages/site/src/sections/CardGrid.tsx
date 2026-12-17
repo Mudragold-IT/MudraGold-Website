@@ -3,7 +3,8 @@ import { t } from '../lib/i18n'
 import { Section, SectionHead } from '../components/Section'
 import { Cta } from '../components/Cta'
 import { content, liveBranches, liveTestimonials } from '../lib/content'
-import { clockLabel, telHref, whatsappHref } from '../lib/site'
+import { useCallSheet } from '../components/CallSheet'
+import { clockLabel, whatsappHref } from '../lib/site'
 import type { Ctx } from './types'
 
 type Props = {
@@ -14,7 +15,7 @@ type Props = {
   cta?: LinkT
 }
 
-function BranchCards(props: Props, ctx: Ctx) {
+function BranchCards(props: Props, ctx: Ctx, openCall: (phone?: string | null) => void) {
   const { lang } = ctx
   const branches = liveBranches().slice(0, props.limit ?? 3)
   return (
@@ -33,9 +34,14 @@ function BranchCards(props: Props, ctx: Ctx) {
             {opening ? <p>Address will be added when the branch opens.</p> : null}
             {hours.length && !opening ? <p className="card__meta">{hours.join(' \u00b7 ')}</p> : null}
             <div className="card__actions">
-              <a className="btn btn--navy btn--sm" href={telHref(b.phone ?? '')} data-event="call_click">
-                Call
-              </a>
+              <button
+                type="button"
+                className="btn btn--navy btn--sm"
+                data-event="call_click"
+                onClick={() => openCall(b.phone)}
+              >
+                Call us
+              </button>
               <a
                 className="btn btn--outline btn--sm"
                 href={whatsappHref(b.whatsapp)}
@@ -123,12 +129,13 @@ function CoinCards(props: Props, ctx: Ctx) {
 
 export function CardGrid(props: Props, ctx: Ctx) {
   const { lang } = ctx
+  const { openCall } = useCallSheet()
   const columns = props.columns ?? 3
   return (
     <Section>
       <SectionHead heading={props.heading ? t(props.heading, lang) : undefined} />
       <div className={'grid grid--' + columns}>
-        {props.source === 'branches' ? BranchCards(props, ctx) : null}
+        {props.source === 'branches' ? BranchCards(props, ctx, openCall) : null}
         {props.source === 'testimonials' ? TestimonialCards(props, ctx) : null}
         {props.source === 'coins' ? CoinCards(props, ctx) : null}
       </div>

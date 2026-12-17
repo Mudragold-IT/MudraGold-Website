@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import type { LocalizedString, Link as LinkT } from '@mudra/content-schema'
 import { t } from '../lib/i18n'
+import { useCallSheet } from '../components/CallSheet'
 import { Section, SectionHead } from '../components/Section'
 import { RichBody } from './RichBody'
 import type { Ctx } from './types'
@@ -30,6 +31,7 @@ type Props = {
  */
 export function ValueEstimator(props: Props, ctx: Ctx) {
   const { lang } = ctx
+  const { openCall } = useCallSheet()
   const min = props.min_grams ?? 1
   const max = props.max_grams ?? 200
   const step = props.step_grams ?? 0.5
@@ -153,9 +155,13 @@ export function ValueEstimator(props: Props, ctx: Ctx) {
           </div>
           <p className="calc__handoff">{t(props.handoff_note, lang)}</p>
           <p className="calc__call">
-            <a href={props.call_cta.href} data-event="call_click">
+            <button
+              type="button"
+              onClick={() => openCall(props.call_cta.href.replace(/^tel:/, ''))}
+              data-event="call_click"
+            >
               {t(props.call_cta.label, lang)}
-            </a>
+            </button>
           </p>
         </div>
       </div>

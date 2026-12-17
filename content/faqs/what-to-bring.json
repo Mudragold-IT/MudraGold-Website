@@ -1,13 +1,13 @@
 {
-  "id": "what-to-bring",
-  "question": {
-    "en": "What should I bring with me?"
-  },
-  "answer": {
-    "en": "Proof of identity, proof of address, and the original bill or invoice if you have one. The person selling must be 21 or older."
-  },
-  "show_on": [
-    "all"
-  ],
-  "order": 5
+ "id": "what-to-bring",
+ "question": {
+  "en": "What should I bring with me?"
+ },
+ "answer": {
+  "en": "Proof of identity, proof of address, and the original bill or invoice if you have one. The person selling must be 21 or older."
+ },
+ "show_on": [
+  "all"
+ ],
+ "order": 5
 }

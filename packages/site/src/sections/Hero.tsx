@@ -3,6 +3,7 @@ import { t } from '../lib/i18n'
 import { Cta } from '../components/Cta'
 import type { CSSProperties } from 'react'
 import type { Lang } from '../lib/i18n'
+import { useCallSheet } from '../components/CallSheet'
 import type { Ctx } from './types'
 
 type RateCard = {
@@ -26,22 +27,27 @@ type Props = {
 }
 
 /**
- * The brand panel that stands in the hero until a photograph arrives. Built in
- * HTML and CSS around the supplied coin asset so it stays crisp at any width
- * and reflows on a phone, rather than a flat image pasted into the page.
+ * The caption lockup exactly as the owner supplied it: the coin, the wordmark
+ * and the tagline are already set into the artwork, so none of it is typeset
+ * here by hand.
  */
 function BrandLockup({ lang }: { lang: Lang }) {
+  const { openCall } = useCallSheet()
   return (
-    <div className="lockup" role="img" aria-label="Mudra Gold. We buy gold and silver. 9621319818. mymudragold.in">
-      <img className="lockup__coin" src="/img/logo-coin-sm.png" alt="" width="800" height="800" />
-      <div className="lockup__text">
-        <p className="lockup__name">{lang === 'hi' ? 'मुद्रा गोल्ड' : 'Mudra Gold'}</p>
-        <p className="lockup__tag">{lang === 'hi' ? 'सोना और चांदी खरीदते हैं' : 'We buy Gold & Silver'}</p>
-        <p className="lockup__meta">
-          <span className="lockup__phone">9621319818</span>
-          <span className="lockup__site">mymudragold.in</span>
-        </p>
-      </div>
+    <div className="lockup">
+      <img
+        className="lockup__art"
+        src="/img/logo-lockup-hero.webp"
+        alt={(lang === 'hi' ? 'मुद्रा गोल्ड' : 'Mudra Gold') + ', we buy gold and silver'}
+        width="640"
+        height="429"
+      />
+      <p className="lockup__meta">
+        <button type="button" className="lockup__phone" onClick={() => openCall()} data-event="call_click">
+          {lang === 'hi' ? 'कॉल करें' : 'Call us'}
+        </button>
+        <span className="lockup__site">mymydragold.in</span>
+      </p>
     </div>
   )
 }

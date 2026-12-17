@@ -1,14 +1,14 @@
 {
-  "id": "coin-placeholder-silver",
-  "name": {
-    "en": "[Coin option 2 — weight and design to be confirmed]"
-  },
-  "metal": "silver",
-  "weight_g": null,
-  "description": {
-    "en": "Placeholder card. Weight, design and delivery time are confirmed at the branch."
-  },
-  "image": null,
-  "custom_logo": true,
-  "placeholder": true
+ "id": "coin-placeholder-silver",
+ "name": {
+  "en": "[Coin option 2 — weight and design to be confirmed]"
+ },
+ "metal": "silver",
+ "weight_g": null,
+ "description": {
+  "en": "Placeholder card. Weight, design and delivery time are confirmed at the branch."
+ },
+ "image": null,
+ "custom_logo": true,
+ "placeholder": true
 }

@@ -1,52 +1,52 @@
 {
-  "id": "store-and-counter",
-  "title": {
-    "en": "Store and counter"
+ "id": "store-and-counter",
+ "title": {
+  "en": "Store and counter"
+ },
+ "cover": "/img/placeholder.svg",
+ "order": 1,
+ "photos": [
+  {
+   "media": "/img/placeholder.svg",
+   "alt": {
+    "en": "Photo placeholder 1 — branch photo to be added"
+   },
+   "order": 1
   },
-  "cover": "/img/placeholder.svg",
-  "order": 1,
-  "photos": [
-    {
-      "media": "/img/placeholder.svg",
-      "alt": {
-        "en": "Photo placeholder 1 — branch photo to be added"
-      },
-      "order": 1
-    },
-    {
-      "media": "/img/placeholder.svg",
-      "alt": {
-        "en": "Photo placeholder 2 — branch photo to be added"
-      },
-      "order": 2
-    },
-    {
-      "media": "/img/placeholder.svg",
-      "alt": {
-        "en": "Photo placeholder 3 — branch photo to be added"
-      },
-      "order": 3
-    },
-    {
-      "media": "/img/placeholder.svg",
-      "alt": {
-        "en": "Photo placeholder 4 — branch photo to be added"
-      },
-      "order": 4
-    },
-    {
-      "media": "/img/placeholder.svg",
-      "alt": {
-        "en": "Photo placeholder 5 — branch photo to be added"
-      },
-      "order": 5
-    },
-    {
-      "media": "/img/placeholder.svg",
-      "alt": {
-        "en": "Photo placeholder 6 — branch photo to be added"
-      },
-      "order": 6
-    }
-  ]
+  {
+   "media": "/img/placeholder.svg",
+   "alt": {
+    "en": "Photo placeholder 2 — branch photo to be added"
+   },
+   "order": 2
+  },
+  {
+   "media": "/img/placeholder.svg",
+   "alt": {
+    "en": "Photo placeholder 3 — branch photo to be added"
+   },
+   "order": 3
+  },
+  {
+   "media": "/img/placeholder.svg",
+   "alt": {
+    "en": "Photo placeholder 4 — branch photo to be added"
+   },
+   "order": 4
+  },
+  {
+   "media": "/img/placeholder.svg",
+   "alt": {
+    "en": "Photo placeholder 5 — branch photo to be added"
+   },
+   "order": 5
+  },
+  {
+   "media": "/img/placeholder.svg",
+   "alt": {
+    "en": "Photo placeholder 6 — branch photo to be added"
+   },
+   "order": 6
+  }
+ ]
 }

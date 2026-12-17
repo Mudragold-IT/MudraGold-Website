@@ -1,27 +1,27 @@
 [
-  {
-    "from": "/default.aspx",
-    "to": "/",
-    "code": 301
-  },
-  {
-    "from": "/about.aspx",
-    "to": "/about",
-    "code": 301
-  },
-  {
-    "from": "/contact.aspx",
-    "to": "/contact",
-    "code": 301
-  },
-  {
-    "from": "/Gallery.aspx",
-    "to": "/gallery",
-    "code": 301
-  },
-  {
-    "from": "/services.aspx",
-    "to": "/sell-gold",
-    "code": 301
-  }
+ {
+  "from": "/default.aspx",
+  "to": "/",
+  "code": 301
+ },
+ {
+  "from": "/about.aspx",
+  "to": "/about",
+  "code": 301
+ },
+ {
+  "from": "/contact.aspx",
+  "to": "/contact",
+  "code": 301
+ },
+ {
+  "from": "/Gallery.aspx",
+  "to": "/gallery",
+  "code": 301
+ },
+ {
+  "from": "/services.aspx",
+  "to": "/sell-gold",
+  "code": 301
+ }
 ]

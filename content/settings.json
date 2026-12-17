@@ -1,60 +1,60 @@
 {
-  "brand_name": {
-    "en": "Mudra Gold"
+ "brand_name": {
+  "en": "Mudra Gold"
+ },
+ "brand_name_hi": {
+  "en": "Mudra Gold",
+  "hi": "मुद्रा गोल्ड"
+ },
+ "tagline": {
+  "en": "Sona Becho, Nagad Pao",
+  "hi": "सोना बेचिये, नगद पाइये"
+ },
+ "logo": "/img/logo-lockup-sm.png",
+ "logo_dark": "/img/logo-lockup-sm.png",
+ "phone_primary": "+919621319818",
+ "phone_secondary": null,
+ "whatsapp_number": "+919621319818",
+ "email_public": "mymudragold@gmail.com",
+ "enquiry_inbox": "mymudragold@gmail.com",
+ "address_registered": {
+  "en": "Mudra Gold, Gorakhpur and Lucknow, Uttar Pradesh"
+ },
+ "instagram_url": {
+  "label": {
+   "en": "Instagram"
   },
-  "brand_name_hi": {
-    "en": "Mudra Gold",
-    "hi": "मुद्रा गोल्ड"
+  "href": "https://www.instagram.com/mudra_gold_/",
+  "kind": "external"
+ },
+ "facebook_url": {
+  "label": {
+   "en": "Facebook"
   },
-  "tagline": {
-    "en": "Sona Becho, Nagad Pao",
-    "hi": "सोना बेचिये, नगद पाइये"
+  "href": "https://www.facebook.com/people/Mudra-Gold-Gorakhpur/61578768826058/",
+  "kind": "external"
+ },
+ "linkedin_url": null,
+ "google_business_url": null,
+ "youtube_url": {
+  "label": {
+   "en": "YouTube"
   },
-  "logo": "/img/logo-lockup-sm.png",
-  "logo_dark": "/img/logo-lockup-sm.png",
-  "phone_primary": "+919621319818",
-  "phone_secondary": null,
-  "whatsapp_number": "+919621319818",
-  "email_public": "mymudragold@gmail.com",
-  "enquiry_inbox": "mymudragold@gmail.com",
-  "address_registered": {
-    "en": "Mudra Gold, Gorakhpur and Lucknow, Uttar Pradesh"
+  "href": "https://www.youtube.com/@mudra_gold",
+  "kind": "external"
+ },
+ "announcement": {
+  "enabled": true,
+  "text": {
+   "en": "Rate changes every day. Call us for today’s rate."
   },
-  "instagram_url": {
-    "label": {
-      "en": "Instagram"
-    },
-    "href": "https://www.instagram.com/mudra_gold_/",
-    "kind": "external"
-  },
-  "facebook_url": {
-    "label": {
-      "en": "Facebook"
-    },
-    "href": "https://www.facebook.com/people/Mudra-Gold-Gorakhpur/61578768826058/",
-    "kind": "external"
-  },
-  "linkedin_url": null,
-  "google_business_url": null,
-  "youtube_url": {
-    "label": {
-      "en": "YouTube"
-    },
-    "href": "https://www.youtube.com/@mudra_gold",
-    "kind": "external"
-  },
-  "announcement": {
-    "enabled": true,
-    "text": {
-      "en": "Rate changes every day. Call 9621319818 for today’s rate."
-    },
-    "from": null,
-    "to": null
-  },
-  "footer_note": {
-    "en": "Mudra Gold is GST registered and BIS registered."
-  },
-  "analytics_ids": {},
-  "default_language": "en",
-  "rate_reminder_hour": 11
+  "from": null,
+  "to": null
+ },
+ "footer_note": {
+  "en": "Mudra Gold is GST registered and BIS registered."
+ },
+ "analytics_ids": {},
+ "default_language": "en",
+ "rate_reminder_hour": 11
 }

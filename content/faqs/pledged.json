@@ -1,13 +1,13 @@
 {
-  "id": "pledged",
-  "question": {
-    "en": "My gold is pledged with a lender. Can I still sell it?"
-  },
-  "answer": {
-    "en": "Yes. Bring the pledge slip. We pay the lender the amount due and buy the gold from you at the live rate, and the amount left over is paid to you."
-  },
-  "show_on": [
-    "all"
-  ],
-  "order": 8
+ "id": "pledged",
+ "question": {
+  "en": "My gold is pledged with a lender. Can I still sell it?"
+ },
+ "answer": {
+  "en": "Yes. Bring the pledge slip. We pay the lender the amount due and buy the gold from you at the live rate, and the amount left over is paid to you."
+ },
+ "show_on": [
+  "all"
+ ],
+ "order": 8
 }

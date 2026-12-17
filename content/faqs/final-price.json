@@ -1,13 +1,13 @@
 {
-  "id": "final-price",
-  "question": {
-    "en": "How is the final amount worked out?"
-  },
-  "answer": {
-    "en": "Purity, weight and the live rate at that moment. The full working is shown to you at the counter before anything is paid."
-  },
-  "show_on": [
-    "all"
-  ],
-  "order": 3
+ "id": "final-price",
+ "question": {
+  "en": "How is the final amount worked out?"
+ },
+ "answer": {
+  "en": "Purity, weight and the live rate at that moment. The full working is shown to you at the counter before anything is paid."
+ },
+ "show_on": [
+  "all"
+ ],
+ "order": 3
 }

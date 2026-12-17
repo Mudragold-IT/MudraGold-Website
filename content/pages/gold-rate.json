@@ -1,127 +1,127 @@
 {
-  "id": "gold-rate",
-  "lang": "en",
-  "route": "/gold-rate",
-  "title": {
-    "en": "Today's gold and silver rate in Gorakhpur and Lucknow | Mudra Gold"
-  },
-  "meta_description": {
-    "en": "Ask Mudra Gold for today's gold and silver rate: call 9621319818 or send a WhatsApp message. The rate moves through the day, so the branch quotes it at the counter before you sell."
-  },
-  "og_title": {
-    "en": "Today's gold and silver rate in Gorakhpur and Lucknow | Mudra Gold"
-  },
-  "og_description": {
-    "en": "Ask Mudra Gold for today's gold and silver rate: call 9621319818 or send a WhatsApp message. The rate moves through the day, so the branch quotes it at the counter before you sell."
-  },
-  "og_image": "/img/og-default.png",
-  "noindex": false,
-  "status": "published",
-  "placeholder": false,
-  "blocks": [
-    {
-      "id": "hero-rate",
-      "type": "hero",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Today's rate"
-        },
-        "subheading": {
-          "en": "Gold and silver rates move through the day, so the branch quotes the rate when you are at the counter. Call or message and you will get the rate for right now."
-        },
-        "image": null,
-        "primary_cta": {
-          "label": {
-            "en": "Call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "WhatsApp us"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "variant": "plain"
-      }
+ "id": "gold-rate",
+ "lang": "en",
+ "route": "/gold-rate",
+ "title": {
+  "en": "Today's gold and silver rate in Gorakhpur and Lucknow | Mudra Gold"
+ },
+ "meta_description": {
+  "en": "Ask Mudra Gold for today's gold and silver rate: call us or send a WhatsApp message. The rate moves through the day, so the branch quotes it at the counter before you sell."
+ },
+ "og_title": {
+  "en": "Today's gold and silver rate in Gorakhpur and Lucknow | Mudra Gold"
+ },
+ "og_description": {
+  "en": "Ask Mudra Gold for today's gold and silver rate: call us or send a WhatsApp message. The rate moves through the day, so the branch quotes it at the counter before you sell."
+ },
+ "og_image": "/img/og-default.png",
+ "noindex": false,
+ "status": "published",
+ "placeholder": false,
+ "blocks": [
+  {
+   "id": "hero-rate",
+   "type": "hero",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Today's rate"
     },
-    {
-      "id": "rich-no-figure",
-      "type": "rich_text",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Why there is no rate printed on this page"
-        },
-        "body": {
-          "en": "Gold and silver rates move through the day. The branch quotes the rate that is on the screen at the moment your article is being weighed, so what you are paid is the rate of that moment.\n\nA number printed here could not do that. It would be out of date by the time you reached the branch, and it would not be the rate you are actually paid.\n\nSo the number comes from the counter, not from this page. One call is enough."
-        },
-        "bullets": [],
-        "align": "left"
-      }
+    "subheading": {
+     "en": "Gold and silver rates move through the day, so the branch quotes the rate when you are at the counter. Call or message and you will get the rate for right now."
     },
-    {
-      "id": "rich-final-amount",
-      "type": "rich_text",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "What the final amount depends on"
-        },
-        "body": {
-          "en": "Three things decide the amount you are paid:\n\n- Purity: tested free at the branch, in front of you\n- Weight: weighed on a calibrated machine, in front of you\n- The rate: checked at that moment, against the live market rate\n\nThe full working is shown to you at the counter before anything is paid. If the amount does not suit you, you take your gold home."
-        },
-        "bullets": [],
-        "align": "left"
-      }
+    "image": null,
+    "primary_cta": {
+     "label": {
+      "en": "Call us"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
     },
-    {
-      "id": "faq-rate",
-      "type": "faq_accordion",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Questions about the rate"
-        },
-        "source": "manual",
-        "faq_ids": [
-          "todays-rate",
-          "final-price",
-          "purity-test"
-        ],
-        "limit": 3
-      }
+    "secondary_cta": {
+     "label": {
+      "en": "WhatsApp us"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
     },
-    {
-      "id": "cta-rate",
-      "type": "call_to_action",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Get today's rate on the phone"
-        },
-        "body": {
-          "en": "Call 9621319818 or send a WhatsApp message. You will get the rate for right now, and what it means for your article."
-        },
-        "primary_cta": {
-          "label": {
-            "en": "Call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "WhatsApp us"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "tone": "brand"
-      }
-    }
-  ]
+    "variant": "plain"
+   }
+  },
+  {
+   "id": "rich-no-figure",
+   "type": "rich_text",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Why there is no rate printed on this page"
+    },
+    "body": {
+     "en": "Gold and silver rates move through the day. The branch quotes the rate that is on the screen at the moment your article is being weighed, so what you are paid is the rate of that moment.\n\nA number printed here could not do that. It would be out of date by the time you reached the branch, and it would not be the rate you are actually paid.\n\nSo the number comes from the counter, not from this page. One call is enough."
+    },
+    "bullets": [],
+    "align": "left"
+   }
+  },
+  {
+   "id": "rich-final-amount",
+   "type": "rich_text",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "What the final amount depends on"
+    },
+    "body": {
+     "en": "Three things decide the amount you are paid:\n\n- Purity: tested free at the branch, in front of you\n- Weight: weighed on a calibrated machine, in front of you\n- The rate: checked at that moment, against the live market rate\n\nThe full working is shown to you at the counter before anything is paid. If the amount does not suit you, you take your gold home."
+    },
+    "bullets": [],
+    "align": "left"
+   }
+  },
+  {
+   "id": "faq-rate",
+   "type": "faq_accordion",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Questions about the rate"
+    },
+    "source": "manual",
+    "faq_ids": [
+     "todays-rate",
+     "final-price",
+     "purity-test"
+    ],
+    "limit": 3
+   }
+  },
+  {
+   "id": "cta-rate",
+   "type": "call_to_action",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Get today's rate on the phone"
+    },
+    "body": {
+     "en": "Call us or send a WhatsApp message. You will get the rate for right now, and what it means for your article."
+    },
+    "primary_cta": {
+     "label": {
+      "en": "Call us"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "WhatsApp us"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
+    },
+    "tone": "brand"
+   }
+  }
+ ]
 }

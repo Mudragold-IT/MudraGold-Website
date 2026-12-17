@@ -1,105 +1,105 @@
 {
-  "id": "hi-about",
-  "lang": "hi",
-  "route": "/hi/about",
-  "title": {
-    "en": "About Mudra Gold",
-    "hi": "हमारे बारे में | मुद्रा गोल्ड"
-  },
-  "meta_description": {
-    "en": "Mudra Gold buys gold and silver in Gorakhpur and Lucknow. GST registered and BIS registered, with more than 10,000 customers served.",
-    "hi": "हमारे बारे में — मुद्रा गोल्ड, गोरखपुर और लखनऊ।"
-  },
-  "og_title": {
-    "en": "About Mudra Gold",
-    "hi": "हमारे बारे में | मुद्रा गोल्ड"
-  },
-  "og_description": {
-    "en": "Mudra Gold buys gold and silver in Gorakhpur and Lucknow. GST registered and BIS registered, with more than 10,000 customers served.",
-    "hi": "हमारे बारे में — मुद्रा गोल्ड।"
-  },
-  "og_image": "/img/og-default.png",
-  "noindex": false,
-  "status": "published",
-  "placeholder": true,
-  "blocks": [
-    {
-      "id": "hero-91",
-      "type": "hero",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "मुद्रा गोल्ड के बारे में",
-          "hi": "मुद्रा गोल्ड के बारे में"
-        },
-        "subheading": {
-          "en": "Placeholder page: the Hindi layout is in place, the copy is being written.",
-          "hi": "[यह पेज अभी placeholder है।]"
-        },
-        "image": null,
-        "primary_cta": {
-          "label": {
-            "en": "कॉल करें 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "व्हाट्सऐप"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "variant": "plain"
-      }
+ "id": "hi-about",
+ "lang": "hi",
+ "route": "/hi/about",
+ "title": {
+  "en": "About Mudra Gold",
+  "hi": "हमारे बारे में | मुद्रा गोल्ड"
+ },
+ "meta_description": {
+  "en": "Mudra Gold buys gold and silver in Gorakhpur and Lucknow. GST registered and BIS registered, with more than 10,000 customers served.",
+  "hi": "हमारे बारे में — मुद्रा गोल्ड, गोरखपुर और लखनऊ।"
+ },
+ "og_title": {
+  "en": "About Mudra Gold",
+  "hi": "हमारे बारे में | मुद्रा गोल्ड"
+ },
+ "og_description": {
+  "en": "Mudra Gold buys gold and silver in Gorakhpur and Lucknow. GST registered and BIS registered, with more than 10,000 customers served.",
+  "hi": "हमारे बारे में — मुद्रा गोल्ड।"
+ },
+ "og_image": "/img/og-default.png",
+ "noindex": false,
+ "status": "published",
+ "placeholder": true,
+ "blocks": [
+  {
+   "id": "hero-91",
+   "type": "hero",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "मुद्रा गोल्ड के बारे में",
+     "hi": "मुद्रा गोल्ड के बारे में"
     },
-    {
-      "id": "rich_text-92",
-      "type": "rich_text",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Hindi copy",
-          "hi": "हिंदी कॉपी"
-        },
-        "body": {
-          "en": "This is the Hindi version of the हमारे बारे में page. The blocks and the layout are in place; the Hindi copy is written by a person in a later phase.\n\nUntil then this page stays marked as a placeholder.",
-          "hi": "[हिंदी कॉपी अभी तैयार नहीं है। यह पेज सिर्फ़ layout देखने के लिए है। हिंदी कॉपी आगे के चरण में लिखी जाएगी।]"
-        },
-        "bullets": [],
-        "align": "left"
-      }
+    "subheading": {
+     "en": "Placeholder page: the Hindi layout is in place, the copy is being written.",
+     "hi": "[यह पेज अभी placeholder है।]"
     },
-    {
-      "id": "call_to_action-93",
-      "type": "call_to_action",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Call 9621319818",
-          "hi": "कॉल करें 9621319818"
-        },
-        "body": {
-          "en": "Ask for today’s rate.",
-          "hi": "आज का रेट पूछें।"
-        },
-        "primary_cta": {
-          "label": {
-            "en": "कॉल करें 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "व्हाट्सऐप"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "tone": "brand"
-      }
-    }
-  ]
+    "image": null,
+    "primary_cta": {
+     "label": {
+      "en": "कॉल करें"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "व्हाट्सऐप"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
+    },
+    "variant": "plain"
+   }
+  },
+  {
+   "id": "rich_text-92",
+   "type": "rich_text",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Hindi copy",
+     "hi": "हिंदी कॉपी"
+    },
+    "body": {
+     "en": "This is the Hindi version of the हमारे बारे में page. The blocks and the layout are in place; the Hindi copy is written by a person in a later phase.\n\nUntil then this page stays marked as a placeholder.",
+     "hi": "[हिंदी कॉपी अभी तैयार नहीं है। यह पेज सिर्फ़ layout देखने के लिए है। हिंदी कॉपी आगे के चरण में लिखी जाएगी।]"
+    },
+    "bullets": [],
+    "align": "left"
+   }
+  },
+  {
+   "id": "call_to_action-93",
+   "type": "call_to_action",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Call us",
+     "hi": "कॉल करें"
+    },
+    "body": {
+     "en": "Ask for today’s rate.",
+     "hi": "आज का रेट पूछें।"
+    },
+    "primary_cta": {
+     "label": {
+      "en": "कॉल करें"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "व्हाट्सऐप"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
+    },
+    "tone": "brand"
+   }
+  }
+ ]
 }

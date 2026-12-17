@@ -37,7 +37,7 @@ function TestimonialFrame({ item, lang }: { item: Item; lang: Lang }) {
         controls
         preload="none"
         playsInline
-        poster={item.poster}
+        poster={playing ? item.poster : undefined}
         aria-label={label}
       >
         <source src={item.video} type="video/mp4" />

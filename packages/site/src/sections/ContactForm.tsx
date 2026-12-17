@@ -3,7 +3,8 @@ import type { LocalizedString } from '@mudra/content-schema'
 import { t } from '../lib/i18n'
 import { Section, SectionHead } from '../components/Section'
 import { content, settings } from '../lib/content'
-import { formatPhone, telHref, whatsappHref } from '../lib/site'
+import { whatsappHref } from '../lib/site'
+import { useCallSheet } from '../components/CallSheet'
 import type { Ctx } from './types'
 
 type Props = {
@@ -23,6 +24,7 @@ const INTENTS = [
 
 export function ContactForm(props: Props, ctx: Ctx) {
   const { lang } = ctx
+  const { openCall } = useCallSheet()
   const branches = content.branches.filter((b) => b.status !== 'closed').sort((a, b) => a.order - b.order)
   const [values, setValues] = useState({
     name: '',
@@ -65,9 +67,9 @@ export function ContactForm(props: Props, ctx: Ctx) {
               Nothing was sent. Please call or message the branch and you will get today&rsquo;s rate straight away.
             </p>
             <div className="btn-row" style={{ marginTop: 0 }}>
-              <a className="btn btn--primary btn--sm" href={telHref(settings.phone_primary)} data-event="call_click">
-                Call {formatPhone(settings.phone_primary)}
-              </a>
+              <button type="button" className="btn btn--primary btn--sm" onClick={() => openCall()} data-event="call_click">
+                Call us
+              </button>
               {props.show_whatsapp !== false ? (
                 <a
                   className="btn btn--wa btn--sm"

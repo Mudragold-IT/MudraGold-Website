@@ -5,6 +5,7 @@ import { content, pageByRoute, pages, settings } from '../lib/content'
 import { formatPhone, telHref, whatsappHref } from '../lib/site'
 import { otherLangRoute, t, type Lang } from '../lib/i18n'
 import { FOOTER_NAV, MAIN_NAV } from '../lib/nav'
+import { CallSheetProvider, useCallSheet } from './CallSheet'
 
 function langFromPath(path: string): Lang {
   return path === '/hi' || path.startsWith('/hi/') ? 'hi' : 'en'
@@ -16,6 +17,7 @@ function localizedHref(href: string, lang: Lang): string {
 }
 
 function Header({ lang, path }: { lang: Lang; path: string }) {
+  const { openCall } = useCallSheet()
   const other: Lang = lang === 'hi' ? 'en' : 'hi'
   const switchHref = otherLangRoute(path, other)
   return (
@@ -28,18 +30,20 @@ function Header({ lang, path }: { lang: Lang; path: string }) {
       <header className="site-header">
         <div className="site-header__bar">
           <Link className="brand" to={lang === 'hi' ? '/hi' : '/'} aria-label={t(settings.brand_name, lang) + ' home'}>
-            <img className="brand__logo" src="/img/logo-lockup-sm.png" alt="" width="84" height="56" />
-            <span className="brand__text">
-              <span className="brand__tagline">{t(settings.tagline, lang)}</span>
-            </span>
+            <img className="brand__logo" src="/img/logo-coin-xs.webp" alt={t(settings.brand_name, lang)} width="160" height="160" />
           </Link>
           <div className="header-actions">
             <Link className="lang-switch" to={switchHref} hrefLang={other} lang={other}>
               {other === 'hi' ? 'हिंदी' : 'English'}
             </Link>
-            <a className="btn btn--primary btn--sm header-call" href={telHref(settings.phone_primary)} data-event="call_click">
-              {formatPhone(settings.phone_primary)}
-            </a>
+            <button
+              type="button"
+              className="btn btn--primary btn--sm header-call"
+              onClick={() => openCall()}
+              data-event="call_click"
+            >
+              {lang === 'hi' ? 'कॉल करें' : 'Call us'}
+            </button>
           </div>
         </div>
         <div className="site-nav-wrap">
@@ -132,7 +136,7 @@ function Footer({ lang }: { lang: Lang }) {
         </div>
         <div className="footer-bottom">
           <span className="footer-brand">
-            <img src="/img/logo-lockup-sm.png" alt="" width="72" height="48" loading="lazy" />
+            <img src="/img/logo-coin-xs.webp" alt="" width="160" height="160" loading="lazy" />
             {t(settings.footer_note, lang)}
           </span>
           <span>
@@ -145,6 +149,7 @@ function Footer({ lang }: { lang: Lang }) {
 }
 
 function BottomNav({ lang, path }: { lang: Lang; path: string }) {
+  const { openCall } = useCallSheet()
   const [scrolled, setScrolled] = useState(false)
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24)
@@ -175,12 +180,12 @@ function BottomNav({ lang, path }: { lang: Lang; path: string }) {
           {it.label}
         </Link>
       ))}
-      <a className="bottomnav__item bottomnav__call" href={telHref(settings.phone_primary)} data-event="call_click">
+      <button type="button" className="bottomnav__item bottomnav__call" onClick={() => openCall()} data-event="call_click">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z" />
         </svg>
         {hi ? 'कॉल' : 'Call'}
-      </a>
+      </button>
     </nav>
   )
 }
@@ -229,7 +234,7 @@ export function Layout({ children }: { children: ReactNode }) {
   }, [pathname])
 
   return (
-    <>
+    <CallSheetProvider lang={lang}>
       <a className="skip-link" href="#main">
         Skip to content
       </a>
@@ -237,7 +242,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <main id="main">{children}</main>
       <Footer lang={lang} />
       <BottomNav lang={lang} path={pathname} />
-    </>
+    </CallSheetProvider>
   )
 }
 

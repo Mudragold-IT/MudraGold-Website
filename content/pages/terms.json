@@ -1,67 +1,67 @@
 {
-  "id": "terms",
-  "lang": "en",
-  "route": "/terms",
-  "title": {
-    "en": "Terms | Mudra Gold"
-  },
-  "meta_description": {
-    "en": "Terms for selling gold and silver to Mudra Gold, and the rate disclaimer."
-  },
-  "og_title": {
-    "en": "Terms | Mudra Gold"
-  },
-  "og_description": {
-    "en": "Terms for selling gold and silver to Mudra Gold, and the rate disclaimer."
-  },
-  "og_image": "/img/og-default.png",
-  "noindex": false,
-  "status": "published",
-  "placeholder": true,
-  "blocks": [
-    {
-      "id": "hero-68",
-      "type": "hero",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Terms"
-        },
-        "subheading": {
-          "en": "The terms for selling to Mudra Gold, and the rate disclaimer."
-        },
-        "image": null,
-        "primary_cta": {
-          "label": {
-            "en": "Call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "Contact us"
-          },
-          "href": "/contact",
-          "kind": "internal"
-        },
-        "variant": "plain"
-      }
+ "id": "terms",
+ "lang": "en",
+ "route": "/terms",
+ "title": {
+  "en": "Terms | Mudra Gold"
+ },
+ "meta_description": {
+  "en": "Terms for selling gold and silver to Mudra Gold, and the rate disclaimer."
+ },
+ "og_title": {
+  "en": "Terms | Mudra Gold"
+ },
+ "og_description": {
+  "en": "Terms for selling gold and silver to Mudra Gold, and the rate disclaimer."
+ },
+ "og_image": "/img/og-default.png",
+ "noindex": false,
+ "status": "published",
+ "placeholder": true,
+ "blocks": [
+  {
+   "id": "hero-68",
+   "type": "hero",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Terms"
     },
-    {
-      "id": "rich_text-69",
-      "type": "rich_text",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Placeholder"
-        },
-        "body": {
-          "en": "[Placeholder — the terms are being written and are not final. Do not rely on this text.]\n\nNo rate is published on this site. The amount you are paid is the amount confirmed at the branch, at the rate on the screen when your gold is weighed, after the free purity test."
-        },
-        "bullets": [],
-        "align": "left"
-      }
-    }
-  ]
+    "subheading": {
+     "en": "The terms for selling to Mudra Gold, and the rate disclaimer."
+    },
+    "image": null,
+    "primary_cta": {
+     "label": {
+      "en": "Call us"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "Contact us"
+     },
+     "href": "/contact",
+     "kind": "internal"
+    },
+    "variant": "plain"
+   }
+  },
+  {
+   "id": "rich_text-69",
+   "type": "rich_text",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Placeholder"
+    },
+    "body": {
+     "en": "[Placeholder — the terms are being written and are not final. Do not rely on this text.]\n\nNo rate is published on this site. The amount you are paid is the amount confirmed at the branch, at the rate on the screen when your gold is weighed, after the free purity test."
+    },
+    "bullets": [],
+    "align": "left"
+   }
+  }
+ ]
 }

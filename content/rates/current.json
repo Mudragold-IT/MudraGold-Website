@@ -1,11 +1,11 @@
 {
-  "updated_at": "",
-  "updated_by": "Mudra Gold",
-  "cities": [],
-  "disclaimer": {
-    "en": "Rates change through the day. The final amount is confirmed at the branch after the free purity test and weighing."
-  },
-  "stale_after_hours": 26,
-  "publish": false,
-  "note": "The owner chose not to publish rates: the counter negotiates and quotes a rate that can move, so a printed number would tie their hands. Kept here so a feed or a per-branch quote can be switched on later without a migration. Nothing renders while publish is false."
+ "updated_at": "",
+ "updated_by": "Mudra Gold",
+ "cities": [],
+ "disclaimer": {
+  "en": "Rates change through the day. The final amount is confirmed at the branch after the free purity test and weighing."
+ },
+ "stale_after_hours": 26,
+ "publish": false,
+ "note": "The owner chose not to publish rates: the counter negotiates and quotes a rate that can move, so a printed number would tie their hands. Kept here so a feed or a per-branch quote can be switched on later without a migration. Nothing renders while publish is false."
 }

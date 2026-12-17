@@ -1,107 +1,107 @@
 {
-  "id": "offers",
-  "lang": "en",
-  "route": "/offers",
-  "title": {
-    "en": "Offers | Mudra Gold"
-  },
-  "meta_description": {
-    "en": "Offers running at Mudra Gold branches in Gorakhpur and Lucknow."
-  },
-  "og_title": {
-    "en": "Offers | Mudra Gold"
-  },
-  "og_description": {
-    "en": "Offers running at Mudra Gold branches in Gorakhpur and Lucknow."
-  },
-  "og_image": "/img/og-default.png",
-  "noindex": false,
-  "status": "published",
-  "placeholder": true,
-  "blocks": [
-    {
-      "id": "hero-52",
-      "type": "hero",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Offers at our branches"
-        },
-        "subheading": {
-          "en": "Anything running right now is shown here."
-        },
-        "image": null,
-        "primary_cta": {
-          "label": {
-            "en": "Call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "WhatsApp us"
-          },
-          "href": "https://wa.me/919621319818",
-          "kind": "whatsapp"
-        },
-        "variant": "plain"
-      }
+ "id": "offers",
+ "lang": "en",
+ "route": "/offers",
+ "title": {
+  "en": "Offers | Mudra Gold"
+ },
+ "meta_description": {
+  "en": "Offers running at Mudra Gold branches in Gorakhpur and Lucknow."
+ },
+ "og_title": {
+  "en": "Offers | Mudra Gold"
+ },
+ "og_description": {
+  "en": "Offers running at Mudra Gold branches in Gorakhpur and Lucknow."
+ },
+ "og_image": "/img/og-default.png",
+ "noindex": false,
+ "status": "published",
+ "placeholder": true,
+ "blocks": [
+  {
+   "id": "hero-52",
+   "type": "hero",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Offers at our branches"
     },
-    {
-      "id": "offer_strip-53",
-      "type": "offer_strip",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Running now"
-        },
-        "offer_id": null,
-        "style": "card"
-      }
+    "subheading": {
+     "en": "Anything running right now is shown here."
     },
-    {
-      "id": "rich_text-54",
-      "type": "rich_text",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Ask at the counter"
-        },
-        "body": {
-          "en": "Offers are set branch by branch. The counter will tell you what is running at that branch on the day you come."
-        },
-        "bullets": [],
-        "align": "left"
-      }
+    "image": null,
+    "primary_cta": {
+     "label": {
+      "en": "Call us"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
     },
-    {
-      "id": "call_to_action-55",
-      "type": "call_to_action",
-      "hidden": false,
-      "props": {
-        "heading": {
-          "en": "Ask before you come"
-        },
-        "body": {
-          "en": "Call 9621319818 and ask what is running at your branch."
-        },
-        "primary_cta": {
-          "label": {
-            "en": "Call 9621319818"
-          },
-          "href": "tel:+919621319818",
-          "kind": "tel"
-        },
-        "secondary_cta": {
-          "label": {
-            "en": "See all branches"
-          },
-          "href": "/branches",
-          "kind": "internal"
-        },
-        "tone": "brand"
-      }
-    }
-  ]
+    "secondary_cta": {
+     "label": {
+      "en": "WhatsApp us"
+     },
+     "href": "https://wa.me/919621319818",
+     "kind": "whatsapp"
+    },
+    "variant": "plain"
+   }
+  },
+  {
+   "id": "offer_strip-53",
+   "type": "offer_strip",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Running now"
+    },
+    "offer_id": null,
+    "style": "card"
+   }
+  },
+  {
+   "id": "rich_text-54",
+   "type": "rich_text",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Ask at the counter"
+    },
+    "body": {
+     "en": "Offers are set branch by branch. The counter will tell you what is running at that branch on the day you come."
+    },
+    "bullets": [],
+    "align": "left"
+   }
+  },
+  {
+   "id": "call_to_action-55",
+   "type": "call_to_action",
+   "hidden": false,
+   "props": {
+    "heading": {
+     "en": "Ask before you come"
+    },
+    "body": {
+     "en": "Call us and ask what is running at your branch."
+    },
+    "primary_cta": {
+     "label": {
+      "en": "Call us"
+     },
+     "href": "tel:+919621319818",
+     "kind": "tel"
+    },
+    "secondary_cta": {
+     "label": {
+      "en": "See all branches"
+     },
+     "href": "/branches",
+     "kind": "internal"
+    },
+    "tone": "brand"
+   }
+  }
+ ]
 }

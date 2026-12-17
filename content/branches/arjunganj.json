@@ -1,32 +1,32 @@
 {
-  "id": "arjunganj",
-  "name": {
-    "en": "Arjunganj"
-  },
-  "status": "open",
-  "address": {
-    "en": "In front of Murari Hospital, Arjunganj, Lucknow, Uttar Pradesh"
-  },
-  "city": {
-    "en": "Lucknow"
-  },
-  "pincode": "226002",
-  "phone": "+919621319818",
-  "whatsapp": "+919621319818",
-  "hours": [
-    {
-      "days": {
-        "en": "Monday to Saturday"
-      },
-      "open": "10:00",
-      "close": "20:00"
-    }
-  ],
-  "map_lat": null,
-  "map_lng": null,
-  "map_link": "https://www.google.com/maps/search/?api=1&query=Mudra+Gold+Arjunganj+Lucknow",
-  "google_profile_url": null,
-  "photos": [],
-  "is_head_office": false,
-  "order": 3
+ "id": "arjunganj",
+ "name": {
+  "en": "Arjunganj"
+ },
+ "status": "open",
+ "address": {
+  "en": "In front of Murari Hospital, Arjunganj, Lucknow, Uttar Pradesh"
+ },
+ "city": {
+  "en": "Lucknow"
+ },
+ "pincode": "226002",
+ "phone": "+919621319818",
+ "whatsapp": "+919621319818",
+ "hours": [
+  {
+   "days": {
+    "en": "Monday to Saturday"
+   },
+   "open": "10:00",
+   "close": "20:00"
+  }
+ ],
+ "map_lat": null,
+ "map_lng": null,
+ "map_link": "https://www.google.com/maps/search/?api=1&query=Mudra+Gold+Arjunganj+Lucknow",
+ "google_profile_url": null,
+ "photos": [],
+ "is_head_office": false,
+ "order": 3
 }
