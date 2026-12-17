@@ -27,6 +27,7 @@ const BLOCK_LABELS: Record<BlockType, string> = {
   contact_form: 'Contact form',
   bento_grid: 'Bento grid',
   value_estimator: 'Value estimator',
+  testimonial_videos: 'Testimonial videos',
 }
 
 const BLOCK_FIELDS: Record<BlockType, FieldDescriptor[]> = {
@@ -129,6 +130,11 @@ const BLOCK_FIELDS: Record<BlockType, FieldDescriptor[]> = {
     { name: 'whatsapp_message', type: 'text', label: 'WhatsApp message template', required: true },
     { name: 'call_cta', type: 'link', label: 'Call button', required: true },
     { name: 'whatsapp_cta_label', type: 'text', label: 'WhatsApp button label', required: true },
+  ],
+  testimonial_videos: [
+    { name: 'heading', type: 'text', label: 'Heading', required: true },
+    { name: 'intro', type: 'text', label: 'Intro' },
+    { name: 'items', type: 'array', label: 'Videos' },
   ],
 }
 

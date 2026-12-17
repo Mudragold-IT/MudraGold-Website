@@ -170,6 +170,25 @@ export const ValueEstimatorBlock = z.object({
   whatsapp_cta_label: LocalizedString,
 })
 
+/**
+ * Customer testimonial videos, one per item. Portrait 9:16, self-hosted.
+ * Nothing plays until the visitor presses play: no autoplay, no audio on load.
+ */
+export const TestimonialVideosBlock = z.object({
+  heading: LocalizedString,
+  intro: OptLocalized,
+  items: z
+    .array(
+      z.object({
+        video: z.string().min(1),
+        poster: z.string().min(1),
+        caption: OptLocalized,
+        note: OptLocalized,
+      }),
+    )
+    .min(1),
+})
+
 export const BLOCK_SCHEMAS = {
   hero: HeroBlock,
   rich_text: RichTextBlock,
@@ -186,6 +205,7 @@ export const BLOCK_SCHEMAS = {
   contact_form: ContactFormBlock,
   bento_grid: BentoGridBlock,
   value_estimator: ValueEstimatorBlock,
+  testimonial_videos: TestimonialVideosBlock,
 } as const
 
 export type BlockType = keyof typeof BLOCK_SCHEMAS
@@ -207,6 +227,7 @@ export type Block =
   | ({ id: string; type: 'contact_form'; hidden: boolean } & z.infer<typeof ContactFormBlock>)
   | ({ id: string; type: 'bento_grid'; hidden: boolean } & z.infer<typeof BentoGridBlock>)
   | ({ id: string; type: 'value_estimator'; hidden: boolean } & z.infer<typeof ValueEstimatorBlock>)
+  | ({ id: string; type: 'testimonial_videos'; hidden: boolean } & z.infer<typeof TestimonialVideosBlock>)
 
 export const BlockEnvelope = z.object({
   id: z.string().min(1),

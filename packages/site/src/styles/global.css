@@ -505,3 +505,15 @@ main { display: block; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.section-intro { max-width: 60ch; color: var(--muted); margin-bottom: 20px; }
+.testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 280px)); gap: 22px; }
+.testimonial { margin: 0; }
+.testimonial__frame {
+  aspect-ratio: 9 / 16; max-width: 280px; border-radius: 20px; overflow: hidden;
+  background: #0b1f1b; box-shadow: 0 10px 28px rgba(14, 59, 52, 0.16);
+}
+.testimonial__video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.testimonial figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--muted); max-width: 280px; }
+.testimonial__note { margin-top: 4px; font-size: 0.86rem; color: var(--muted); max-width: 280px; }
+@media (max-width: 480px) { .testimonial__frame { max-width: 100%; } .testimonials { grid-template-columns: 1fr; } }
