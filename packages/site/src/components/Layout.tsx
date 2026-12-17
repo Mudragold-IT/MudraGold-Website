@@ -131,7 +131,7 @@ function Footer({ lang }: { lang: Lang }) {
           </div>
         </div>
         <div className="footer-social">
-          {[settings.instagram_url, settings.youtube_url]
+          {[settings.instagram_url, settings.facebook_url, settings.youtube_url]
             .filter((l): l is NonNullable<typeof l> => Boolean(l && l.href))
             .map((l) => (
               <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="footer-social__link">

@@ -51,7 +51,7 @@ function structuredData(route) {
     telephone: s.phone_primary,
   }
   if (s.email_public) org.email = s.email_public
-  const sameAs = [s.instagram_url, s.youtube_url].filter((l) => l && l.href).map((l) => l.href)
+  const sameAs = [s.instagram_url, s.facebook_url, s.youtube_url].filter((l) => l && l.href).map((l) => l.href)
   if (sameAs.length) org.sameAs = sameAs
   const places = (bundle.branches || [])
     .filter((b) => b.status === 'open' && b.address && b.address.en && !b.address.en.startsWith('['))

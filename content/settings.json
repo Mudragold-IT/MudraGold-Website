@@ -27,7 +27,13 @@
     "href": "https://www.instagram.com/mudra_gold_/",
     "kind": "external"
   },
-  "facebook_url": null,
+  "facebook_url": {
+    "label": {
+      "en": "Facebook"
+    },
+    "href": "https://www.facebook.com/people/Mudra-Gold-Gorakhpur/61578768826058/",
+    "kind": "external"
+  },
   "linkedin_url": null,
   "google_business_url": null,
   "youtube_url": {
