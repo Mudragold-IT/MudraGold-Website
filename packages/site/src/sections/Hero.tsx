@@ -30,6 +30,23 @@ type Props = {
  * and the tagline are already set into the artwork, so none of it is typeset
  * here by hand.
  */
+/**
+ * The tagline is two phrases. The break between them is set here rather than
+ * left to the browser, and the second phrase carries the section's one gold
+ * accent, so the line lands where it should and nothing else competes with it.
+ */
+function Headline({ text }: { text: string }) {
+  const at = text.lastIndexOf(',')
+  if (at === -1) return <>{text}</>
+  return (
+    <>
+      {text.slice(0, at + 1)}
+      <br />
+      <span className="hero__accent">{text.slice(at + 1).trim()}</span>
+    </>
+  )
+}
+
 function BrandLockup({ lang }: { lang: Lang }) {
   return (
     <div className="lockup">
@@ -71,7 +88,9 @@ export function Hero(props: Props, ctx: Ctx) {
         >
           <div className="hero__copy">
             <p className="hero__eyebrow">Gold and silver buyers &middot; Gorakhpur &amp; Lucknow</p>
-            <h1>{t(props.heading, lang)}</h1>
+            <h1>
+              <Headline text={t(props.heading, lang)} />
+            </h1>
             {props.subheading ? <p className="hero__sub">{t(props.subheading, lang)}</p> : null}
             <div className="btn-row">
               <Cta link={props.primary_cta} lang={lang} />
