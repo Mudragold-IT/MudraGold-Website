@@ -601,6 +601,8 @@ main { display: block; }
 .split { display: grid; gap: 26px; align-items: center; }
 .split__media { min-height: clamp(200px, 27vw, 400px); display: flex; align-items: center; }
 .split__media img { border-radius: var(--radius); width: 100%; height: auto; display: block; }
+/* a photo placeholder stands in for the picture, so it fills the same space */
+.split__media .ph { width: 100%; }
 /* a small phone photo of the shop board: show it at its own size, never stretched */
 .split__media--compact img { max-width: 300px; margin: 0 auto; border: 1px solid var(--line); box-shadow: var(--shadow); }
 .post-list { display: grid; gap: 14px; }
