@@ -236,16 +236,16 @@ main { display: block; }
      at the top of the hero, in its own portrait crop, with only a light wash on
      it. The copy starts underneath, on the solid blue, so the headline is
      always legible and the photograph is always visible. */
+  .hero--photo { background: linear-gradient(180deg, var(--emerald-deep) 0%, var(--emerald) 58%, var(--emerald-deep) 100%); padding-top: calc(clamp(150px, 50vw, 280px) + 14px); }
   .hero--photo .hero__bg {
-    inset: 0 0 auto 0;
-    height: clamp(200px, 34vh, 340px);
+    inset: 0;
     background-image:
-      linear-gradient(180deg, rgba(13, 26, 107, 0.16) 0%, rgba(13, 26, 107, 0.10) 50%, rgba(13, 26, 107, 0.30) 70%, rgba(13, 26, 107, 0.70) 88%, rgba(13, 26, 107, 0.98) 100%),
+      linear-gradient(180deg, rgba(13, 26, 107, 0.30) 0%, rgba(13, 26, 107, 0.12) 55%, rgba(13, 26, 107, 0) 85%),
       var(--hero-img-m);
-    background-size: cover, cover;
-    background-position: center top, center 28%;
+    background-size: 100% 100%, 100% auto;
+    background-position: center top, center top;
+    background-repeat: no-repeat, no-repeat;
   }
-  .hero--photo { padding-top: calc(clamp(200px, 34vh, 340px) + 16px); }
 }
 .hero--photo .lockup__name { color: var(--gold-soft); }
 .hero .container { position: relative; z-index: 1; }
