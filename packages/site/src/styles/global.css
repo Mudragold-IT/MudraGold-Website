@@ -706,8 +706,11 @@ main { display: block; }
 }
 
 @media (min-width: 1280px) {
-  /* the FAQ fills the shell in two columns instead of a 71%-wide list */
-  .faq { max-width: none; grid-template-columns: 1fr 1fr; column-gap: var(--space-md); align-items: start; }
+  /* the FAQ fills the shell in two balanced columns instead of a 71%-wide
+     list. Column flow, not a 2-up grid: with three questions a grid leaves the
+     last row half empty, columns never do. */
+  .faq { display: block; max-width: none; column-count: 2; column-gap: var(--space-md); }
+  .faq details { break-inside: avoid; -webkit-column-break-inside: avoid; margin-bottom: 10px; }
   /* a heading beside its text, not a heading above a narrow column */
   .rich { display: grid; grid-template-columns: minmax(0, 0.74fr) minmax(0, 1.26fr);
          column-gap: clamp(40px, 4.5vw, 104px); align-items: start; }
