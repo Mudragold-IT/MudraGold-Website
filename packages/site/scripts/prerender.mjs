@@ -56,7 +56,7 @@ function structuredData(route) {
     .map((b) => ({
       '@type': 'LocalBusiness',
       '@id': ORIGIN + '/branches#' + b.id,
-      name: brand + ' - ' + b.name.en + ', ' + b.city.en,
+      name: brand + ' - ' + b.name.en,
       url: ORIGIN + '/branches',
       telephone: b.phone || s.phone_primary,
       parentOrganization: { '@id': orgId },

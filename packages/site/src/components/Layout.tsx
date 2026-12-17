@@ -110,7 +110,7 @@ function Footer({ lang }: { lang: Lang }) {
               {branches.map((b) => (
                 <li key={b.id}>
                   {t(b.name, lang)}
-                  {b.status === 'opening_soon' ? ' (opening soon)' : ''} &middot; {t(b.city, lang)}
+                  {b.status === 'opening_soon' ? ' (opening soon)' : ''}
                 </li>
               ))}
             </ul>
