@@ -872,11 +872,10 @@ main { display: block; }
   /* full-height panels: the number and the beat's own title anchor the top of
      the card, the points anchor the foot. Both edges are used on every card, so
      a beat with one point still fills its panel and none reads half-empty. */
-  .beats[data-ready='1'] .beat { display: flex; flex-direction: column; padding: 26px 28px; }
-  .beats[data-ready='1'] .beat__title { font-size: clamp(23px, 1.9vw, 29px); line-height: 1.22; }
-  .beats[data-ready='1'] .beat__list {
-    margin-top: auto; padding-top: 18px; border-top: 1px solid var(--line);
-  }
+  .beats[data-ready='1'] .beat { display: flex; flex-direction: column; justify-content: space-between; padding: 26px 28px; }
+  .beats[data-ready='1'] .beat__num { margin-bottom: 0; }
+  .beats[data-ready='1'] .beat__title { font-size: clamp(24px, 2vw, 31px); line-height: 1.22; margin: 0; }
+  .beats[data-ready='1'] .beat__list { padding-top: 16px; border-top: 1px solid var(--line); }
   .beats[data-ready='1'] .beats__track {
     display: flex; flex-wrap: nowrap; gap: 32px;
     will-change: transform;
