@@ -283,34 +283,6 @@ main { display: block; }
   .hero__mark .lockup__art { width: clamp(170px, 22vw, 290px); }
   .hero__mark .lockup { gap: 8px; }
 }
-/* The gold spine: one continuous line in the left margin of every page, drawn
-   as you scroll, with a node where each section begins and the coin at the end.
-   It lives in the gutter so it crosses nothing, ignores the pointer and takes no
-   part in layout. */
-main { position: relative; }
-.thread {
-  position: absolute; inset: 0 0 auto 0; z-index: 0; pointer-events: none;
-  color: var(--gold); overflow: hidden;
-}
-.thread svg { display: block; }
-.thread path.spine { opacity: 0.6; }
-.thread__node { opacity: 0; transition: opacity 0.35s ease; }
-.thread__node.is-on { opacity: 0.75; }
-.thread__coin {
-  position: absolute; width: 28px; height: 28px; opacity: 0;
-  transition: opacity 0.4s ease, transform 0.4s ease; transform: scale(0.8);
-}
-.thread__coin.is-on { opacity: 1; transform: scale(1); }
-@media (max-width: 859px) {
-  .thread path.spine { stroke-width: 1.5; opacity: 0.45; }
-  .thread__coin { width: 22px; height: 22px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .thread path.spine { stroke-dashoffset: 0 !important; }
-  .thread__node, .thread__coin { opacity: 0.75; transform: none; transition: none; }
-  .thread__coin { opacity: 1; }
-}
-
 /* Hero brand plate: the supplied coin and wordmark set on the hero blue, with
    nothing drawn around them. Whitespace and type do the work - no panel, no
    rules, no glow, no shadow on the coin. */

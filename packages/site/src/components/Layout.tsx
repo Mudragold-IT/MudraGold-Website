@@ -7,7 +7,6 @@ import { t, type Lang } from '../lib/i18n'
 import { FOOTER_NAV, MAIN_NAV } from '../lib/nav'
 import { CallSheetProvider, useCallSheet } from './CallSheet'
 import { SOCIAL_ICONS } from './socialIcons'
-import { GoldThread } from './GoldThread'
 
 function langFromPath(path: string): Lang {
   return path === '/hi' || path.startsWith('/hi/') ? 'hi' : 'en'
@@ -287,10 +286,7 @@ export function Layout({ children }: { children: ReactNode }) {
         Skip to content
       </a>
       <Header lang={lang} path={pathname} />
-      <main id="main">
-        <GoldThread pathname={pathname} />
-        {children}
-      </main>
+      <main id="main">{children}</main>
       <Footer lang={lang} />
       <BottomNav lang={lang} path={pathname} />
     </CallSheetProvider>
