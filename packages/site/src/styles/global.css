@@ -545,6 +545,9 @@ main { display: block; }
 .site-footer a:hover { color: var(--cream); text-decoration: underline; }
 .footer-grid { display: grid; gap: 28px; }
 .footer-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+/* branches and legal sit as one group so the right of the footer is not left
+   half empty beside the taller page list */
+.footer-stack { display: grid; gap: 26px; align-content: start; }
 .footer-bottom {
   margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.14);
   display: grid; gap: 8px; font-size: var(--fs-small); color: #8fa8a1;
@@ -637,7 +640,7 @@ main { display: block; }
   .site-nav-wrap::after, .site-nav-wrap::before { display: none; }
   /* the brand block and the page list each get real width, so no column has to
      be twelve links tall and there is no empty field under the address */
-  .footer-grid { grid-template-columns: 2.1fr 1.9fr 0.95fr 0.62fr; align-items: start; }
+  .footer-grid { grid-template-columns: 2.4fr 1.9fr 1.2fr; align-items: start; }
   .footer-list--2 { display: block; columns: 2; column-gap: 22px; }
   .footer-list--2 li { margin-bottom: 9px; }
   .footer-list--2 li { break-inside: avoid; }
@@ -935,6 +938,6 @@ html[lang='hi'] .hero h1 { max-width: 15ch; }
 /* wide screens: the brand column is wide enough to keep all four social
    chips on one row, so nothing is left stranded on a line of its own */
 @media (min-width: 1280px) {
-  .footer-grid { grid-template-columns: 2.8fr 1.7fr 0.95fr 0.62fr; }
+  .footer-grid { grid-template-columns: 3.1fr 1.9fr 1.35fr; }
   .footer-social { gap: 8px; }
 }

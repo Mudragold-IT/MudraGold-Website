@@ -104,27 +104,29 @@ function Footer({ lang }: { lang: Lang }) {
               ))}
             </ul>
           </div>
-          <div>
-            <h3>Branches</h3>
-            <ul className="footer-list">
-              {branches.map((b) => (
-                <li key={b.id}>
-                  {t(b.name, lang)}
-                  {b.status === 'opening_soon' ? <span className="footer-branch-note"> (opening soon)</span> : ''}
+          <div className="footer-stack">
+            <div>
+              <h3>Branches</h3>
+              <ul className="footer-list">
+                {branches.map((b) => (
+                  <li key={b.id}>
+                    {t(b.name, lang)}
+                    {b.status === 'opening_soon' ? <span className="footer-branch-note"> (opening soon)</span> : ''}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3>Legal</h3>
+              <ul className="footer-list">
+                <li>
+                  <Link to={localizedHref('/privacy', lang)}>Privacy</Link>
                 </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h3>Legal</h3>
-            <ul className="footer-list">
-              <li>
-                <Link to={localizedHref('/privacy', lang)}>Privacy</Link>
-              </li>
-              <li>
-                <Link to={localizedHref('/terms', lang)}>Terms</Link>
-              </li>
-            </ul>
+                <li>
+                  <Link to={localizedHref('/terms', lang)}>Terms</Link>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
         <div className="footer-bottom">
