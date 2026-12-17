@@ -848,6 +848,9 @@ main { display: block; }
     will-change: transform, opacity;
     backface-visibility: hidden;
   }
+  /* a band sliding over another has to be opaque, or the two texts show through
+     each other; tinted and navy bands keep their own background */
+  .stack > .section:not(.section--tint):not(.section--navy) { background-color: var(--white); }
 }
 
 /* hover, only where a pointer can actually hover */
