@@ -67,3 +67,30 @@ How that lives in the model:
 Three files: `content-schema/src/blocks.ts` (schema + field descriptor), `site/src/sections/<Type>.tsx`
 (renderer), one line in `site/src/sections/index.tsx`. Unknown block types in existing content are
 skipped at render, never fatal.
+
+## Content admin (Phase 2)
+
+The office edits the site at `/admin`. It is password-gated, `noindex`, and not
+linked from any public page.
+
+- UI: `packages/site/public/admin/` (plain HTML/CSS/JS, no build step)
+- API: `functions/api/admin/` (Cloudflare Pages Functions)
+- Saving commits the changed `content/*.json` file through the GitHub API; the
+  Pages project rebuilds from that commit, which is the same publish path the
+  site already uses.
+
+Three environment variables must be set on the Pages project (Settings →
+Environment variables, Production and Preview):
+
+| Name | What it is |
+| --- | --- |
+| `ADMIN_PASSWORD` | the password the office types at /admin |
+| `ADMIN_SESSION_SECRET` | any long random string; signs the 12-hour session cookie |
+| `GITHUB_TOKEN` | fine-grained token on this repo with Contents: read and write |
+
+Optional: `GITHUB_REPO` (defaults to `Sanskar-25may/mudra-gold-site` — set it to
+`Mudragold-IT/MudraGold-Website` after the move) and `GITHUB_BRANCH` (default
+`main`).
+
+Nothing in the admin reads or writes a gold rate: the content model has no such
+field, by design.

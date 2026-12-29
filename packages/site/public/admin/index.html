@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Mudra Gold — Content admin</title>
+<link rel="stylesheet" href="/admin/admin.css" />
+<link rel="icon" href="/img/favicon-32.png" />
+</head>
+<body>
+<div id="app" hidden>
+  <header class="bar">
+    <div class="bar__brand">
+      <img src="/img/logo-coin-sm.png" alt="" width="34" height="34" />
+      <div>
+        <strong>Mudra Gold</strong>
+        <span>Content admin</span>
+      </div>
+    </div>
+    <div class="bar__right">
+      <a class="btn btn--ghost" href="/" target="_blank" rel="noopener">View site</a>
+      <button class="btn btn--ghost" id="logout" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <aside class="nav" id="nav" aria-label="Content files"></aside>
+    <section class="pane">
+      <div class="pane__head">
+        <div>
+          <h1 id="title">Pick a page on the left</h1>
+          <p id="sub" class="muted">Everything on the site is edited here. Changes go live about a minute after you save.</p>
+        </div>
+        <div class="pane__actions">
+          <span id="state" class="state" role="status" aria-live="polite"></span>
+          <button class="btn btn--primary" id="save" type="button" disabled>Save and publish</button>
+        </div>
+      </div>
+      <div id="form" class="form"></div>
+    </section>
+  </main>
+</div>
+
+<form id="gate" class="gate">
+  <img src="/img/logo-lockup-sm.png" alt="Mudra Gold" width="168" />
+  <h1>Content admin</h1>
+  <p class="muted">Enter the admin password to edit the website.</p>
+  <label for="pw">Password</label>
+  <input id="pw" type="password" autocomplete="current-password" required />
+  <button class="btn btn--primary" type="submit">Sign in</button>
+  <p id="gateMsg" class="err" role="alert"></p>
+</form>
+
+<script src="/admin/admin.js"></script>
+</body>
+</html>
