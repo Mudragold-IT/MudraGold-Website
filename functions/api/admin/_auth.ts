@@ -13,10 +13,26 @@ const HOURS = 12
 export function missing(env: Env): string[] {
   const need: [string, string | undefined][] = [
     ['ADMIN_PASSWORD', env.ADMIN_PASSWORD],
-    ['ADMIN_SESSION_SECRET', env.ADMIN_SESSION_SECRET],
     ['GITHUB_TOKEN', env.GITHUB_TOKEN],
   ]
   return need.filter(([, v]) => !v).map(([k]) => k)
+}
+
+/**
+ * The key that signs the session cookie.
+ *
+ * ADMIN_SESSION_SECRET when it is set, which is the right way: a separate secret
+ * means a session cannot be forged from the password alone. When it is absent we
+ * derive one from ADMIN_PASSWORD instead, so the panel still works with the one
+ * value the office actually has to keep. That fallback is weaker - anyone who
+ * learns the password could also mint a session - so set the secret when you can.
+ */
+export async function sessionKey(env: Env): Promise<string | null> {
+  if (env.ADMIN_SESSION_SECRET) return env.ADMIN_SESSION_SECRET
+  if (!env.ADMIN_PASSWORD) return null
+  const base = await crypto.subtle.importKey('raw', enc.encode(env.ADMIN_PASSWORD), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign'])
+  const sig = await crypto.subtle.sign('HMAC', base, enc.encode('mudra-gold admin session key v1'))
+  return btoa(String.fromCharCode(...new Uint8Array(sig)))
 }
 
 const enc = new TextEncoder()
@@ -36,7 +52,7 @@ export async function makeSession(secret: string): Promise<string> {
 }
 
 export async function checkSession(request: Request, env: Env): Promise<boolean> {
-  const secret = env.ADMIN_SESSION_SECRET
+  const secret = await sessionKey(env)
   if (!secret) return false
   const raw = request.headers.get('cookie') || ''
   const hit = raw.split(';').map((c) => c.trim()).find((c) => c.startsWith(COOKIE + '='))

@@ -85,7 +85,7 @@ Environment variables, Production and Preview):
 | Name | What it is |
 | --- | --- |
 | `ADMIN_PASSWORD` | the password the office types at /admin |
-| `ADMIN_SESSION_SECRET` | any long random string; signs the 12-hour session cookie |
+| `ADMIN_SESSION_SECRET` | any long random string; signs the 12-hour session cookie. Optional: if it is absent the signing key is derived from `ADMIN_PASSWORD` instead, which works but is weaker — anyone who learns the password could then mint a session — so set it when convenient. |
 | `GITHUB_TOKEN` | fine-grained token on this repo with Contents: read and write |
 
 Optional: `GITHUB_REPO` (defaults to `Sanskar-25may/mudra-gold-site` — set it to
