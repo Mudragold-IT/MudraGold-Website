@@ -32,6 +32,8 @@ function BranchCards(props: Props, ctx: Ctx, openCall: (phone?: string | null) =
             </div>
             {!opening && address ? <p>{address}</p> : null}
             {opening ? <p>Address will be added when the branch opens.</p> : null}
+            {/* a live branch whose address has not arrived yet still reads honestly */}
+            {!opening && !address ? <p className="card__meta">[Address to be added]</p> : null}
             {hours.length && !opening ? <p className="card__meta">{hours.join(' \u00b7 ')}</p> : null}
             <div className="card__actions">
               <button

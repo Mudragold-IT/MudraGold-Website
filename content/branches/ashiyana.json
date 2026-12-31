@@ -3,7 +3,7 @@
  "name": {
   "en": "Ashiyana"
  },
- "status": "opening_soon",
+ "status": "open",
  "address": {
   "en": ""
  },
@@ -13,12 +13,20 @@
  "pincode": null,
  "phone": "+919621319818",
  "whatsapp": "+919621319818",
- "hours": [],
+ "hours": [
+  {
+   "days": {
+    "en": "Monday to Saturday"
+   },
+   "open": "10:00",
+   "close": "20:00"
+  }
+ ],
  "map_lat": null,
  "map_lng": null,
  "map_link": null,
  "google_profile_url": null,
  "photos": [],
  "is_head_office": false,
- "order": 5
+ "order": 4
 }

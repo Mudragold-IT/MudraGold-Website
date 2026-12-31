@@ -138,7 +138,7 @@
        "en": "Three branches, one number"
       },
       "text": {
-       "en": "Two in Gorakhpur and one in Lucknow, with Ashiyana opening soon. The same number reaches all of them."
+       "en": "Two in Gorakhpur and one in Lucknow. The same number reaches all of them."
       },
       "span": "wide",
       "accent": false
@@ -246,7 +246,7 @@
       "prefix": null,
       "suffix": null,
       "label": {
-       "en": "branches, one opening soon"
+       "en": "branches in Gorakhpur and Lucknow"
       }
      },
      {
